@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-11-28（Asia/Shanghai）
+> 最后更新：2026-11-29（Asia/Shanghai）
+>
+> 2026-11-29 新增 7 条主动态、1 条 AI/LLM 附属框架/组件与 2 条 AI Coding 实战技巧精选，共 10 条新记录，另更新 KLD-Sampling 经典复盘 1 条，累计 1,522 条。
 >
 > 2026-11-28 新增 8 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 12 条，累计 1,512 条。
 >
@@ -1109,7 +1111,7 @@
 | 2026-09-29 | Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents | [论文](https://arxiv.org/abs/2609.30725) | 时间回补；v1 2026-09-25；1,200 trajectory 分析 + 10K+ mitigation；developer-designed skills 最多降低 41.73% 成本。 |
 | 2026-09-29 | AI Coding 实战技巧精选：使用 /claude-api migrate 自动迁移到 Claude Sonnet 5.5 | [Anthropic 官方迁移指南](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) | AI Coding 实战技巧精选；2026-09-28；自动处理 model ID、breaking parameters、prefill replacement 与 effort calibration，再人工验证 checklist。 |
 | 2026-09-29 | AI Coding 实战技巧精选：GitHub Self-hosted Runner 最低版本执行规则 | [GitHub 官方 Changelog](https://github.blog/changelog/2026-09-28-self-hosted-runner-version-enforcement-date-has-moved/) | AI Coding 实战技巧精选；2026-09-29 full enforcement；低于 2.329.0 无法注册/重注册，并需满足更高 workflow runtime minimum。 |
-| 2026-09-29 | KLD-Sampling: Adaptive Particle Filters / Adapting the Sample Size in Particle Filters Through KLD-Sampling | [NeurIPS 2001](https://papers.nips.cc/paper_files/paper/2001/hash/c5b2cebf15b205503560c4e8e6d1ea78-Abstract.html) · [IJRR 2003](https://rse-lab.cs.washington.edu/papers/adaptive-ijrr-2003.pdf) · [DOI](https://doi.org/10.1177/0278364903022012001) | 经典论文回顾；根据 belief occupied bins 与 KL approximation bound 自适应 particle count；与当日 learned-observation MCL 对照。 |
+| 2026-11-29 | KLD-Sampling: Adaptive Particle Filters / Adapting the Sample Size in Particle Filters Through KLD-Sampling | [NeurIPS 2001](https://papers.nips.cc/paper_files/paper/2001/hash/c5b2cebf15b205503560c4e8e6d1ea78-Abstract.html) · [IJRR 2003](https://rse-lab.cs.washington.edu/papers/adaptive-ijrr-2003.pdf) · [DOI](https://doi.org/10.1177/0278364903022012001) | 经典论文回顾；根据 belief occupied bins 与 KL approximation bound 自适应 particle count；与当日 learned-observation MCL 对照。；2026-11-29 经典复盘：三雷达全局多假设、楼层保留与独立几何验证预算（首次覆盖 2026-09-29）。 |
 
 
 | 2026-09-30 | World SLAM Model: Joint World Modeling for SLAM and Navigation | [论文](https://arxiv.org/abs/2609.32626) · [项目页](https://tsinghua-mars-lab.github.io/WorldSLAMModel/) | 时间回补；v1 2026-09-26；SLAM expert + generation expert，persistent world state、backend refinement、RGB-only start-goal navigation。 |
@@ -1858,6 +1860,17 @@
 | 2026-11-28 | AI Coding 实战技巧精选：CTest RESOURCE_LOCK 共享设备测试互斥 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/RESOURCE_LOCK.html) | AI Coding 实战技巧精选；工程补充回顾；避免并行测试资源冲突。 |
 | 2026-11-28 | AI Coding 实战技巧精选：git apply --check 目标工作树补丁预检 | [官方文档](https://git-scm.com/docs/git-apply) | AI Coding 实战技巧精选；工程补充回顾；先检查补丁范围与可应用性。 |
 | 2026-11-28 | Reciprocal Velocity Obstacles for Real-Time Multi-Agent Navigation (RVO, ICRA 2008) | [DOI](https://doi.org/10.1109/ROBOT.2008.4543489) · [作者项目](https://gamma-web.iacs.umd.edu/RVO/) | 经典论文回顾；互惠避碰、速度空间与动力学受限控制对照。 |
+
+| 2026-11-29 | Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation | [论文](https://arxiv.org/abs/2611.34915) | 主动态；时间回补 v1 2026-11-25 UTC；相关负证据、可撤销语义记忆。 |
+| 2026-11-29 | Anytime-Valid Sequential Verification for Sensing-Efficient Robot Navigation under Perception Uncertainty | [论文](https://arxiv.org/abs/2611.34764) | 主动态；时间回补 v1 2026-11-25 UTC；序贯扫描与固定偏置失效。 |
+| 2026-11-29 | Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution | [论文](https://arxiv.org/abs/2611.34655) · [项目](https://nav4manip.github.io/) | 主动态；时间回补 v1 2026-11-25 UTC；停靠可操作性与世界动作模型。 |
+| 2026-11-29 | AlphaNav: Compact Vision-Language Navigation in Continuous Environments via On-Policy Training and Route-Bearing Output | [论文](https://arxiv.org/abs/2611.34561) | 主动态；时间回补 v1 2026-11-25 UTC；2B 单目 bearing 与 on-policy 修正。 |
+| 2026-11-29 | SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search | [论文](https://arxiv.org/abs/2611.34485) | 主动态；时间回补 v1 2026-11-25 UTC；机载语义地图；真机飞手执行航点。 |
+| 2026-11-29 | Least Restrictive Halfplane Control Barrier Functions for an Autonomous Hydrofoil Boat with Moving Obstacles | [论文](https://arxiv.org/abs/2611.34463) | 主动态；时间回补 v1 2026-11-25 UTC；支撑半平面方向优化。 |
+| 2026-11-29 | How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches | [论文](https://arxiv.org/abs/2611.34875) | 主动态；时间回补 v1 2026-11-25 UTC；DRA 变更必要性分析。 |
+| 2026-11-29 | RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't (BRIDGE) | [论文](https://arxiv.org/abs/2611.22179) · [代码](https://github.com/Jingyu6/rag-in-a-trenchcoat) | AI 附属框架/组件；时间回补 v1 2026-11-17 UTC；Apache-2.0；原文混合检索、规则与模式执行。 |
+| 2026-11-29 | AI Coding 实战技巧精选：CTest fixture 自动准备与清理单测环境 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/FIXTURES_REQUIRED.html) | AI Coding 实战技巧精选；工程补充回顾；FIXTURES_SETUP/REQUIRED/CLEANUP。 |
+| 2026-11-29 | AI Coding 实战技巧精选：CMake --debug-find-pkg 定向查找依赖 | [官方文档](https://cmake.org/cmake/help/latest/manual/cmake.1.html#cmdoption-cmake-debug-find-pkg) | AI Coding 实战技巧精选；工程补充回顾；精确依赖搜索路径。 |
 
 ## 维护检查表
 
