@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-11-29（Asia/Shanghai）
+> 最后更新：2026-11-30（Asia/Shanghai）
+>
+> 2026-11-30 新增 6 条主动态、1 条 AI/LLM 附属框架/组件与 2 条 AI Coding 实战技巧精选，共 9 条新记录，另更新 Switchable Constraints 经典复盘 1 条，累计 1,531 条。
 >
 > 2026-11-29 新增 7 条主动态、1 条 AI/LLM 附属框架/组件与 2 条 AI Coding 实战技巧精选，共 10 条新记录，另更新 KLD-Sampling 经典复盘 1 条，累计 1,522 条。
 >
@@ -1149,7 +1151,7 @@
 | 2026-10-02 | Learning When and How to Intervene: A Hindsight-Distilled Sentinel for Coding Agents | [论文](https://arxiv.org/abs/2609.39957) | 时间回补；v1 2026-09-30；HiSentinel；privileged hindsight teacher → 0.6B/1.7B causal pre-action sentinel；allow/redirect/escalate。 |
 | 2026-10-02 | AI Coding 实战技巧精选：Copilot Computer Use 按桌面 App 最小授权 | [GitHub 官方 Changelog](https://github.blog/changelog/2026-10-01-github-copilot-can-now-interact-with-desktop-apps/) | AI Coding 实战技巧精选；2026-10-01；Copilot CLI/App Computer Use；/computer on/show/off；App-level approval 与 managed settings。 |
 | 2026-10-02 | AI Coding 实战技巧精选：Copilot Dynamic Workflows 将重复 Agent 流程代码化 | [GitHub 官方 Changelog](https://github.blog/changelog/2026-10-01-dynamic-workflows-in-copilot-cli-and-the-copilot-app/) | AI Coding 实战技巧精选；2026-10-01；code-defined sequential/parallel agent steps、structured results、human checkpoints；experimental preview。 |
-| 2026-10-02 | Switchable Constraints for Robust Pose Graph SLAM | [项目页](https://nikosuenderhauf.github.io/projects/switchableConstraints/) · [DOI](https://doi.org/10.1109/IROS.2012.6385590) | 经典论文回顾；IROS 2012；显式 switch variable 联合优化约束可信度，robust pose graph / false loop closure 经典。 |
+| 2026-11-30 | Switchable Constraints for Robust Pose Graph SLAM | [项目页](https://nikosuenderhauf.github.io/projects/switchableConstraints/) · [DOI](https://doi.org/10.1109/IROS.2012.6385590) | 经典论文回顾；IROS 2012；显式 switch variable 联合优化约束可信度，robust pose graph / false loop closure 经典。；2026-11-30 经典复盘：三雷达相关错误与分组 switch 约束实验。 |
 
 
 | 2026-10-03 | GlassGuard: Navigable Glass Mapping with Vision-Guided Revisable Plane Hypotheses | [论文](https://arxiv.org/abs/2610.02110) · [项目页](https://glassguardproject.github.io/) · [代码](https://github.com/glassguardproject/GlassGuard) | 时间回补；v1 2026-10-01；foundation-vision glass mask + metric plane hypothesis + projective multi-view verification；9 场景 / 2.1 km，错误体素每帧减少约 5–17×。 |
@@ -1871,6 +1873,16 @@
 | 2026-11-29 | RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn't (BRIDGE) | [论文](https://arxiv.org/abs/2611.22179) · [代码](https://github.com/Jingyu6/rag-in-a-trenchcoat) | AI 附属框架/组件；时间回补 v1 2026-11-17 UTC；Apache-2.0；原文混合检索、规则与模式执行。 |
 | 2026-11-29 | AI Coding 实战技巧精选：CTest fixture 自动准备与清理单测环境 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/FIXTURES_REQUIRED.html) | AI Coding 实战技巧精选；工程补充回顾；FIXTURES_SETUP/REQUIRED/CLEANUP。 |
 | 2026-11-29 | AI Coding 实战技巧精选：CMake --debug-find-pkg 定向查找依赖 | [官方文档](https://cmake.org/cmake/help/latest/manual/cmake.1.html#cmdoption-cmake-debug-find-pkg) | AI Coding 实战技巧精选；工程补充回顾；精确依赖搜索路径。 |
+
+| 2026-11-30 | Detectable by Design: Learning a Continuous 3D Saliency Field from 2D Detector Responses (DetField) | [论文](https://arxiv.org/abs/2611.34108) | 主动态；时间回补 v1 2026-11-25 UTC；跨模态地图地标、二维重检测。 |
+| 2026-11-30 | RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies | [论文](https://arxiv.org/abs/2611.34864) | 主动态；时间回补 v1 2026-11-25 UTC；示教重定时与成功率取舍。 |
+| 2026-11-30 | HoloBrain-0.5 Technical Report | [论文](https://arxiv.org/abs/2611.34449) · [代码](https://github.com/HorizonRobotics/HoloBrain) · [UniURDF](https://github.com/HorizonRobotics/UniURDF) · [权重](https://huggingface.co/HorizonRobotics/HoloBrain_v0.5) | 主动态；时间回补 v1 2026-11-25 UTC；跨本体运动学标准化与临时代码。 |
+| 2026-11-30 | CoTAMP: Cooperative Task and Motion Planning for Quadruped Robots with Large Language Models | [论文](https://arxiv.org/abs/2611.33911) | 主动态；时间回补 v1 2026-11-25 UTC；运动学与动力学独立验证。 |
+| 2026-11-30 | M2-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models | [论文](https://arxiv.org/abs/2611.33710) | 主动态；时间回补 v1 2026-11-25 UTC；视觉及交互双通道定长记忆。 |
+| 2026-11-30 | DevEx is for Humans, AX is for Agents: Measuring Context Health in Agentic Software Work | [论文](https://arxiv.org/abs/2611.33480) | 主动态；时间回补 v1 2026-11-24 UTC；上下文质量诊断及探索性评估。 |
+| 2026-11-30 | mcp-vl-msa-rs | [源码](https://github.com/DioNanos/mcp-vl-msa-rs) | AI 附属框架/组件；工程补充回顾；Rust 本地 BM25、原文回填、可选 dense；Release 日期未确认。 |
+| 2026-11-30 | AI Coding 实战技巧精选：git notes 独立附加提交测试证据 | [官方文档](https://git-scm.com/docs/git-notes) | AI Coding 实战技巧精选；工程补充回顾；无需重写 commit。 |
+| 2026-11-30 | AI Coding 实战技巧精选：git reflog 可逆恢复误移动提交 | [官方文档](https://git-scm.com/docs/git-reflog) | AI Coding 实战技巧精选；工程补充回顾；建立恢复分支而非直接 reset。 |
 
 ## 维护检查表
 
