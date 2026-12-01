@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-11-30（Asia/Shanghai）
+> 最后更新：2026-12-01（Asia/Shanghai）
+>
+> 2026-12-01 新增 7 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 11 条新记录，累计 1,542 条。
 >
 > 2026-11-30 新增 6 条主动态、1 条 AI/LLM 附属框架/组件与 2 条 AI Coding 实战技巧精选，共 9 条新记录，另更新 Switchable Constraints 经典复盘 1 条，累计 1,531 条。
 >
@@ -1883,6 +1885,18 @@
 | 2026-11-30 | mcp-vl-msa-rs | [源码](https://github.com/DioNanos/mcp-vl-msa-rs) | AI 附属框架/组件；工程补充回顾；Rust 本地 BM25、原文回填、可选 dense；Release 日期未确认。 |
 | 2026-11-30 | AI Coding 实战技巧精选：git notes 独立附加提交测试证据 | [官方文档](https://git-scm.com/docs/git-notes) | AI Coding 实战技巧精选；工程补充回顾；无需重写 commit。 |
 | 2026-11-30 | AI Coding 实战技巧精选：git reflog 可逆恢复误移动提交 | [官方文档](https://git-scm.com/docs/git-reflog) | AI Coding 实战技巧精选；工程补充回顾；建立恢复分支而非直接 reset。 |
+
+| 2026-12-01 | The Spindle Lidar Codec: Point Cloud Compression for Spinning Lidars | [论文](https://arxiv.org/abs/2611.37689) | 主动态；时间回补 v1 2026-11-27 UTC；保序、受限量化、辅助通道及扫描结构；代码待公开。 |
+| 2026-12-01 | Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot | [论文](https://arxiv.org/abs/2611.35826) | 主动态；时间回补 v1 2026-11-26 UTC；动态外参与地图重启写入门控。 |
+| 2026-12-01 | A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth (MVSim-LIO) | [论文](https://arxiv.org/abs/2611.35334) · [代码](https://github.com/MOLAorg/mvsim_lio_benchmark) · [数据](https://huggingface.co/datasets/MOLAorg/MVSim-SLAM-Bench) | 主动态；时间回补 v1 2026-11-25 UTC；精确模拟真值、配对噪声及快门消融；BSD-3-Clause 代码。 |
+| 2026-12-01 | S³: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM | [论文](https://arxiv.org/abs/2611.35174) | 主动态；时间回补 v1 2026-11-25 UTC；频率融合与语义尺度；弱视差失效。 |
+| 2026-12-01 | Combining Admissible Velocity Propagation with Atlas-RRT for Kinodynamic Motion Planning on Constraint Manifolds | [论文](https://arxiv.org/abs/2611.35232) | 主动态；时间回补 v1 2026-11-25 UTC；流形采样树内联速度传播。 |
+| 2026-12-01 | Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks | [论文](https://arxiv.org/abs/2611.36322) | 主动态；时间回补 v1 2026-11-26 UTC；EXECUTE/DECIDE/GENERATE 类型化工作流。 |
+| 2026-12-01 | SWE-sweep: Can Agents Autonomously Find and Fix Bugs? | [论文](https://arxiv.org/abs/2611.35250) · [榜单](https://swesweep.com/results/) | 主动态；时间回补 v1 2026-11-25 UTC；开放式找 Bug 与修复、隐藏测试及回归。 |
+| 2026-12-01 | WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation | [论文](https://arxiv.org/abs/2611.35783) · [源码](https://github.com/axiomfab/weavemx) | AI 附属框架/组件；时间回补 v1 2026-11-26 UTC；MIT；MCP 契约及 Codex 生成适配器。 |
+| 2026-12-01 | AI Coding 实战技巧精选：CTest --no-tests=error 拒绝空测试成功 | [官方文档](https://cmake.org/cmake/help/latest/manual/ctest.1.html#cmdoption-ctest-no-tests) | AI Coding 实战技巧精选；工程补充回顾；定向回归的零测试错误检测。 |
+| 2026-12-01 | AI Coding 实战技巧精选：CTest SKIP_RETURN_CODE 区分缺硬件与失败 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/SKIP_RETURN_CODE.html) | AI Coding 实战技巧精选；工程补充回顾；真实跳过与失败独立验收。 |
+| 2026-12-01 | Time-Optimal Control of Robotic Manipulators Along Specified Paths (Bobrow et al., 1985) | [DOI](https://doi.org/10.1177/027836498500400301) · [现代实现](https://github.com/hungpham2511/toppra) | 经典论文回顾；固定几何路径的动力学时间参数化，与 AVP 树扩展对照。 |
 
 ## 维护检查表
 
