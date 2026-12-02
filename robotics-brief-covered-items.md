@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-01（Asia/Shanghai）
+> 最后更新：2026-12-02（Asia/Shanghai）
+>
+> 2026-12-02 新增 6 条主动态、1 条 AI/LLM 附属框架/组件与 2 条 AI Coding 实战技巧精选，共 9 条新记录，另更新 Chen–Medioni 经典复盘 1 条，累计 1,551 条。
 >
 > 2026-12-01 新增 7 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 11 条新记录，累计 1,542 条。
 >
@@ -764,7 +766,7 @@
 | 2026-09-05 | WISE: World-model-guided Imagination Scheduling for Efficient Post-training of Vision-Language-Action Models | [论文](https://arxiv.org/abs/2609.03681) | 时间回补；按需 bounded imagination；GPU computation 约降 80% |
 | 2026-09-05 | Requirements After the First Edit: Mining Late Requirement Emergence and Rework in Real-World Coding-Agent Sessions | [论文](https://arxiv.org/abs/2609.03028) | 时间回补；3,553 SWE-chat sessions；late requirement 与约 2× code invalidation |
 | 2026-09-05 | Formalizing Fermat's Last Theorem with Claude | [官方研究](https://www.anthropic.com/research/formalizing-fermats-last-theorem) · [Lean 证明](https://github.com/anthropics/fermats-last-theorem) | 2026-09-04 官方更新；11 天多 Agent + Prove2Me DAG + Lean/nanoda 独立验证 |
-| 2026-09-05 | Object Modeling by Registration of Multiple Range Images / Chen–Medioni Point-to-Plane Registration | [ICRA 论文](https://graphics.stanford.edu/~smr/ICP/comparison/chen-medioni-align-rob91.pdf) · [DOI](https://doi.org/10.1016/0262-8856(92)90066-C) | 经典论文回顾；ICRA 1991 / Image and Vision Computing 1992；point-to-plane registration |
+| 2026-12-02 | Object Modeling by Registration of Multiple Range Images / Chen–Medioni Point-to-Plane Registration | [ICRA 论文](https://graphics.stanford.edu/~smr/ICP/comparison/chen-medioni-align-rob91.pdf) · [DOI](https://doi.org/10.1016/0262-8856(92)90066-C) | 经典论文回顾；ICRA 1991 / Image and Vision Computing 1992；point-to-plane registration；首次覆盖2026-09-05；2026-12-02经典复盘：固定局部平面与可优化连续SDF的可观测性对照。 |
 
 | 2026-09-06 | AutoCompass: Accurate Visual Localization on Public Maps by Learning from Weak Labels | [论文](https://arxiv.org/abs/2609.02798) | 时间回补；ECCV 2026 |
 | 2026-09-06 | Sensing Which Modality Matters: Evidence-Gated Regularization for Robust VLA Policies | [论文](https://arxiv.org/abs/2609.03142) | 时间回补；多模态 VLA 鲁棒性 |
@@ -1897,6 +1899,16 @@
 | 2026-12-01 | AI Coding 实战技巧精选：CTest --no-tests=error 拒绝空测试成功 | [官方文档](https://cmake.org/cmake/help/latest/manual/ctest.1.html#cmdoption-ctest-no-tests) | AI Coding 实战技巧精选；工程补充回顾；定向回归的零测试错误检测。 |
 | 2026-12-01 | AI Coding 实战技巧精选：CTest SKIP_RETURN_CODE 区分缺硬件与失败 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/SKIP_RETURN_CODE.html) | AI Coding 实战技巧精选；工程补充回顾；真实跳过与失败独立验收。 |
 | 2026-12-01 | Time-Optimal Control of Robotic Manipulators Along Specified Paths (Bobrow et al., 1985) | [DOI](https://doi.org/10.1177/027836498500400301) · [现代实现](https://github.com/hungpham2511/toppra) | 经典论文回顾；固定几何路径的动力学时间参数化，与 AVP 树扩展对照。 |
+
+| 2026-12-02 | ELite++: Efficient Lifelong LiDAR Mapping via Window-Based Registration and Voxel Ratio Maps | [论文](https://arxiv.org/abs/2611.40365) | 主动态；时间回补 v1 2026-11-30 UTC；窗口配准、命中曝光与长期静态地图。 |
+| 2026-12-02 | GAMMA: Gaussian Mixture Model Autoencoder for LiDAR Reconstruction | [论文](https://arxiv.org/abs/2611.40139) | 主动态；时间回补 v1 2026-11-29 UTC；1.4M参数、连续亚体素GMM。 |
+| 2026-12-02 | LiquidMPPI: Liquid Neural Networks for Model-Based Control of Aerial Robots | [论文](https://arxiv.org/abs/2611.40124) | 主动态；时间回补 v1 2026-11-29 UTC；紧凑CfC动力学闭环验证。 |
+| 2026-12-02 | SDF-BA: Geometric Bundle Adjustment in Signed Distance Fields for LiDAR SLAM | [论文](https://arxiv.org/abs/2611.38137) | 主动态；时间回补 v1 2026-11-27 UTC；位姿与TSDF联合优化、子地图。 |
+| 2026-12-02 | SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering Tasks? | [论文](https://arxiv.org/abs/2611.41278) · [代码](https://github.com/chenfengshijie/SWE-GPU-Bench) · [数据](https://huggingface.co/datasets/Froze/SWE-GPU-Bench) | 主动态；时间回补 v1 2026-11-30 UTC；仓库级GPU工程、正确性及性能。 |
+| 2026-12-02 | Escalate on Failure: A Single-Model Mode-Switching Cascade for Local Code Generation | [论文](https://arxiv.org/abs/2611.38055) | 主动态；时间回补 v1 2026-11-25 UTC；测试失败升级推理、样本内调参限制。 |
+| 2026-12-02 | Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory (Vernier) | [论文](https://arxiv.org/abs/2611.40954) · [代码](https://github.com/Beichen-Hg/Vernier) · [权重](https://huggingface.co/BertramM/vernier-1.7b) | AI 附属框架/组件；时间回补 v1 2026-11-30 UTC；Apache-2.0；1.7B联合证据筛选、背包预算。 |
+| 2026-12-02 | AI Coding 实战技巧精选：Worktree交接检查被忽略的必要本地文件 | [原帖](https://github.com/openai/codex/discussions/60282) | AI Coding 实战技巧精选；社区经验 2026-11-08；同SHA与干净状态不足以证明环境相同。 |
+| 2026-12-02 | AI Coding 实战技巧精选：CTest TIMEOUT 独立单测超时 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/TIMEOUT.html) | AI Coding 实战技巧精选；工程补充回顾；卡死测试明确失败。 |
 
 ## 维护检查表
 
