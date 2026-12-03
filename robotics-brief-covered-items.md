@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-02（Asia/Shanghai）
+> 最后更新：2026-12-03（Asia/Shanghai）
+>
+> 2026-12-03 新增 6 条主动态、1 条 AI/LLM 附属框架/组件与 2 条 AI Coding 实战技巧精选，共 9 条新记录，另更新 VFH 经典复盘 1 条，累计 1,560 条。
 >
 > 2026-12-02 新增 6 条主动态、1 条 AI/LLM 附属框架/组件与 2 条 AI Coding 实战技巧精选，共 9 条新记录，另更新 Chen–Medioni 经典复盘 1 条，累计 1,551 条。
 >
@@ -1461,7 +1463,7 @@
 | 2026-10-27 | Pairing Matters: Performance, Failures, and Efficiency in Lightweight Coding Agents | [论文](https://arxiv.org/abs/2610.32131) | 主动态；时间回补 v1 2026-10-23；六Harness乘三轻量模型跨100 SWE-bench任务组合评测。 |
 | 2026-10-27 | AI Coding 实战技巧精选：Claude Code Edit写文件TOCTOU符号链接竞态修复核查 | [安全公告](https://github.com/anthropics/claude-code/security/advisories/GHSA-5xjx-9qx6-jcrv) | AI Coding 实战技巧精选；2026-10-26；低于2.1.251受影响，核对版本与隔离不可信仓库。 |
 | 2026-10-27 | AI Coding 实战技巧精选：gh-aw v0.93.5凭据跨步骤传递分析及运行审计 | [官方Release](https://github.com/github/gh-aw/releases/tag/v0.93.5) | AI Coding 实战技巧精选；2026-10-25；编译Workflow并用gh aw audit检验敏感凭据流。 |
-| 2026-10-27 | The Vector Field Histogram—Fast Obstacle Avoidance for Mobile Robots (Borenstein and Koren, 1991) | [期刊DOI](https://doi.org/10.1109/70.88137) | 经典论文回顾；1991；二维障碍密度栅格投影到极坐标方向直方图的实时避障。 |
+| 2026-12-03 | The Vector Field Histogram—Fast Obstacle Avoidance for Mobile Robots (Borenstein and Koren, 1991) | [期刊DOI](https://doi.org/10.1109/70.88137) | 经典论文回顾；1991；二维障碍密度栅格投影到极坐标方向直方图的实时避障。；首次覆盖2026-10-27；2026-12-03经典复盘：三雷达曝光与未知方向、三维楼梯和制动约束。 |
 
 | 2026-10-28 | Bracketing Shows the Way: Adaptive Multi-Exposure Policy as Input for Robust Visual SLAM | [论文](https://arxiv.org/abs/2610.33174) · [源码](https://github.com/norlab-ulaval/bracketing-shows-the-way) | 主动态；时间回补 v1 2026-10-23；B-Adapt多曝光采样和BVSLAM因子图；隧道出口误差降低78%。 |
 | 2026-10-28 | Resilient Decentralized Radar-LiDAR-Inertial Odometry in Challenging Subterranean Environments | [论文](https://arxiv.org/abs/2610.35363) | 主动态；时间回补 v1 2026-10-23；ART退化检测和RETOIF分散式雷达/激光惯性融合；地下烟尘。 |
@@ -1909,6 +1911,15 @@
 | 2026-12-02 | Compare Before You Pack: Single-Pass Joint Evidence Selection for Long-Term Conversational Memory (Vernier) | [论文](https://arxiv.org/abs/2611.40954) · [代码](https://github.com/Beichen-Hg/Vernier) · [权重](https://huggingface.co/BertramM/vernier-1.7b) | AI 附属框架/组件；时间回补 v1 2026-11-30 UTC；Apache-2.0；1.7B联合证据筛选、背包预算。 |
 | 2026-12-02 | AI Coding 实战技巧精选：Worktree交接检查被忽略的必要本地文件 | [原帖](https://github.com/openai/codex/discussions/60282) | AI Coding 实战技巧精选；社区经验 2026-11-08；同SHA与干净状态不足以证明环境相同。 |
 | 2026-12-02 | AI Coding 实战技巧精选：CTest TIMEOUT 独立单测超时 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/TIMEOUT.html) | AI Coding 实战技巧精选；工程补充回顾；卡死测试明确失败。 |
+| 2026-12-03 | Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain | [论文](https://arxiv.org/abs/2612.02168) · [项目](https://seokju-lee.github.io/pbf/) | 主动态；时间回补 v1 2026-12-01 UTC；本体地形记忆、时间一致性置信度、G1登梯；代码待公开。 |
+| 2026-12-03 | Anchorless Robot SLAM with UWB Radar: Per-Reflection AoA and Metric Loop Closure | [论文](https://arxiv.org/abs/2612.01307) | 主动态；时间回补 v1 2026-12-01 UTC；无基站反射AoA、概率子图、公制回环。 |
+| 2026-12-03 | Evaluating Code Slop in Long-Horizon Coding Agents | [论文](https://arxiv.org/abs/2612.01914) | 主动态；时间回补 v1 2026-12-01 UTC；维护性指标、监控触发清理及模型依赖。 |
+| 2026-12-03 | RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction? | [论文](https://arxiv.org/abs/2612.00957) · [项目](https://robosimready.github.io/) · [代码](https://github.com/RoboSimReady/code) · [数据](https://huggingface.co/datasets/RoboSimReady/benchmark) | 主动态；时间回补 v1 2026-12-01 UTC；Real2Sim物理验收及损坏资产负对照；许可未核实。 |
+| 2026-12-03 | Context Clash: Prevalence and Limits of Lightweight Detectors for Cross-Tool Coding-Agent Instruction Conflicts | [论文](https://arxiv.org/abs/2612.00485) | 主动态；时间回补 v1 2026-11-30 UTC；跨工具指令冲突与轻量检测局限。 |
+| 2026-12-03 | ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation | [论文](https://arxiv.org/abs/2612.00146) | 主动态；时间回补 v1 2026-11-30 UTC；动作预览、局部纠正及残差适配。 |
+| 2026-12-03 | STAPIN and PinSight: Extending Intel Pin with Source-Level Semantics for AI-Assisted Program Analysis | [论文](https://arxiv.org/abs/2612.00363) · [配套仓库](https://github.com/hgpatil/PinSight) · [制品DOI](https://doi.org/10.5281/zenodo.24290975) | AI 附属框架/组件；时间回补 v1 2026-11-30 UTC；BSD配套仓库、专有Core；制品未下载。 |
+| 2026-12-03 | AI Coding 实战技巧精选：CTest FAIL_REGULAR_EXPRESSION 检测错误输出 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/FAIL_REGULAR_EXPRESSION.html) | AI Coding 实战技巧精选；工程补充回顾；即使退出码为0也可明确拒绝失败标记。 |
+| 2026-12-03 | AI Coding 实战技巧精选：CTest WILL_FAIL 负向配置验收 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/WILL_FAIL.html) | AI Coding 实战技巧精选；工程补充回顾；负向测试、指定错误原因独立检查。 |
 
 ## 维护检查表
 
