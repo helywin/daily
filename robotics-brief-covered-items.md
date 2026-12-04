@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-03（Asia/Shanghai）
+> 最后更新：2026-12-04（Asia/Shanghai）
+>
+> 2026-12-04 新增 6 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 10 条新记录，累计 1,570 条。
 >
 > 2026-12-03 新增 6 条主动态、1 条 AI/LLM 附属框架/组件与 2 条 AI Coding 实战技巧精选，共 9 条新记录，另更新 VFH 经典复盘 1 条，累计 1,560 条。
 >
@@ -1920,6 +1922,16 @@
 | 2026-12-03 | STAPIN and PinSight: Extending Intel Pin with Source-Level Semantics for AI-Assisted Program Analysis | [论文](https://arxiv.org/abs/2612.00363) · [配套仓库](https://github.com/hgpatil/PinSight) · [制品DOI](https://doi.org/10.5281/zenodo.24290975) | AI 附属框架/组件；时间回补 v1 2026-11-30 UTC；BSD配套仓库、专有Core；制品未下载。 |
 | 2026-12-03 | AI Coding 实战技巧精选：CTest FAIL_REGULAR_EXPRESSION 检测错误输出 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/FAIL_REGULAR_EXPRESSION.html) | AI Coding 实战技巧精选；工程补充回顾；即使退出码为0也可明确拒绝失败标记。 |
 | 2026-12-03 | AI Coding 实战技巧精选：CTest WILL_FAIL 负向配置验收 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/WILL_FAIL.html) | AI Coding 实战技巧精选；工程补充回顾；负向测试、指定错误原因独立检查。 |
+| 2026-12-04 | DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping | [论文](https://arxiv.org/abs/2611.40511) · [DOI](https://doi.org/10.1109/TMECH.2026.3743676) · [项目](https://haodazhu.com/projects/dalio/) · [仓库](https://github.com/hku-mars/DALIO) | 主动态；时间回补 v1 2026-11-30 UTC，v2 12-02，12-03代码访问进展；按需几何配准、退化抑制、MultiMap；源码需申请。 |
+| 2026-12-04 | EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying | [论文](https://arxiv.org/abs/2612.04361) · [项目](https://chloeqxq.github.io/egoco/) | 主动态；时间回补 v1 2026-12-02 UTC；物体中心协作、双人形搬运、代码待发布。 |
+| 2026-12-04 | T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics | [论文](https://arxiv.org/abs/2612.03242) · [代码](https://github.com/Zeyuu0920/real-time-T2S-MPC) | 主动态；时间回补 v1 2026-12-02 UTC；双时间尺度神经残差与MPC；仿真代码、许可未核实。 |
+| 2026-12-04 | RACE: Real-Time Adaptive Camera Calibration via Control Theory | [论文](https://arxiv.org/abs/2612.02807) | 主动态；时间回补 v1 2026-12-01 UTC；Lyapunov在线相机内参估计与ORB-SLAM3。 |
+| 2026-12-04 | SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation | [论文](https://arxiv.org/abs/2612.02556) | 主动态；时间回补 v1 2026-12-01 UTC；10/40 Hz异步规划与接触修正、模块推理优化。 |
+| 2026-12-04 | MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing | [论文](https://arxiv.org/abs/2612.02506) · [配套代码](https://github.com/relai-ai/agent-eval-loop) | 主动态；时间回补 v1 2026-11-30 UTC；测试通过、可合并、可信性及重复评测。 |
+| 2026-12-04 | Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance (KedgeSpec) | [论文](https://arxiv.org/abs/2612.03493) · [代码](https://github.com/openkedge/kedgespec) | AI 附属框架/组件；时间回补 v1 2026-12-02 UTC；Apache-2.0；Cedar规则、执行契约与义务。 |
+| 2026-12-04 | AI Coding 实战技巧精选：Codex Worktree创建前检查partial clone缺失对象 | [原帖](https://github.com/openai/codex/issues/65151) | AI Coding 实战技巧精选；社区经验 2026-12-02；显式检查缺失对象后再重试固定SHA。 |
+| 2026-12-04 | AI Coding 实战技巧精选：每个Worktree独立数据库测试状态 | [原帖](https://github.com/openai/codex/discussions/59765) | AI Coding 实战技巧精选；社区经验 2026-11-06；共享SQLite掩盖未初始化测试，负向对照。 |
+| 2026-12-04 | An ICP variant using a point-to-line metric (PLICP, Censi, 2008) | [DOI](https://doi.org/10.1109/ROBOT.2008.4543181) · [原文入口](https://authors.library.caltech.edu/records/vcxzb-61e65) · [CSM](https://github.com/AndreaCensi/csm) | 经典论文回顾；二维点到线闭式最小化、初值限制、与退化感知多雷达对照。 |
 
 ## 维护检查表
 
