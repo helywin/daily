@@ -178,7 +178,7 @@ Codex Skill维护者、UI设计Skill及SIP机器人。针对移动端UI，保存
 
 ### Fair Sentence Transformers：减少长文档尾部知识在Embedding中被忽略
 
-补充回顾｜v1 2026-06-01；12月4日公开列表出现修订记录（实际本次修订日期未独立确认，非当日首次发布）。
+补充回顾｜v1 2026-06-01；v4 2026-12-03 12:36:40 UTC，12月4日公开列表收录修订（非当日首次发布）。
 
 [论文](https://arxiv.org/abs/2606.02737) · [作者代码与README](https://github.com/impresso/fair-sentence-transformers)
 
