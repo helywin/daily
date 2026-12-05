@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-04（Asia/Shanghai）
+> 最后更新：2026-12-05（Asia/Shanghai）
+>
+> 2026-12-05 新增 6 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 10 条新记录，累计 1,580 条。
 >
 > 2026-12-04 新增 6 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 10 条新记录，累计 1,570 条。
 >
@@ -1932,6 +1934,17 @@
 | 2026-12-04 | AI Coding 实战技巧精选：Codex Worktree创建前检查partial clone缺失对象 | [原帖](https://github.com/openai/codex/issues/65151) | AI Coding 实战技巧精选；社区经验 2026-12-02；显式检查缺失对象后再重试固定SHA。 |
 | 2026-12-04 | AI Coding 实战技巧精选：每个Worktree独立数据库测试状态 | [原帖](https://github.com/openai/codex/discussions/59765) | AI Coding 实战技巧精选；社区经验 2026-11-06；共享SQLite掩盖未初始化测试，负向对照。 |
 | 2026-12-04 | An ICP variant using a point-to-line metric (PLICP, Censi, 2008) | [DOI](https://doi.org/10.1109/ROBOT.2008.4543181) · [原文入口](https://authors.library.caltech.edu/records/vcxzb-61e65) · [CSM](https://github.com/AndreaCensi/csm) | 经典论文回顾；二维点到线闭式最小化、初值限制、与退化感知多雷达对照。 |
+
+| 2026-12-05 | Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes (CR-GS SLAM) | [论文](https://arxiv.org/abs/2612.06255) · [代码入口](https://github.com/iit-DLSLab/CR-GS-SLAM) | 主动态；时间回补 v1 2026-12-03 UTC；相关残差分组信息修正、RGB-D、源码待核实。 |
+| 2026-12-05 | UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions | [论文](https://arxiv.org/abs/2612.05393) | 主动态；时间回补 v1 2026-12-03 UTC；雷达支持残差、长期LiDAR地图、天气权重。 |
+| 2026-12-05 | FAST-LIVO-RS: Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry | [论文](https://arxiv.org/abs/2611.40722) · [DOI](https://doi.org/10.1109/LRA.2026.3747596) | 主动态；时间回补 v1 2026-11-30 UTC，v3 12-03；按需克隆、逐行光度更新。 |
+| 2026-12-05 | Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It | [论文](https://arxiv.org/abs/2612.04613) | 主动态；时间回补 v1 2026-12-02 UTC；最小修改约束、OES与真实测试边界。 |
+| 2026-12-05 | SkillTide: Managing the Tencent Machine Learning Platform Agent with Evolving Skills | [论文](https://arxiv.org/abs/2612.04441) | 主动态；时间回补 v1 2026-12-02 UTC；证据归因、局部技能修正及持续回归。 |
+| 2026-12-05 | InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning | [论文](https://arxiv.org/abs/2612.04415) · [项目](https://insync-robotics.github.io/) · [代码](https://github.com/InSync-robotics/InSync) | 主动态；时间回补 v1 2026-12-01 UTC；训练时执行前后验证器与高低层协调。 |
+| 2026-12-05 | Attention Calibration for Position-Fair Dense Retrieval (Fair Sentence Transformers) | [论文](https://arxiv.org/abs/2606.02737) · [代码](https://github.com/impresso/fair-sentence-transformers) | AI 附属框架/组件；补充回顾 v1 2026-06-01；12-04公开列表修订；AGPL-3.0；位置注意力校准。 |
+| 2026-12-05 | AI Coding 实战技巧精选：CLI首轮前退出的Worktree会话恢复核查 | [原帖](https://github.com/openai/codex/issues/65387) | AI Coding 实战技巧精选；社区经验 2026-12-03；真实工作树及HEAD保全，不能假定会话持久化。 |
+| 2026-12-05 | AI Coding 实战技巧精选：CTest PROCESSORS 多线程测试并行槽位 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/PROCESSORS.html) | AI Coding 实战技巧精选；工程补充回顾；调度资源声明与过载控制。 |
+| 2026-12-05 | A Tutorial on Graph-Based SLAM (Grisetti et al., 2010) | [IEEE](https://ieeexplore.ieee.org/document/5681215) · [DOI](https://doi.org/10.1109/MITS.2010.939925) · [机构](https://iris.uniroma1.it/handle/11573/137105) | 经典论文回顾；稀疏位姿图与信息矩阵，相关回环误差实验。 |
 
 ## 维护检查表
 
