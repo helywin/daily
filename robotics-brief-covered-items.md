@@ -2,7 +2,7 @@
 
 > 最后更新：2026-12-05（Asia/Shanghai）
 >
-> 2026-12-05 新增 6 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 10 条新记录，累计 1,580 条。
+> 2026-12-05 新增 6 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 10 条新记录，累计 1,580 条；复核补全 Fair Sentence Transformers v4 日期，统计不变。
 >
 > 2026-12-04 新增 6 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 10 条新记录，累计 1,570 条。
 >
@@ -1941,7 +1941,7 @@
 | 2026-12-05 | Don't Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces It | [论文](https://arxiv.org/abs/2612.04613) | 主动态；时间回补 v1 2026-12-02 UTC；最小修改约束、OES与真实测试边界。 |
 | 2026-12-05 | SkillTide: Managing the Tencent Machine Learning Platform Agent with Evolving Skills | [论文](https://arxiv.org/abs/2612.04441) | 主动态；时间回补 v1 2026-12-02 UTC；证据归因、局部技能修正及持续回归。 |
 | 2026-12-05 | InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning | [论文](https://arxiv.org/abs/2612.04415) · [项目](https://insync-robotics.github.io/) · [代码](https://github.com/InSync-robotics/InSync) | 主动态；时间回补 v1 2026-12-01 UTC；训练时执行前后验证器与高低层协调。 |
-| 2026-12-05 | Attention Calibration for Position-Fair Dense Retrieval (Fair Sentence Transformers) | [论文](https://arxiv.org/abs/2606.02737) · [代码](https://github.com/impresso/fair-sentence-transformers) | AI 附属框架/组件；补充回顾 v1 2026-06-01；12-04公开列表修订；AGPL-3.0；位置注意力校准。 |
+| 2026-12-05 | Attention Calibration for Position-Fair Dense Retrieval (Fair Sentence Transformers) | [论文](https://arxiv.org/abs/2606.02737) · [代码](https://github.com/impresso/fair-sentence-transformers) | AI 附属框架/组件；补充回顾 v1 2026-06-01，v4 2026-12-03 UTC；12-04公开列表修订；AGPL-3.0；位置注意力校准。 |
 | 2026-12-05 | AI Coding 实战技巧精选：CLI首轮前退出的Worktree会话恢复核查 | [原帖](https://github.com/openai/codex/issues/65387) | AI Coding 实战技巧精选；社区经验 2026-12-03；真实工作树及HEAD保全，不能假定会话持久化。 |
 | 2026-12-05 | AI Coding 实战技巧精选：CTest PROCESSORS 多线程测试并行槽位 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/PROCESSORS.html) | AI Coding 实战技巧精选；工程补充回顾；调度资源声明与过载控制。 |
 | 2026-12-05 | A Tutorial on Graph-Based SLAM (Grisetti et al., 2010) | [IEEE](https://ieeexplore.ieee.org/document/5681215) · [DOI](https://doi.org/10.1109/MITS.2010.939925) · [机构](https://iris.uniroma1.it/handle/11573/137105) | 经典论文回顾；稀疏位姿图与信息矩阵，相关回环误差实验。 |
