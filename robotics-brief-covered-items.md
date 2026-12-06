@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-05（Asia/Shanghai）
+> 最后更新：2026-12-06（Asia/Shanghai）
+>
+> 2026-12-06 新增 7 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 11 条新记录，累计 1,591 条。
 >
 > 2026-12-05 新增 6 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 10 条新记录，累计 1,580 条；复核补全 Fair Sentence Transformers v4 日期，统计不变。
 >
@@ -1945,6 +1947,17 @@
 | 2026-12-05 | AI Coding 实战技巧精选：CLI首轮前退出的Worktree会话恢复核查 | [原帖](https://github.com/openai/codex/issues/65387) | AI Coding 实战技巧精选；社区经验 2026-12-03；真实工作树及HEAD保全，不能假定会话持久化。 |
 | 2026-12-05 | AI Coding 实战技巧精选：CTest PROCESSORS 多线程测试并行槽位 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/PROCESSORS.html) | AI Coding 实战技巧精选；工程补充回顾；调度资源声明与过载控制。 |
 | 2026-12-05 | A Tutorial on Graph-Based SLAM (Grisetti et al., 2010) | [IEEE](https://ieeexplore.ieee.org/document/5681215) · [DOI](https://doi.org/10.1109/MITS.2010.939925) · [机构](https://iris.uniroma1.it/handle/11573/137105) | 经典论文回顾；稀疏位姿图与信息矩阵，相关回环误差实验。 |
+| 2026-12-06 | Skip the Calibration Dance: Targetless Multi-Eye Hand-Eye Calibration from Routine Robot Motion (MEMS-HEC) | [论文](https://arxiv.org/abs/2612.06050) | 主动态；时间回补 v1 2026-12-03 UTC；多相机多尺度手眼标定、秩与零空间诊断。 |
+| 2026-12-06 | STAR: Sensing Transport Across Regions for Robotic Gas Source Localization | [论文](https://arxiv.org/abs/2612.05331) | 主动态；时间回补 v1 2026-12-03 UTC；浓度及风速净输运、四机器人CO₂实验。 |
+| 2026-12-06 | UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains | [论文](https://arxiv.org/abs/2612.04822) | 主动态；时间回补 v1 2026-12-03 UTC；感知不确定性、置信时序聚合及速度惩罚；仿真。 |
+| 2026-12-06 | An Efficient Autonomous Exploration Method based on Frontier and Space Division for Quadrotors | [论文](https://arxiv.org/abs/2612.06079) | 主动态；时间回补 v1 2026-12-03 UTC；空间分区与前沿探索；仿真。 |
+| 2026-12-06 | HarnessTax: How Much Does the Harness Matter for Coding Agents? | [论文](https://arxiv.org/abs/2612.05657) · [项目](https://harnesstax.github.io/) · [代码入口](https://github.com/HarnessTax/harnesstax) | 主动态；时间回补 v1 2026-12-03 UTC；Codex子代理成本、工具与上下文消融；代码入口未能读取。 |
+| 2026-12-06 | Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls | [论文](https://arxiv.org/abs/2612.05714) | 主动态；时间回补 v1 2026-12-03 UTC；RK3588按矩阵形状CPU/NPU卸载、设备内存预算；源码未核实。 |
+| 2026-12-06 | GateCheck: Executable Semantic Contracts for Silent Failures in Learned Gates and Attention Components | [论文](https://arxiv.org/abs/2612.04394) | 主动态；时间回补 v1 2026-11-30 UTC；门控语义契约、梯度及不变性测试。 |
+| 2026-12-06 | lowfat: slim your command output | [代码](https://github.com/zdk/lowfat) · [Release](https://github.com/zdk/lowfat/releases) | AI 附属框架/组件；工程补充回顾；v0.9.0 2026-10-09；Apache-2.0；本地命令过滤及证据保留。 |
+| 2026-12-06 | AI Coding 实战技巧精选：CTest RESOURCE_GROUPS 硬件资源分配 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/RESOURCE_GROUPS.html) | AI Coding 实战技巧精选；工程补充回顾；设备槽位与实际绑定。 |
+| 2026-12-06 | AI Coding 实战技巧精选：CTest ATTACHED_FILES_ON_FAIL 收集失败诊断 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/ATTACHED_FILES_ON_FAIL.html) | AI Coding 实战技巧精选；工程补充回顾；Dashboard失败附件与本地诊断隔离。 |
+| 2026-12-06 | A New Technique for Fully Autonomous and Efficient 3D Robotics Hand/Eye Calibration (Tsai–Lenz, 1989) | [DOI](https://doi.org/10.1109/70.34770) · [机构](https://research.ibm.com/publications/a-new-technique-for-fully-autonomous-and-efficient-3d-robotics-handeye-calibration) | 经典论文回顾；AX=XB旋转平移分解及多轴运动激励。 |
 
 ## 维护检查表
 
