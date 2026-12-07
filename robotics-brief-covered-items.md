@@ -2,7 +2,7 @@
 
 > 最后更新：2026-12-07（Asia/Shanghai）
 >
-> 2026-12-07 新增 5 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 9 条新记录，累计 1,600 条。
+> 2026-12-07 新增 5 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 9 条新记录，累计 1,600 条；同日复核补全 IDW-LIO 源码、许可、启动入口和 RIEKF 早期版本标识，统计不变。
 >
 > 2026-12-06 新增 7 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 11 条新记录，累计 1,591 条。
 >
@@ -1963,8 +1963,8 @@
 | 2026-12-07 | Learning Visual Navigation Policies through Differentiable Motion Prediction | [论文](https://arxiv.org/abs/2612.04842) | 主动态；时间回补 v1 2026-12-03 UTC；轮足速度执行响应预测、冻结预测器训练视觉导航、Go2真机展示。 |
 | 2026-12-07 | Predict the Product, Not the Observation: Product-Level World Models for Coding Agents (PreVision) | [论文](https://arxiv.org/abs/2612.04946) · [代码](https://github.com/SIMONLQY/PreVision) · [数据](https://huggingface.co/datasets/simonlqy/ProWM-Bench) | 主动态；时间回补 v1 2026-12-03 UTC；产品级测试及渲染预测、独立验收。 |
 | 2026-12-07 | Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation | [论文](https://arxiv.org/abs/2612.04803) · [制品](https://github.com/LIUYOU2015/execution-contract-artifact) | 主动态；时间回补 v1 2026-12-03 UTC；取消后的容器回收、资源全周期核算。 |
-| 2026-12-07 | Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios (IDW-LIO) | [论文](https://arxiv.org/abs/2612.03804) | 主动态；时间回补 v1 2026-12-02 UTC；水平法向逆密度加权、总权重归一化、子体素法向。 |
-| 2026-12-07 | Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection | [论文](https://arxiv.org/abs/2612.01506) | 主动态；时间回补 v1 2026-12-01 UTC；RIEKF协方差预测与前沿局部动作选择。 |
+| 2026-12-07 | Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios (IDW-LIO) | [论文](https://arxiv.org/abs/2612.03804) · [项目](https://michaelgou-cn.github.io/IDW-LIO/) · [代码](https://github.com/MichaelGou-cn/IDW-LIO) | 主动态；时间回补 v1 2026-12-02 UTC；水平法向逆密度加权、总权重归一化、子体素法向；同日复核补全源码、ROS Noetic 启动命令及分组件 GPL-3.0-only/BSD-3-Clause 许可，未实际运行。 |
+| 2026-12-07 | Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection | [论文](https://arxiv.org/abs/2612.01506) · [早期版本 DOI](https://doi.org/10.21203/rs.3.rs-3775174/v1) | 主动态；时间回补 v1 2026-12-01 UTC；RIEKF协方差预测与前沿局部动作选择；arXiv版为实质修订，早期 DOI 访问失败、原始公开日期未核实。 |
 | 2026-12-07 | TraceMetis: Towards Agent Comprehensibility | [论文](https://arxiv.org/abs/2612.05953) · [代码](https://github.com/tencent/tracemetis) · [项目](https://tencent.github.io/TraceMetis/) | AI 附属框架/组件；时间回补 v1 2026-12-03 UTC；MIT；Codex日志目标树、原始证据及分析成本。 |
 | 2026-12-07 | AI Coding 实战技巧精选：异步测试统一虚拟时钟及截止时间抽象 | [原帖](https://github.com/openai/codex/issues/66030) | AI Coding 实战技巧精选；社区经验 2026-12-06；Tokio时钟和真实时钟混用导致偶发失败。 |
 | 2026-12-07 | AI Coding 实战技巧精选：CTest ENVIRONMENT_MODIFICATION隔离测试动态库搜索路径 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/ENVIRONMENT_MODIFICATION.html) | AI Coding 实战技巧精选；工程补充回顾；单测试环境、真实加载验证。 |
