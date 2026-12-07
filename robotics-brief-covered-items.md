@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-06（Asia/Shanghai）
+> 最后更新：2026-12-07（Asia/Shanghai）
+>
+> 2026-12-07 新增 5 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 9 条新记录，累计 1,600 条。
 >
 > 2026-12-06 新增 7 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 11 条新记录，累计 1,591 条。
 >
@@ -1958,6 +1960,15 @@
 | 2026-12-06 | AI Coding 实战技巧精选：CTest RESOURCE_GROUPS 硬件资源分配 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/RESOURCE_GROUPS.html) | AI Coding 实战技巧精选；工程补充回顾；设备槽位与实际绑定。 |
 | 2026-12-06 | AI Coding 实战技巧精选：CTest ATTACHED_FILES_ON_FAIL 收集失败诊断 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/ATTACHED_FILES_ON_FAIL.html) | AI Coding 实战技巧精选；工程补充回顾；Dashboard失败附件与本地诊断隔离。 |
 | 2026-12-06 | A New Technique for Fully Autonomous and Efficient 3D Robotics Hand/Eye Calibration (Tsai–Lenz, 1989) | [DOI](https://doi.org/10.1109/70.34770) · [机构](https://research.ibm.com/publications/a-new-technique-for-fully-autonomous-and-efficient-3d-robotics-handeye-calibration) | 经典论文回顾；AX=XB旋转平移分解及多轴运动激励。 |
+| 2026-12-07 | Learning Visual Navigation Policies through Differentiable Motion Prediction | [论文](https://arxiv.org/abs/2612.04842) | 主动态；时间回补 v1 2026-12-03 UTC；轮足速度执行响应预测、冻结预测器训练视觉导航、Go2真机展示。 |
+| 2026-12-07 | Predict the Product, Not the Observation: Product-Level World Models for Coding Agents (PreVision) | [论文](https://arxiv.org/abs/2612.04946) · [代码](https://github.com/SIMONLQY/PreVision) · [数据](https://huggingface.co/datasets/simonlqy/ProWM-Bench) | 主动态；时间回补 v1 2026-12-03 UTC；产品级测试及渲染预测、独立验收。 |
+| 2026-12-07 | Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation | [论文](https://arxiv.org/abs/2612.04803) · [制品](https://github.com/LIUYOU2015/execution-contract-artifact) | 主动态；时间回补 v1 2026-12-03 UTC；取消后的容器回收、资源全周期核算。 |
+| 2026-12-07 | Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios (IDW-LIO) | [论文](https://arxiv.org/abs/2612.03804) | 主动态；时间回补 v1 2026-12-02 UTC；水平法向逆密度加权、总权重归一化、子体素法向。 |
+| 2026-12-07 | Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection | [论文](https://arxiv.org/abs/2612.01506) | 主动态；时间回补 v1 2026-12-01 UTC；RIEKF协方差预测与前沿局部动作选择。 |
+| 2026-12-07 | TraceMetis: Towards Agent Comprehensibility | [论文](https://arxiv.org/abs/2612.05953) · [代码](https://github.com/tencent/tracemetis) · [项目](https://tencent.github.io/TraceMetis/) | AI 附属框架/组件；时间回补 v1 2026-12-03 UTC；MIT；Codex日志目标树、原始证据及分析成本。 |
+| 2026-12-07 | AI Coding 实战技巧精选：异步测试统一虚拟时钟及截止时间抽象 | [原帖](https://github.com/openai/codex/issues/66030) | AI Coding 实战技巧精选；社区经验 2026-12-06；Tokio时钟和真实时钟混用导致偶发失败。 |
+| 2026-12-07 | AI Coding 实战技巧精选：CTest ENVIRONMENT_MODIFICATION隔离测试动态库搜索路径 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/ENVIRONMENT_MODIFICATION.html) | AI Coding 实战技巧精选；工程补充回顾；单测试环境、真实加载验证。 |
+| 2026-12-07 | A non-divergent estimation algorithm in the presence of unknown correlations (Julier–Uhlmann, 1997) | [DOI](https://doi.org/10.1109/ACC.1997.609105) · [书目](https://www.scilit.com/publications/a7752b0c9b8ba1150ab0aa5656a16d81) | 经典论文回顾；1997 CI原始工作；共用IMU先验的松耦合保守融合。 |
 
 ## 维护检查表
 
