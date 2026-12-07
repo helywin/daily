@@ -100,7 +100,7 @@ A/B：故意在创建请求成功但回复丢失时中断Mock，比较普通取�
 
 时间回补｜v1 2026-12-02 UTC。
 
-[论文](https://arxiv.org/abs/2612.03804) · [完整方法及实验](https://arxiv.org/html/2612.03804v1)
+[论文](https://arxiv.org/abs/2612.03804) · [完整方法及实验](https://arxiv.org/html/2612.03804v1) · [官方项目](https://michaelgou-cn.github.io/IDW-LIO/) · [官方源码](https://github.com/MichaelGou-cn/IDW-LIO)
 
 ### 为什么重要 / 适合谁关注
 
@@ -122,7 +122,26 @@ A/B：故意在创建请求成功但回复丢失时中断Mock，比较普通取�
 | F_U1 | 0.347 | 0.226 | 0.542 |
 | Bridge01 | 42.632 | 17.017 | 31.874 |
 
-i7-13700KF、64GB、Ubuntu 20.04 ROS Noetic上三序列平均处理时间分别4.36、5.51、8.02 ms；不等于RK3588或三雷达延迟。Bridge01仍有较大绝对误差；不能把改善理解为彻底解决退化。完整官方可执行代码未核实。
+i7-13700KF、64GB、Ubuntu 20.04 ROS Noetic上三序列平均处理时间分别4.36、5.51、8.02 ms；不等于RK3588或三雷达延迟。Bridge01仍有较大绝对误差；不能把改善理解为彻底解决退化。复核时已通过 GitHub 独立读取官方 README、共享 launch 文件及三个许可证文件。作者项目页报告 Corridor01 的 2,768 个共同帧中，水平条件数的逐帧最大值均值从 4.602 降至 1.195，96.17% 的帧得到改善；这不是完整六自由度协方差的一致性证明。
+
+### 开源与最小复现（本轮补充核实）
+
+官方仓库包含滤波版（基于 Super-LIO ROS1）、优化版（基于 LIO-SAM 六轴适配）及共享启动包。README 声明滤波版及共享包为 GPL-3.0-only，优化版为 BSD-3-Clause，另含第三方许可。不能将全仓库视为 BSD 许可；闭源产品分发前应逐组件审查。
+
+环境：Ubuntu 20.04 / ROS Noetic、C++17、CMake 3.16+、GTSAM 4.0.3；按[官方 README](https://github.com/MichaelGou-cn/IDW-LIO/blob/main/README.md)准备依赖后：
+
+```bash
+mkdir -p ~/catkin_ws/src && cd ~/catkin_ws/src
+git clone https://github.com/MichaelGou-cn/IDW-LIO.git
+cd ~/catkin_ws
+catkin_make -j2
+source devel/setup.bash
+roslaunch idw_lio idw_lio.launch variant:=f
+# 结束本次运行后可单独启动优化版：
+# roslaunch idw_lio idw_lio.launch variant:=o
+```
+
+在另一终端加载工作空间并回放 [SubT-MRS](https://superodometry.com/datasets) 的 Corridor01 ROS Bag。默认配置为走廊序列；F 版默认始终使用 IDW，关闭子体素法向选项不等于关闭 IDW，真正的权重消融需要独立基线或修改权重实现。保留不同输出目录避免覆盖结果。已核实命令和许可证，未实际下载、编译或运行，未验证 ARM 或 ROS2 兼容性。
 
 ### 工程落地
 
@@ -132,7 +151,7 @@ i7-13700KF、64GB、Ubuntu 20.04 ROS Noetic上三序列平均处理时间分别4
 
 ## 5. RIEKF主动SLAM：用定位不确定性选择下一步，而不是只寻找最近前沿
 
-时间回补｜v1 2026-12-01 UTC。
+时间回补｜arXiv v1 2026-12-01 UTC。作者注明这是较早预印本的实质修订及新增实验；[早期版本 DOI](https://doi.org/10.21203/rs.3.rs-3775174/v1) 本轮访问失败，未确认其首次公开日期。
 
 [论文](https://arxiv.org/abs/2612.01506) · [完整方法](https://arxiv.org/html/2612.01506)
 
