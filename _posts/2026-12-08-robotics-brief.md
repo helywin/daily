@@ -11,7 +11,7 @@ tags: [SLAM, 机器人控制, AI-Coding, 大模型]
 
 ## 摘要
 
-本期读取仓库任务规范和全部1,600条历史记录后选题。最新可核实的arXiv公开列表为2026-12-07：Robotics共110条（61条首次提交），Software Engineering共28条（10条首次提交），Artificial Intelligence共339条（89条首次提交）。先检查近24小时公开批次，再核对原始v1时间；以下六项主动态均提交于12月3—4日UTC，按时间回补标注，不把公开列表刷新等同于论文首次提交。按论文ID、标题、项目及代码链接核对历史索引，六项均未命中。另选一项工程组件、两条实战技巧及一篇经典复盘。
+本期读取仓库任务规范和全部1,600条历史记录后选题。最新可核实的arXiv公开列表为2026-12-07：Robotics共110条（61条首次提交），Software Engineering共28条（10条首次提交），Artificial Intelligence共339条（89条首次提交）。先检查近24小时公开批次，再核对原始v1时间；以下六项主动态均提交于12月3—4日UTC，按时间回补标注，不把公开列表刷新等同于论文首次提交。按论文ID、标题、项目及代码链接核对历史索引，六项均未命中。另选两项工程组件、两条实战技巧及一篇经典复盘。同日复核时发现文章已存在而覆盖索引仍为前一日版本；保留原六项主动态，补充Jinx并补齐当天索引。
 
 最值得关注：LiV3R统一图像和点云配准，适合作为跨模态粗重定位候选生成器；APC在采样MPC中同时维护多种绕障方案；OmniSVIn以双鱼眼与IMU实现长时间全向跟踪，但实际公开代码尚未就绪；ReviewBench-M揭示维护性重构在测试全绿时依然可能失败。
 
@@ -197,6 +197,31 @@ Insta360 X5双鱼眼和IMU → 遥测时间同步 → Double Sphere投影 → �
 
 对SIP知识积累，可先由人工审核结构化事实，再保存原文来源、适用版本、冲突及撤回。对Codex/T3 Code可试验项目级事实与决策记录，但不自动把日志中的指令当作开发规则。用100条合成中文事实，对比SQLite简单事实表、全文搜索和该框架的有效时间查询、撤回后误召回率、跨用户隔离及P95。项目仍为Alpha，官方也明确真实模型QA与完整业务成本验收尚未完成；没有核实可比较的正式准确率和延迟，不把本地示例当作性能基准。
 
+### Jinx：提交PR之前先检查其他Agent是否已经做了同一件事
+
+时间回补｜v1 2026-12-04 UTC，12月7日公开列表。[论文](https://arxiv.org/abs/2612.07624) · [MIT源码](https://github.com/ReviewDebtZero/rd0-jinx) · [用户手册](https://github.com/ReviewDebtZero/rd0-jinx/blob/main/docs/USERS_GUIDE.md)
+
+对于T3 Code多工作树或多人并行开发，两个Agent可能独立实现同一个Issue，造成重复审查。Jinx（曾名AgentDup）先清除PR模板文字，再根据标题、描述、Issue链接、变更文件与行范围、相同新增行等信号排序候选，使用随包提供的小型逻辑回归权重给出匹配理由。默认无需LLM、GPU或模型API Key；可选本地MiniLM。读取实时PR列表需要GitHub授权，离线队列文件则不需要。
+
+作者报告341个来自8个大仓库的人工标注重复PR，Top-1为72%，Top-5为92%；默认阈值实际只警告其中29%。另一项313条历史Agent重复PR回放中，默认配置Top-1为91.7%、非重复PR误报警率1.9%，简单链接规则分别为93.6%和1.2%。因此复杂模型并不总优于Issue链接去重，排序指标也不等于告警召回率。
+
+最低运行入口（先审查源码，在独立虚拟环境安装；安装需要联网）：
+
+    git clone https://github.com/ReviewDebtZero/rd0-jinx.git
+    cd rd0-jinx
+    python -m venv .venv
+    source .venv/bin/activate
+    pip install -e ./packages/rd0-jinx
+    jinx check packages/rd0-jinx/examples/new_pr.json --open-queue packages/rd0-jinx/examples/open_prs.jsonl --top 2
+
+真实工程分支上，可在开PR之前使用：
+
+    jinx precheck --base origin/master --exit-code
+
+仅针对使用master的仓库；其他仓库替换为实际基线。命令读取当前分支差异及GitHub开放PR，匹配返回1、队列读取失败返回2。警告后应人工核对，不自动关闭或修改别人的PR。默认Action不执行PR代码，但其评论权限与私有仓库数据仍需独立管控；作者说明尚无外部维护者部署验证。
+
+建议与简单Issue关联规则做A/B，对比真正重复PR的告警召回、误报、节省审查时间、GitHub调用量及P95。对于仅有少量任务的个人仓库，简单规则可能已经足够。已核实仓库、许可证、CLI安装和用法，未实际安装运行。
+
 ## AI Coding 实战技巧精选
 
 ### 技巧1｜给Codex配置检查加入必失败的负对照
@@ -266,6 +291,7 @@ AI Coding方面，把测试通过、维护性、真实性能分别验收。Agent
 | P0 | Agent Memory | 双时间事实、删除回放、权限隔离 |
 | P1 | OmniSVIn | 跨视角误回环、同步及跟踪恢复 |
 | P1 | DejaVenu | 设备变更、语义误关联、地图解耦 |
+| P1 | Jinx | 重复PR告警召回、误报和审查成本 |
 | P1 | 迭代Profile | 正确性、P99和实际热点变化 |
 | P2 | 弹性带复盘 | 模式切换及局部规划失效恢复 |
 | P2 | 两条实战技巧 | 配置负对照和真实数据依赖 |
@@ -274,4 +300,4 @@ AI Coding方面，把测试通过、维护性、真实性能分别验收。Agent
 
 公开列表：[Robotics](https://arxiv.org/list/cs.RO/new) · [Software Engineering](https://arxiv.org/list/cs.SE/new) · [Artificial Intelligence](https://arxiv.org/list/cs.AI/new)。各章节已附一手论文、项目及文档。
 
-检索限制：AutoScalene代码入口与Agent Memory Release页面访问失败；OmniSVIn项目页代码及数据待发布，DejaVenu项目页确认代码及数据私有。LiV3R、APC完整可执行实现尚未核实。GoodCodeBench及Agent Memory的公开README和入口已核实，未实际安装、编译或运行，不调用Codex。实验数据均为作者报告。
+检索限制：Elastic Bands DOI页面需要JavaScript验证，作者机构书目可访问但原PDF获取失败；AutoScalene代码入口与Agent Memory Release页面访问失败；OmniSVIn项目页代码及数据待发布，DejaVenu项目页确认代码及数据私有。LiV3R、APC完整可执行实现尚未核实。GoodCodeBench及Agent Memory的公开README和入口已核实，未实际安装、编译或运行，不调用Codex。实验数据均为作者报告。
