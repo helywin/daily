@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-07（Asia/Shanghai）
+> 最后更新：2026-12-08（Asia/Shanghai）
+>
+> 2026-12-08 新增 6 条主动态、2 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选，共 10 条新记录，另更新 Elastic Bands 经典复盘 1 条，累计 1,610 条；同日复核补全已归档正文的覆盖索引并增加 Jinx。
 >
 > 2026-12-07 新增 5 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 9 条新记录，累计 1,600 条；同日复核补全 IDW-LIO 源码、许可、启动入口和 RIEKF 早期版本标识，统计不变。
 >
@@ -1280,7 +1282,7 @@
 | 2026-10-11 | TestPrism: Rethinking Test Evaluation Beyond a Single Reference | [来源](https://arxiv.org/abs/2610.12289) | 时间回补；v1 2026-10-08；300任务3000实现；单reference成功59.67%而Joint Success仅28.00%。 |
 | 2026-10-11 | AI Coding 实战技巧精选：JetBrains Copilot MCP 按需手动启动 | [来源](https://github.blog/changelog/2026-10-10-new-controls-and-chat-improvements-in-copilot-for-jetbrains/) | AI Coding 实战技巧精选；GitHub 2026-10-10；关闭MCP auto startup，IDE更新需JetBrains 2025.2+。 |
 | 2026-10-11 | AI Coding 实战技巧精选：Copilot Code Review 组织计费与授权触发控制 | [来源](https://github.blog/changelog/2026-10-08-copilot-code-review-new-organization-billing-options-and-controls/) | AI Coding 实战技巧精选；GitHub 2026-10-08；组织AI Credits付费开关/预算；限制外部个人许可发起review。 |
-| 2026-10-11 | Elastic Bands: Connecting Path Planning and Control (Quinlan & Khatib 1993) | [来源](https://doi.org/10.1109/ROBOT.1993.291936) | 经典论文回顾；ICRA 1993；全局无碰撞路径作可变形Elastic Band，内外力适配局部传感器障碍；与2DGS/STAG比较。 |
+| 2026-12-08 | Elastic Bands: Connecting Path Planning and Control (Quinlan & Khatib 1993) | [来源](https://doi.org/10.1109/ROBOT.1993.291936) | 经典复盘；首次覆盖 2026-10-11；ICRA 1993；全局无碰撞路径作可变形Elastic Band，内外力适配局部传感器障碍；与2DGS/STAG比较。；2026-12-08 从APC多模态候选、拓扑保持及局部重规划角度复盘。 |
 
 
 | 2026-10-12 | Does Dynamic-Point Filtering Help When Texture Is Scarce? A Controlled Study of ORB-SLAM2 Front-Ends in Synthetic Indoor Scenes | [论文](https://arxiv.org/abs/2610.10564) · [代码](https://github.com/felixxxue/texture-dynamics-slam) | 时间回补；v1 2026-10-02；24序列720实验；低纹理时动态过滤可能减少可用静态点并损害跟踪完整性。 |
@@ -1969,6 +1971,16 @@
 | 2026-12-07 | AI Coding 实战技巧精选：异步测试统一虚拟时钟及截止时间抽象 | [原帖](https://github.com/openai/codex/issues/66030) | AI Coding 实战技巧精选；社区经验 2026-12-06；Tokio时钟和真实时钟混用导致偶发失败。 |
 | 2026-12-07 | AI Coding 实战技巧精选：CTest ENVIRONMENT_MODIFICATION隔离测试动态库搜索路径 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/ENVIRONMENT_MODIFICATION.html) | AI Coding 实战技巧精选；工程补充回顾；单测试环境、真实加载验证。 |
 | 2026-12-07 | A non-divergent estimation algorithm in the presence of unknown correlations (Julier–Uhlmann, 1997) | [DOI](https://doi.org/10.1109/ACC.1997.609105) · [书目](https://www.scilit.com/publications/a7752b0c9b8ba1150ab0aa5656a16d81) | 经典论文回顾；1997 CI原始工作；共用IMU先验的松耦合保守融合。 |
+| 2026-12-08 | LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision | [论文](https://arxiv.org/abs/2612.07129) | 主动态；时间回补 v1 2026-12-04 UTC；跨模态粗配准、伪LiDAR预训练；源码权重未核实。 |
+| 2026-12-08 | Annealed Particle Consensus for Multimodal Motion Planning (APC) | [论文](https://arxiv.org/abs/2612.07001) · [项目](https://smrg-aist.github.io/proj_mz_apc/) | 主动态；时间回补 v1 2026-12-04 UTC；多模态采样MPC、局部共识和退火排斥。 |
+| 2026-12-08 | OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM | [论文](https://arxiv.org/abs/2612.06509) · [项目](https://omnisvin.github.io/) | 主动态；时间回补 v1 2026-12-03 UTC；双鱼眼、Double Sphere、地标保留和跨相机回环；项目页代码数据待发布。 |
+| 2026-12-08 | DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments | [论文](https://arxiv.org/abs/2612.06469) · [项目](https://ai4ce.github.io/DejaVenu/) | 主动态；时间回补 v1 2026-12-03 UTC；RGB语义地点图及动态记忆；代码数据私有。 |
+| 2026-12-08 | ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews (GoodCodeBench) | [论文](https://arxiv.org/abs/2612.07307) · [代码](https://github.com/PeiYangLiu/GoodCodeBench) | 主动态；时间回补 v1 2026-12-04 UTC；维护性评测、下游调用者和独立回归；MIT框架。 |
+| 2026-12-08 | Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models | [论文](https://arxiv.org/abs/2612.06881) · [制品入口](https://github.com/SadatHossain01/AutoScalene) | 主动态；时间回补 v1 2026-12-04 UTC；迭代Profile、隐藏热点和正确性；制品入口访问失败。 |
+| 2026-12-08 | Agent Memory (agent-memory-lab) | [代码](https://github.com/agent-memory-lab/agent-memory) · [变更日志](https://github.com/agent-memory-lab/agent-memory/blob/main/CHANGELOG.md) | AI 附属框架/组件；工程补充回顾 v0.1.2 Alpha 2026-10-31；Apache-2.0；证据、双时间记忆和SQLite本地核心。 |
+| 2026-12-08 | Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents (AgentDup) | [论文](https://arxiv.org/abs/2612.07624) · [代码](https://github.com/ReviewDebtZero/rd0-jinx) | AI 附属框架/组件；时间回补 v1 2026-12-04 UTC；MIT；离线重复PR排序、precheck；同日复核新增。 |
+| 2026-12-08 | AI Coding 实战技巧精选：Codex strict-config doctor 配置负对照 | [原帖](https://github.com/openai/codex/issues/66196) | AI Coding 实战技巧精选；社区经验 2026-12-07；临时配置、严格检查及真实退出码。 |
+| 2026-12-08 | AI Coding 实战技巧精选：CTest REQUIRED_FILES 测试数据存在性门控 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/REQUIRED_FILES.html) | AI Coding 实战技巧精选；工程补充回顾；数据缺失不得记为通过。 |
 
 ## 维护检查表
 
