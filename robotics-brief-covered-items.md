@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-08（Asia/Shanghai）
+> 最后更新：2026-12-09（Asia/Shanghai）
+>
+> 2026-12-09 新增 5 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选，共 8 条新记录；另更新 MVSim-SLAM-Bench v2 与 Umeyama 经典复盘各 1 条，累计 1,618 条。
 >
 > 2026-12-08 新增 6 条主动态、2 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选，共 10 条新记录，另更新 Elastic Bands 经典复盘 1 条，累计 1,610 条；同日复核补全已归档正文的覆盖索引并增加 Jinx。
 >
@@ -1763,7 +1765,7 @@
 | 2026-11-19 | EmbedGym: Embedded Firmware Agent with MCU and Peripheral Simulation | [论文](https://arxiv.org/abs/2611.21845) · [项目](https://embedgym.github.io/) | AI 附属框架/组件；时间回补 v1 2026-11-16 UTC；MCU指令级仿真与外设注入；论文声称开源但本轮未核实源码仓库、许可证或安装命令。 |
 | 2026-11-19 | mcpc: Apify Universal MCP CLI for On-Demand Tool Discovery | [源码](https://github.com/apify/mcpc) | AI 附属框架/组件兼 AI Coding 实战技巧精选；工程补充回顾、非当日首发；按需tools-list/tools-get及JSON调用，Linux无钥匙环时需留意凭据文件。 |
 | 2026-11-19 | MCP Inspector v2: Protocol-Level MCP CLI Smoke Testing | [源码](https://github.com/modelcontextprotocol/inspector) · [测试指南](https://github.com/modelcontextprotocol/inspector/blob/main/docs/cli-smoke-testing.md) | AI 附属框架/组件兼 AI Coding 实战技巧精选；工程补充回顾、非当日首发；initialize、tools/list、只读工具测试，需固定Node及Inspector版本。 |
-| 2026-11-19 | Least-Squares Estimation of Transformation Parameters Between Two Point Patterns (Umeyama 1991) | [DOI](https://doi.org/10.1109/34.88573) | 经典论文回顾；1991 IEEE PAMI；SVD求三维点对应刚体/相似变换，外参固定尺度及离群点退化边界。 |
+| 2026-12-09 | Least-Squares Estimation of Transformation Parameters Between Two Point Patterns (Umeyama 1991) | [DOI](https://doi.org/10.1109/34.88573) | 经典论文回顾；1991 IEEE PAMI；SVD求三维点对应刚体/相似变换，外参固定尺度及离群点退化边界。；经典复盘，首次覆盖2026-11-19；本次分析SE(3)/Sim(3)对齐掩盖绝对偏移及尺度误差，与MVSim真值联动。 |
 
 | 2026-11-20 | Facet-SLAM: Real-Time Triangle Splatting SLAM | [论文](https://arxiv.org/abs/2611.23935) · [源码](https://github.com/edward62740/Facet-SLAM) | 主动态；时间回补 v1 2026-11-18 06:23 UTC；RGB-D三角面元GICP跟踪约100FPS，表面Chamfer 1.55→0.86cm；组合许可整体非商业研究。 |
 | 2026-11-20 | Proprioceptive Simultaneous Base and Terrain Elevation Estimation (SBEE) | [论文](https://arxiv.org/abs/2611.24310) | 主动态；时间回补 v1 2026-11-18 12:19 UTC；LI-EKF和足底接触高程地图双向校正，GrandTour 296m ATE 1.062m；作者声明代码待接收后发布。 |
@@ -1902,7 +1904,7 @@
 
 | 2026-12-01 | The Spindle Lidar Codec: Point Cloud Compression for Spinning Lidars | [论文](https://arxiv.org/abs/2611.37689) | 主动态；时间回补 v1 2026-11-27 UTC；保序、受限量化、辅助通道及扫描结构；代码待公开。 |
 | 2026-12-01 | Robot View: Calibrated RGB-D and LiDAR Mapping Across Viewer Restarts on an Articulated Mobile Robot | [论文](https://arxiv.org/abs/2611.35826) | 主动态；时间回补 v1 2026-11-26 UTC；动态外参与地图重启写入门控。 |
-| 2026-12-01 | A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth (MVSim-LIO) | [论文](https://arxiv.org/abs/2611.35334) · [代码](https://github.com/MOLAorg/mvsim_lio_benchmark) · [数据](https://huggingface.co/datasets/MOLAorg/MVSim-SLAM-Bench) | 主动态；时间回补 v1 2026-11-25 UTC；精确模拟真值、配对噪声及快门消融；BSD-3-Clause 代码。 |
+| 2026-12-09 | MVSim-SLAM-Bench: A Simulated LiDAR, Visual and Inertial Benchmark with Exact Trajectory and Map Ground Truth (MVSim-LIO) | [论文](https://arxiv.org/abs/2611.35334) · [代码](https://github.com/MOLAorg/mvsim_lio_benchmark) · [数据](https://huggingface.co/datasets/MOLAorg/MVSim-SLAM-Bench) | 主动态；时间回补 v1 2026-11-25 UTC；精确模拟真值、配对噪声及快门消融；BSD-3-Clause 代码。；首次覆盖2026-12-01，v2 2026-12-06重大更新：相机/GNSS、VIO/LVIO对照、数据v3.2，慢速隧道与开阔地互补性差异。 |
 | 2026-12-01 | S³: Semantic Scale Synthesis for Training-Free Metric Depth from Complementary Foundation Models in Monocular 3DGS SLAM | [论文](https://arxiv.org/abs/2611.35174) | 主动态；时间回补 v1 2026-11-25 UTC；频率融合与语义尺度；弱视差失效。 |
 | 2026-12-01 | Combining Admissible Velocity Propagation with Atlas-RRT for Kinodynamic Motion Planning on Constraint Manifolds | [论文](https://arxiv.org/abs/2611.35232) | 主动态；时间回补 v1 2026-11-25 UTC；流形采样树内联速度传播。 |
 | 2026-12-01 | Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks | [论文](https://arxiv.org/abs/2611.36322) | 主动态；时间回补 v1 2026-11-26 UTC；EXECUTE/DECIDE/GENERATE 类型化工作流。 |
@@ -1981,6 +1983,15 @@
 | 2026-12-08 | Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents (AgentDup) | [论文](https://arxiv.org/abs/2612.07624) · [代码](https://github.com/ReviewDebtZero/rd0-jinx) | AI 附属框架/组件；时间回补 v1 2026-12-04 UTC；MIT；离线重复PR排序、precheck；同日复核新增。 |
 | 2026-12-08 | AI Coding 实战技巧精选：Codex strict-config doctor 配置负对照 | [原帖](https://github.com/openai/codex/issues/66196) | AI Coding 实战技巧精选；社区经验 2026-12-07；临时配置、严格检查及真实退出码。 |
 | 2026-12-08 | AI Coding 实战技巧精选：CTest REQUIRED_FILES 测试数据存在性门控 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/REQUIRED_FILES.html) | AI Coding 实战技巧精选；工程补充回顾；数据缺失不得记为通过。 |
+
+| 2026-12-09 | X-MOS: A Heterogeneous Cross-LiDAR Generalization Framework for Moving Object Segmentation | [论文](https://arxiv.org/abs/2612.10540) · [代码](https://github.com/MinChoi0129/X-MOS) | 主动态；时间回补 arXiv v1 2026-12-07 UTC，ICRA 2026已发表；传感器教师选择、稀疏雷达动态分割；MIT。 |
+| 2026-12-09 | Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal | [论文](https://arxiv.org/abs/2612.11355) | 主动态；时间回补 v1 2026-12-07 UTC；Booster T1平地真机、感知登梯及策略交接仿真；源码未核实。 |
+| 2026-12-09 | Specification Choices for Egocentric SLAM Capture Devices: A Replay Study | [论文](https://arxiv.org/abs/2612.08049) | 主动态；时间回补 v1页面标注2026-10-26，12-08公开列表；多相机同步、三估计器回放对照，脚本待发布。 |
+| 2026-12-09 | How Do Developers Refactor Agents? Types, Technical Debt, and Effects in LangGraph Systems | [论文](https://arxiv.org/abs/2612.08565) · [制品DOI](https://doi.org/10.5281/zenodo.24852614) | 主动态；时间回补 v1 2026-12-05 UTC；并发、缓存、退出门控及上下文重构，制品访问失败。 |
+| 2026-12-09 | When Should the Judge Be Asked? Gating LLM Judges in Rule-Based Root-Cause Attribution for Agent Failures (Tracedown) | [论文](https://arxiv.org/abs/2612.08485) · [制品DOI](https://doi.org/10.5281/zenodo.24850941) | 主动态；时间回补 v1 2026-12-05 UTC；规则优先、裁判门控与归因，制品访问失败。 |
+| 2026-12-09 | Mega-Prompt: Declarative Context Assembly | [论文](https://arxiv.org/abs/2612.08599) · [代码](https://github.com/maxamiri/mega-prompt) | AI 附属框架/组件；时间回补 v1 2026-12-05 UTC；MIT、Bun、声明式上下文、MCP及dry-run，未安装运行。 |
+| 2026-12-09 | AI Coding 实战技巧精选：CTest WORKING_DIRECTORY 独立测试工作目录 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/WORKING_DIRECTORY.html) | AI Coding 实战技巧精选；工程补充回顾；隔离相对路径与测试产物。 |
+| 2026-12-09 | AI Coding 实战技巧精选：CTest LABELS 快速回归与硬件验收分层 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/LABELS.html) | AI Coding 实战技巧精选；工程补充回顾；标签筛选、执行数量及硬件验收边界。 |
 
 ## 维护检查表
 
