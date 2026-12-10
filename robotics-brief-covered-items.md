@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-09（Asia/Shanghai）
+> 最后更新：2026-12-10（Asia/Shanghai）
+>
+> 2026-12-10 新增 7 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 11 条新记录，累计 1,629 条。
 >
 > 2026-12-09 新增 5 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选，共 8 条新记录；另更新 MVSim-SLAM-Bench v2 与 Umeyama 经典复盘各 1 条，累计 1,618 条。
 >
@@ -1992,6 +1994,17 @@
 | 2026-12-09 | Mega-Prompt: Declarative Context Assembly | [论文](https://arxiv.org/abs/2612.08599) · [代码](https://github.com/maxamiri/mega-prompt) | AI 附属框架/组件；时间回补 v1 2026-12-05 UTC；MIT、Bun、声明式上下文、MCP及dry-run，未安装运行。 |
 | 2026-12-09 | AI Coding 实战技巧精选：CTest WORKING_DIRECTORY 独立测试工作目录 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/WORKING_DIRECTORY.html) | AI Coding 实战技巧精选；工程补充回顾；隔离相对路径与测试产物。 |
 | 2026-12-09 | AI Coding 实战技巧精选：CTest LABELS 快速回归与硬件验收分层 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/LABELS.html) | AI Coding 实战技巧精选；工程补充回顾；标签筛选、执行数量及硬件验收边界。 |
+| 2026-12-10 | AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes | [论文](https://arxiv.org/abs/2612.13533) | 主动态；时间回补 v1 2026-12-08 UTC，12-09公开列表；IR投射点抑制、边界特征与相关视差残差，D455低照度。 |
+| 2026-12-10 | RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real | [论文](https://arxiv.org/abs/2612.12589) | 主动态；时间回补 v1 2026-12-08 UTC；标定协方差校准、SAEP联合域随机化。 |
+| 2026-12-10 | Spatiotemporal Synchronisation of an Onboard Multisensor System for Railway Perception and Mapping | [论文](https://arxiv.org/abs/2612.12579) | 主动态；时间回补 v1 2026-12-08 UTC；PTP、帧配对时间差、LightCalibNet。 |
+| 2026-12-10 | Efficient Online Anomaly Recovery from Memory for Robotic Systems | [论文](https://arxiv.org/abs/2612.12156) | 主动态；时间回补 v1 2026-12-07 UTC；MPC故障诊断、有限行为库及闭环验证；仿真。 |
+| 2026-12-10 | Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization | [论文](https://arxiv.org/abs/2612.13150) | 主动态；时间回补 v1 2026-12-08 UTC；当前工作树检索、轨迹监督重排及有界输出，训练权重未核实。 |
+| 2026-12-10 | Coding Agents (Don't) Adhere to Process Requirements | [论文](https://arxiv.org/abs/2612.12229) | 主动态；时间回补 v1 2026-12-08 UTC；流程要求、变异实验与轨迹核验。 |
+| 2026-12-10 | NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language | [论文](https://arxiv.org/abs/2612.11756) | 主动态；补充回顾 v1 2026-11-03 UTC，12-09交叉收录；PostgreSQL完整性、业务逻辑与合法写入误拒绝。 |
+| 2026-12-10 | Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents (agentest) | [论文](https://arxiv.org/abs/2612.11767) · [代码](https://github.com/srpadmanabhuni/agentest) · [数据](https://huggingface.co/datasets/srinivaspadmanabhuni/agentic-ai-test-checklist-110) · [DOI](https://doi.org/10.5281/zenodo.23597877) | AI 附属框架/组件；补充回顾 v1 2026-11-17，12-09公开列表及官方发布活动；Apache-2.0、OTLP/MCP/A2A离线规则；未实际安装。 |
+| 2026-12-10 | AI Coding 实战技巧精选：git blame ignore-revs-file 忽略纯格式化提交 | [官方手册](https://git-scm.com/docs/git-blame) | AI Coding 实战技巧精选；工程补充回顾；只读历史归因、忽略标记及真实diff对照。 |
+| 2026-12-10 | AI Coding 实战技巧精选：CTest COST 长测试优先调度 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/COST.html) | AI Coding 实战技巧精选；工程补充回顾；新工作树并行测试成本、尾部等待及资源边界。 |
+| 2026-12-10 | A note on two problems in connexion with graphs (Dijkstra, 1959) | [DOI](https://doi.org/10.1007/BF01386390) · [机构](https://research.tue.nl/p/en/research-outputs/a-note-on-two-problems-in-connexion-with-graphs) | 经典论文回顾；非负边权、最短路径、有向运动模式及不可达条件。 |
 
 ## 维护检查表
 
