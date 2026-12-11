@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-10（Asia/Shanghai）
+> 最后更新：2026-12-11（Asia/Shanghai）
+>
+> 2026-12-11 新增 6 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选，共 9 条新记录；另更新 D* Lite 经典复盘 1 条，累计 1,638 条。
 >
 > 2026-12-10 新增 7 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 11 条新记录，累计 1,629 条。
 >
@@ -723,7 +725,7 @@
 | 2026-08-30 | FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation | [论文](https://arxiv.org/abs/2608.26645) | 时间回补；v1 2026-08-27；Retry + object-centric Reset skill；CVPR 2026。 |
 | 2026-08-30 | SWE-Prime: Fewer Trajectories, Better Performance | [论文](https://arxiv.org/abs/2608.27449) | 时间回补；v1 2026-08-27；trajectory/segment 两级 SFT 数据筛选。 |
 | 2026-08-30 | When Tool Outputs Become Commands: Separating Action Induction from Runtime Authorization in Tool-Augmented LLM Agents / SARA | [论文](https://arxiv.org/abs/2608.27146) | 时间回补；v1 2026-08-27；tool-output action provenance 与 runtime authorization 分离。 |
-| 2026-08-30 | D* Lite | [AAAI](https://aaai.org/papers/00476-aaai02-072-d-lite/) · [CMU](https://publications.ri.cmu.edu/d-lite) | 经典论文回顾；AAAI 2002；增量启发式重规划与搜索状态复用。 |
+| 2026-12-11 | D* Lite | [AAAI](https://aaai.org/papers/00476-aaai02-072-d-lite/) · [CMU](https://publications.ri.cmu.edu/d-lite) | 经典论文回顾；AAAI 2002；增量启发式重规划与搜索状态复用；首次覆盖2026-08-30；2026-12-11经典复盘：有向通行证书失效与增量重规划。 |
 
 | 2026-08-31 | ESRP: Embodied Scene Rearrangement Planning | [论文](https://arxiv.org/abs/2608.27371) · [项目页](https://pie-lab.cn/ESRP/) · [代码](https://github.com/BIT-PIE/ESRP) | 时间回补；v1 2026-08-27；RA-L 2026；第一视角部分可观场景重排规划。 |
 | 2026-08-31 | Relaxation-Aware Multimodal Sensing of Soft Gripper Driven by Structure-Perception-Learning | [论文](https://arxiv.org/abs/2608.26622) | 时间回补；v1 2026-08-27；RSS 2026；温度耦合黏弹力估计与长期抓持补偿。 |
@@ -2005,6 +2007,15 @@
 | 2026-12-10 | AI Coding 实战技巧精选：git blame ignore-revs-file 忽略纯格式化提交 | [官方手册](https://git-scm.com/docs/git-blame) | AI Coding 实战技巧精选；工程补充回顾；只读历史归因、忽略标记及真实diff对照。 |
 | 2026-12-10 | AI Coding 实战技巧精选：CTest COST 长测试优先调度 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/COST.html) | AI Coding 实战技巧精选；工程补充回顾；新工作树并行测试成本、尾部等待及资源边界。 |
 | 2026-12-10 | A note on two problems in connexion with graphs (Dijkstra, 1959) | [DOI](https://doi.org/10.1007/BF01386390) · [机构](https://research.tue.nl/p/en/research-outputs/a-note-on-two-problems-in-connexion-with-graphs) | 经典论文回顾；非负边权、最短路径、有向运动模式及不可达条件。 |
+| 2026-12-11 | Tube Certified Motion Planning with Bounded Disturbances via Graphs of Convex Sets | [论文](https://arxiv.org/abs/2612.14810) | 主动态；时间回补 v1 2026-12-09 UTC；时变多面体误差管、凸集合图与闭环仿真。 |
+| 2026-12-11 | SCALE: Correcting Scale Drift with Contamination-Agnostic Loop Closure in Geometric Foundation-Model SLAM | [论文](https://arxiv.org/abs/2612.14392) | 主动态；时间回补 v1 2026-12-09 UTC；尺度与位姿解耦、离线回环及回退。 |
+| 2026-12-11 | WOLF: Monocular Visual-Wheel Odometry with SE(3)-Lifted Wheel Motion using Foundation Model-based Ground Surface Estimation | [论文](https://arxiv.org/abs/2612.14306) · [代码入口](https://github.com/Hyunho111/WOLF) | 主动态；时间回补 v1 2026-12-09 UTC；地面法向提升轮速、异步深度；代码访问失败。 |
+| 2026-12-11 | Tartan*: Scaling Multimodal Perception with 100h of Radar, Thermal, and Event Data | [论文](https://arxiv.org/abs/2612.14077) · [项目](https://tartanstar.github.io/) · [数据文档](https://radarml.github.io/tartanstar/dataset/) · [SDK](https://github.com/RadarML/tartanstar) | 主动态；时间回补 v1 2026-12-08 UTC；109小时异构同步数据，SDK访问失败。 |
+| 2026-12-11 | Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors | [论文](https://arxiv.org/abs/2612.14063) · [代码](https://github.com/k-shenbagaraj/learn-from-color) · [项目](https://k-shenbagaraj.github.io/learn-from-color/) | 主动态；时间回补 v1 2026-12-08 UTC；角度规范化、颜色监督蒸馏、ROS2推理；训练代码待公开。 |
+| 2026-12-11 | MiniMax Code: Harness Engineering for Agent Efficiency | [论文](https://arxiv.org/abs/2612.13801) · [代码](https://github.com/MiniMax-AI/minimax-code) | 主动态；时间回补 v1 2026-12-08 UTC；同一M4模型框架效率对照；MIT，不推荐切换CLI。 |
+| 2026-12-11 | Programmatic Discovery of Physical Dynamics (AutoSim) | [论文](https://arxiv.org/abs/2612.11280) · [代码](https://github.com/SakanaAI/AutoSim) · [项目](https://pub.sakana.ai/autosim/) | AI 附属框架/组件；时间回补 v1 2026-12-07，v2 12-09；Apache-2.0，程序化回归、独立评价器、SQLite；未安装运行。 |
+| 2026-12-11 | AI Coding 实战技巧精选：Codex exec --cloud 非交互任务环境检查 | [PR](https://github.com/openai/codex/pull/65586) | AI Coding 实战技巧精选；0.175.0 2026-12-09；Cloud环境、JSONL与异常终态，未调用模型。 |
+| 2026-12-11 | AI Coding 实战技巧精选：Codex /diff 子目录全工作树审查 | [PR](https://github.com/openai/codex/pull/65094) | AI Coding 实战技巧精选；0.175.0 2026-12-09；全工作树修改与未跟踪文件，独立Git核验。 |
 
 ## 维护检查表
 
