@@ -10,6 +10,19 @@
   const wide = matchMedia('(min-width: 68.01rem)');
   let active = -1;
 
+  // This tiny per-issue list is the only graph data the reader needs.
+  const template = document.getElementById('topic-link');
+  for (const [anchor, end, topic, id, question] of document.getElementById('related-works')?.data || []) {
+    const heading = document.getElementById(anchor);
+    const boundary = end && document.getElementById(end);
+    if (!report.contains(heading) || (end && !report.contains(boundary))) continue;
+    const link = template.content.firstElementChild.cloneNode(true);
+    link.href += '?topic=' + topic + '&item=' + id;
+    link.children[1].textContent = question;
+    if (boundary) boundary.before(link);
+    else report.append(link);
+  }
+
   function setActive() {
     let next = headings.findLastIndex(heading => heading.getBoundingClientRect().top <= 106);
     if (window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2) next = headings.length - 1;

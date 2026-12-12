@@ -249,8 +249,6 @@ svg { vertical-align: middle; flex: none; stroke: currentColor; fill: none; stro
 .query { border-bottom: 1px solid var(--quiet); padding-bottom: .65rem }
 .query input { flex: 1; font: clamp(1.18rem, 2vw, 1.7rem)/1.7 var(--serif) }
 .query button { display: flex; align-items: center; gap: .65rem; min-height: 2.75rem; color: var(--accent); font: 1.1rem/1.5 var(--display) }
-#search-summary { color: var(--quiet); margin: .9rem 0 3rem; overflow-wrap: anywhere }
-#examples h2 { margin-bottom: 1.3rem }
 
 @media (max-width: 72rem) {
   :root { --measure: 88%; --page: 85% }

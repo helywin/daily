@@ -1,12 +1,13 @@
 """Turn a Jekyll build into a folder that also works from a file: URL."""
 
 import base64
-import json
 import os
 import re
 from pathlib import Path
 from shutil import copy2
 from urllib.parse import urlsplit
+
+from build_index import build
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD = ROOT / "_site"
@@ -26,19 +27,15 @@ def relative(url, page):
 def export():
     if not (BUILD / "index.html").exists():
         raise SystemExit("请先运行 bundle exec jekyll build。")
+    build(BUILD, ROOT / ".daily-cache")
     pages = sorted(BUILD.rglob("*.html"))
     for page in pages:
         dest = OUTPUT / page.relative_to(BUILD)
         dest.parent.mkdir(parents=True, exist_ok=True)
         text = LINK.sub(lambda m: m[1] + relative(m[2], page) + '"', page.read_text("utf-8"))
         text = re.sub(r'<link rel="preload" [^>]+as="font"[^>]*>', "", text)
-        # Browsers block fetch() between local files. Only the search page needs the data.
         if page == BUILD / "search/index.html":
-            records = json.loads((BUILD / "search.json").read_text("utf-8"))
-            for issue in records:
-                issue["url"] = relative(issue["url"], page)
-            data = json.dumps(records, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
-            text = text.replace("</body>", f'<script id="offline-index" type="application/json">{data}</script></body>')
+            text = text.replace('data-index="/lookup/"', 'data-index="../lookup/"')
         dest.write_text(text, encoding="utf-8")
     for source in [BUILD / "feed.xml", *(BUILD / "assets").rglob("*")]:
         if source.is_file():
@@ -52,6 +49,16 @@ def export():
                 dest.write_text(css, encoding="utf-8")
             else:
                 copy2(source, dest)
+    # Local browsers can load scripts from sibling folders even when fetch()
+    # is denied. Keep unchanged pages in place on subsequent exports.
+    for source in (BUILD / "lookup").rglob("*.js"):
+        dest = OUTPUT / source.relative_to(BUILD)
+        if not dest.exists() or dest.stat().st_mtime_ns != source.stat().st_mtime_ns:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            copy2(source, dest)
+    for stale in (OUTPUT / "lookup").rglob("*.js"):
+        if not (BUILD / stale.relative_to(OUTPUT)).exists():
+            stale.unlink()
     print(f"{len(pages)} 页  {(OUTPUT / 'index.html').as_uri()}")
 
 

@@ -6,21 +6,53 @@ permalink: /search/
 <section class="shelf search">
   <header class="page-title">
     <h1>全文搜索</h1>
-    <p>检索 {{ site.posts.size }} 期日报的标题、摘要、标签和正文</p>
+    <p>查阅 {{ site.posts.size }} 期日报的标题、摘要、标签和正文。</p>
     {% include tide.html %}
   </header>
-  <form role="search" class="query" data-index="{{ '/search.json' | relative_url }}">
-    <label for="search-input" class="sr">搜索关键词</label>
+  <form role="search" class="query" data-index="{{ '/lookup/' | relative_url }}">
+    <label for="search-input" class="sr">搜索标题、摘要、标签和正文，空格分隔的词须在同一期出现</label>
     <input id="search-input" name="q" type="search" placeholder="输入关键词，空格分隔多个词" autocomplete="off" maxlength="200" aria-describedby="search-summary">
     <button type="submit">搜索 {% include lens.html %}</button>
   </form>
-  <p id="search-summary" role="status">多个关键词须在同一期内同时出现。</p>
+  <div class="query-state">
+    <p id="search-summary" role="status"></p>
+    <a href="{{ '/search/' | relative_url }}" hidden id="show-graph">回到问题图谱 {% include arrow.html %}</a>
+  </div>
   <div id="search-results"></div>
   <button class="jump" type="button" id="more" hidden>查看更多 {% include arrow.html %}</button>
-  <div id="examples">
-    <h2>近期选题</h2>
-    {% for issue in site.posts limit:3 %}{% include issue.html issue=issue %}{% endfor %}
-  </div>
-  <noscript><p>全文搜索需要启用 JavaScript。也可<a href="{{ '/archive/' | relative_url }}">按日期浏览归档</a>。</p></noscript>
+  <section class="discovery" aria-labelledby="graph-title" hidden>
+    <div class="atlas-bar">
+      <h2 id="graph-title">问题图谱</h2>
+      <nav aria-label="选择领域" id="domains"></nav>
+    </div>
+    <div class="inquiry">
+      <h3 id="question"></h3>
+      <details class="questions">
+        <summary>换个问题 <svg viewBox="0 0 14 8" width="14" height="8" aria-hidden="true"><path d="m1 1 6 6 6-6"/></svg></summary>
+        <nav aria-label="同一领域的问题" id="alternatives"></nav>
+      </details>
+    </div>
+    <div class="explore">
+      <div class="branches">
+        <div class="tree">
+          <svg aria-hidden="true" class="paths" preserveAspectRatio="none"></svg>
+          <div id="works" role="group" aria-labelledby="question"></div>
+        </div>
+        <div class="browse">
+          <button type="button" id="previous-set" hidden>上一组</button>
+          <button type="button" id="next-set" hidden>换一组 {% include arrow.html %}</button>
+          <button type="button" id="compare" hidden>对照阅读</button>
+        </div>
+      </div>
+      <div id="evidence" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <div class="follow" hidden>
+      <h4>接着读</h4>
+      <nav aria-label="接着读"></nav>
+    </div>
+  </section>
+  <noscript><p>搜索和图谱需要启用 JavaScript。也可<a href="{{ '/archive/' | relative_url }}">按日期浏览归档</a>。</p></noscript>
 </section>
+<script src="{{ '/assets/js/lookup.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/graph.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/search.js' | relative_url }}" defer></script>

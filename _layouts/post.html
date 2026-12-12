@@ -10,7 +10,8 @@ layout: default
 {% endif %}
 {% assign sections = report | split: '<h2 ' %}
 {% assign length = report | strip_html | strip_newlines | remove: ' ' | size %}
-<article class="post">
+{% capture entry %}{"date":{{ page.date | date: '%F' | jsonify }},"url":{{ page.url | relative_url | jsonify }},"title":{{ page.title | jsonify }},"tags":{{ page.tags | join: ' ' | jsonify }},"description":{{ page.description | strip_html | jsonify }},"related":{{ page.related | jsonify }}}{% endcapture %}
+<article class="post" data-entry="{{ entry | escape }}">
   <header class="cover report-title">
     <div class="opening">
       <h1{% if old_id %} id="{{ old_id }}"{% endif %}>
@@ -57,6 +58,7 @@ layout: default
     </aside>
     <div class="spine" aria-hidden="true">{{ page.date | date: '%Y.%m.%d' }}</div>
     <div class="column">
+      <template id="topic-link"><a class="topic-link" href="{{ '/search/' | relative_url }}"><span>同题阅读</span><span></span>{% include arrow.html %}</a></template>
       <div class="post-content" id="article-content">{{ report }}</div>
       <nav class="post-nav" aria-label="相邻日报">
         {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">{% include arrow.html %}<span>上一期 <time>{{ page.previous.date | date: '%m.%d' }}</time></span></a>{% endif %}

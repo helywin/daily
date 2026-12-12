@@ -32,8 +32,12 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <script src="{{ '/assets/js/theme.js' | relative_url }}" defer></script>
   <script src="{{ '/assets/js/tide.js' | relative_url }}" defer></script>
+  {% if page.url == '/search/' %}
+  <link rel="stylesheet" href="{{ '/assets/css/search.css' | relative_url }}">
+  {% endif %}
   {% if page.layout == 'post' %}
   <link rel="stylesheet" href="{{ '/assets/css/post-toc.css' | relative_url }}">
+  <script id="related-works" src="{{ '/lookup/r/' | relative_url }}{{ page.date | date: '%F' }}.js" defer></script>
   <script src="{{ '/assets/js/reader.js' | relative_url }}" defer></script>
   {% endif %}
 </head>

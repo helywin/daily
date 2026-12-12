@@ -20,13 +20,37 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 12
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Prepare output directory
+        run: mkdir -p _site
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
           source: ./
           destination: ./_site
+      - name: Restore search and topic index
+        id: lookup
+        uses: actions/cache/restore@v5
+        with:
+          path: |
+            .daily-cache/data.sqlite
+            _site/lookup
+          key: daily-lookup-v3-${{ github.sha }}
+          restore-keys: daily-lookup-v3-
+      - name: Index changed reports
+        id: index
+        run: python3 tools/build_index.py
+      - name: Cache updated index
+        if: steps.index.outputs.updated == 'true' && steps.lookup.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v5
+        with:
+          path: |
+            .daily-cache/data.sqlite
+            _site/lookup
+          key: ${{ steps.lookup.outputs.cache-primary-key }}
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 

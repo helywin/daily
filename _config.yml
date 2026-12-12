@@ -9,6 +9,7 @@ markdown: kramdown
 highlighter: rouge
 future: true
 show_excerpts: true
+keep_files: [lookup]
 
 collections:
   posts:

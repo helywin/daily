@@ -6,3 +6,5 @@ vendor/
 .impeccable/review/
 preview/
 daily-preview.zip
+.daily-cache/
+tools/__pycache__/

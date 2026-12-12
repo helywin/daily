@@ -1,0 +1,145 @@
+/* The question and the excerpt share a spread. The line drawing follows
+   the measured line breaks of the actual project names. */
+.search .page-title { padding-block: clamp(2.3rem, 4.2vw, 4rem) clamp(2.6rem, 3.8vw, 4.4rem) }
+.search .page-title p { margin-top: .75rem }
+.search .page-title .tide { right: -28%; width: 90%; height: 132%; top: -14% }
+.query-state { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; color: var(--quiet) }
+.query-state:has(#search-summary:not(:empty)) { padding-block: 1rem 2.3rem }
+#show-graph,.explore-link { display: inline-flex; width: fit-content; min-height: 2.75rem; gap: .8rem; align-items: center; color: var(--accent); font-family: var(--serif) }
+:is(#show-graph,.explore-link):hover { color: var(--ink) }
+#search-results .issue { grid-template-columns: 7rem minmax(0,1fr) }
+#search-results .explore-link { position: relative }
+#search-results p { max-width: 48em }
+.explore-link { margin-top: .35rem; font-size: .96rem; text-decoration: underline; text-underline-offset: .32em; text-decoration-color: var(--line) }
+.explore-link:hover { text-decoration-color: currentColor }
+.discovery { margin-top: clamp(2.4rem, 4vw, 4rem) }
+.discovery:has(#question:empty) { visibility: hidden }
+.atlas-bar,.inquiry,#domains,.browse,.source-line { display: flex; align-items: center }
+.atlas-bar,.inquiry { justify-content: space-between; gap: 1.25rem }
+.atlas-bar { border-bottom: 1px solid var(--line); padding-bottom: .5rem }
+.atlas-bar h2 { font-size: clamp(1.25rem, 1.6vw, 1.65rem); letter-spacing: .12em }
+#domains { color: var(--quiet); gap: clamp(1.25rem, 3.3vw, 3.4rem); font: 1.02rem/1.6 var(--display); letter-spacing: .05em }
+#domains a { display: flex; position: relative; min-height: 2.75rem; align-items: center }
+#domains a[aria-current] { color: var(--accent) }
+#domains a[aria-current]::after { content: ""; position: absolute; inset: auto 0 calc(-.5rem - 1px); height: 2px; background: currentColor }
+.inquiry { position: relative; margin: clamp(1.6rem, 2.6vw, 2.75rem) 0 1.6rem }
+#question { font: 400 clamp(1.55rem, 2.45vw, 2.6rem)/1.45 var(--serif); letter-spacing: .035em; text-wrap: pretty }
+.questions { flex: none; color: var(--quiet) }
+.questions summary,.browse button { display: flex; min-height: 2.75rem; align-items: center; gap: .65rem; font: 1rem/1.5 var(--display); letter-spacing: .05em }
+.questions summary { list-style: none }
+.questions summary::-webkit-details-marker { display: none }
+.questions[open] summary svg { transform: rotate(180deg) }
+#alternatives {
+  position: absolute;
+  z-index: 3;
+  right: 0;
+  top: 100%;
+  background: var(--paper);
+  border-block: 1px solid var(--quiet);
+  padding: .5rem 1rem;
+  width: min(100%, 25rem);
+  color: var(--ink);
+}
+#alternatives a,.follow a { display: flex; min-height: 2.85rem; align-items: center; padding-block: .5rem; font: 1.04rem/1.65 var(--serif); overflow-wrap: anywhere }
+#alternatives a + a { border-top: 1px solid var(--line) }
+.explore { display: grid; grid-template-columns: minmax(0, 41%) minmax(0, 1fr); gap: 6%; align-items: start }
+.branches { --wires: 36%; --pad: 1rem }
+.tree { display: grid; grid-template-columns: var(--wires) minmax(0, 1fr); column-gap: var(--pad) }
+.paths { width: 100%; height: 100%; stroke: var(--quiet); stroke-width: 1.15; overflow: visible; min-height: 0 }
+.paths path { opacity: .56 }
+.paths circle { fill: var(--paper) }
+.paths .lit { stroke: var(--accent); opacity: 1; stroke-width: 1.5 }
+.paths circle.lit { fill: var(--accent) }
+#works { display: grid }
+#works button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 5rem;
+  min-width: 0;
+  padding-block: .58rem;
+  text-align: left;
+  gap: .16rem;
+  font: clamp(1.12rem, 1.64vw, 1.53rem)/1.35 var(--serif);
+  overflow-wrap: anywhere;
+}
+#works small { color: var(--quiet); font: .91rem/1.6 var(--sans); letter-spacing: .045em }
+#works [aria-pressed="true"],#works [aria-pressed="true"] small { color: var(--accent) }
+#works :disabled { cursor: default }
+#works :disabled small::after { content: " · 已固定" }
+.browse { margin-top: .65rem; gap: .15rem 1.45rem; flex-wrap: wrap; color: var(--quiet) }
+#next-set svg { width: 1.75rem }
+#compare { margin-left: auto; color: var(--accent) }
+#compare:hover { color: var(--ink) }
+#evidence { padding-top: .45rem }
+#evidence[aria-busy="true"] { opacity: .65; transition: opacity .25s ease .25s }
+.extract { overflow-wrap: anywhere }
+.source-line { gap: .45rem 1rem; flex-wrap: wrap; font: 1rem/1.65 var(--display); color: var(--quiet); font-variant-numeric: tabular-nums; letter-spacing: .04em }
+.source-line span { color: var(--accent); font-family: var(--serif) }
+.extract h4 { font: 400 clamp(1.27rem, 1.85vw, 1.78rem)/1.5 var(--serif); margin-block: .68rem .8rem; text-wrap: pretty }
+.extract p,.contrast-question,.related-note { font: 1rem/1.95 var(--sans); color: var(--copy); text-wrap: pretty }
+.extract p { max-width: 39em }
+.extract a { margin-top: 1rem }
+.read-links { display: flex; align-items: center; gap: 1.9rem; flex-wrap: wrap }
+.citation { font: 1rem/2.75rem var(--serif); color: var(--quiet) }
+.related-note { display: block; border-top: 1px solid var(--line); padding-top: .9rem }
+.follow { margin-top: clamp(2.2rem, 5vw, 5rem); padding-top: 1.2rem; border-top: 1px solid var(--line); display: grid; grid-template-columns: 20% 1fr; gap: 1rem }
+.follow h4 { font: 1.2rem/2.4 var(--display); color: var(--quiet); letter-spacing: .09em }
+.follow nav { padding-right: .5rem }
+.follow a { width: fit-content; min-height: 2.95rem; font-size: 1.12rem; text-wrap: pretty }
+.comparing .explore { display: block }
+.comparing .paths { display: none }
+.comparing .tree { display: block }
+.comparing #works { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 1.5rem }
+.comparing .browse { margin-top: 0 }
+.comparing #evidence { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 6%; padding-top: 1.25rem; border-top: 1px solid var(--line); margin-top: .6rem }
+.contrast-question { grid-column: 1 / -1; margin-bottom: 1.6rem; font: 1.18rem/1.85 var(--serif); color: var(--ink) }
+
+@media (max-width: 62rem) {
+  .explore { grid-template-columns: minmax(0, 39%) minmax(0, 1fr); gap: 5% }
+  .branches { --wires: 29%; --pad: .8rem }
+  .browse { column-gap: 1rem }
+  #search-results .issue { grid-template-columns: 6.5rem minmax(0,1fr) }
+}
+@media (max-width: 48rem) {
+  #search-results .issue { grid-template-columns: 1fr }
+  .query-state:has(#search-summary:not(:empty)) { padding-bottom: 1rem }
+  .atlas-bar { display: block; padding: 0 }
+  #domains { justify-content: space-between; margin-top: .45rem; gap: .3rem; font-size: clamp(.86rem, 3.7vw, 1rem); letter-spacing: 0 }
+  #domains a[aria-current]::after { bottom: -1px }
+  .explore,.comparing #evidence { display: block }
+  .tree { max-width: 33rem }
+  .branches { --wires: 25%; --pad: .8rem }
+  #works button { min-height: 4rem; padding-block: .45rem; font-size: 1.18rem; gap: .05rem }
+  #works small { font-size: .86rem }
+  .browse { margin-top: .38rem }
+  #evidence { margin-top: .68rem; padding-top: 1.3rem; border-top: 1px solid var(--line) }
+  .comparing .extract + .extract { border-top: 1px solid var(--line); padding-top: 1.3rem; margin-top: 1.3rem }
+  .comparing #works { grid-template-columns: 1fr }
+  .comparing #works button { display: block; min-height: 2.8rem; font-size: 1.07rem }
+  .comparing #works small { margin-left: .7rem }
+  .follow { display: block; padding-top: .9rem }
+  .follow a { font-size: 1.04rem }
+  .extract p { font-size: .97rem }
+}
+@media (max-width: 42rem) {
+  .search .page-title { padding-block: 1.9rem 2.2rem }
+  .search .page-title .tide { width: 112%; right: -65%; top: -25%; height: 116%; mask-image: radial-gradient(ellipse 76% 66% at 65% 35%, #000 42%, transparent 85%) }
+  .search .page-title p { font-size: .96rem; max-width: 100%; letter-spacing: .01em }
+  .query input { font-size: 1rem }
+  .discovery { margin-top: 1.85rem }
+  .inquiry { display: block; margin: 1.35rem 0 .3rem }
+  #question { font-size: clamp(1.25rem, 5vw, 1.48rem); text-wrap: pretty; letter-spacing: .01em }
+  .questions summary { width: fit-content; gap: .5rem; font-size: .94rem }
+  #alternatives { padding-inline: .3rem; left: 0 }
+  .contrast-question { font-size: 1.08rem; margin-bottom: 1.2rem }
+  .source-line { font-size: .96rem }
+  .extract h4 { font-size: 1.32rem; margin-block: .65rem }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .paths path.lit { animation: current .5s var(--ease) both }
+  .extract { animation: ink .3s var(--ease) both }
+  @keyframes current { from { stroke-dasharray: 0 500 } to { stroke-dasharray: 500 500 } }
+  @keyframes ink { from { opacity: .45; transform: translateY(.24rem) } to { opacity: 1; transform: none } }
+}

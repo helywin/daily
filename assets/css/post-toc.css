@@ -120,6 +120,23 @@ html:not(.js) .reader-options { display: none }
   text-decoration-thickness: 1px;
 }
 .post-content a:hover { text-decoration-color: currentColor }
+.post-content .topic-link {
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  width: fit-content;
+  min-height: 2.75rem;
+  font: 1rem/1.75 var(--serif);
+  text-decoration: none;
+  margin-top: 1.8rem;
+}
+.topic-link span:first-child { color: var(--quiet); flex: none; font-family: var(--display); letter-spacing: .06em }
+.topic-link:hover .arrow { transform: translateX(.3rem) }
+@media (max-width: 36rem) {
+  .post-content .topic-link { gap: .4rem .7rem; display: grid; grid-template-columns: minmax(0,1fr) 2.25rem }
+  .topic-link span:first-child { grid-column: 1 / -1; font-size: .9rem }
+}
+@media print { .post-content .topic-link { display: none } }
 .post-content :is(ul,ol) { padding-left: 1.44em }
 .post-content li + li { margin-top: .5em }
 .post-content li::marker { color: var(--quiet) }

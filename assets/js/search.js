@@ -3,76 +3,22 @@
   const input = document.getElementById('search-input');
   const summary = document.getElementById('search-summary');
   const results = document.getElementById('search-results');
-  const examples = document.getElementById('examples');
+  const showGraph = document.getElementById('show-graph');
   const more = document.getElementById('more');
-  const help = summary.textContent;
-  const decoder = document.createElement('textarea');
-  let index;
+  const discovery = document.querySelector('.discovery');
+  const { load, url, search } = window.DailyIndex;
   let request = 0;
   let timer;
   let composing = false;
-
-  function text(value) {
-    decoder.innerHTML = value;
-    return decoder.value.replace(/\s+/g, ' ').trim();
-  }
   const fold = value => value.normalize('NFKC').toLowerCase();
-  function prepare(post) {
-    const content = text(post.content);
-    let offset = 0;
-    const sections = [];
-    for (const [id, heading] of post.sections || []) {
-      const title = text(heading);
-      const start = content.indexOf(title, offset);
-      if (start < 0) continue;
-      sections.push({ id, title, start, key: fold(title) });
-      offset = start + title.length;
-    }
-    return {
-      url: post.url, date: post.date, sections, content,
-      title: text(post.title), description: text(post.description),
-      body: fold(content),
-      info: fold([post.date, post.tags, post.title, post.description].join(' ')),
-    };
-  }
-  async function load() {
-    const offline = document.getElementById('offline-index');
-    if (offline) return JSON.parse(offline.textContent).map(prepare);
-    const response = await fetch(form.dataset.index);
-    if (!response.ok) throw new Error('HTTP ' + response.status);
-    return (await response.json()).map(prepare);
-  }
 
-  function match(post, terms) {
-    if (!terms.every(term => post.body.includes(term) || post.info.includes(term))) return;
-    // Score the sections within a matching issue. An AND search may span sections.
-    let best;
-    let score = 0;
-    for (const [i, section] of post.sections.entries()) {
-      const body = post.body.slice(section.start, post.sections[i + 1]?.start);
-      const weight = terms.reduce((sum, term) =>
-        sum + (section.key.includes(term) ? 6 : body.includes(term) ? 2 : 0), 0);
-      if (!weight) continue;
-      const rank = weight - (/^(摘要|参考资料|今日结论)$/.test(section.title) ? 1 : 0);
-      if (rank > score) {
-        score = rank;
-        best = section;
-      }
-    }
-    return { post, best, score: score + terms.filter(t => post.info.includes(t)).length };
-  }
-
-  function excerpt({ post, best }, terms) {
-    if (!best) return post.description;
-    const start = best.start + best.title.length;
-    const end = post.sections[post.sections.indexOf(best) + 1]?.start;
-    const body = post.content.slice(start, end);
+  function excerpt(body, terms) {
     const normalized = fold(body);
     const hits = terms.map(t => normalized.indexOf(t)).filter(i => i >= 0);
     const at = hits.length ? Math.min(...hits) : 0;
     const before = body.slice(0, at);
     const boundary = Math.max(before.lastIndexOf('。'), before.lastIndexOf('！'), before.lastIndexOf('？')) + 1;
-    const cut = at - boundary > 75;
+    const cut = at - boundary > 72;
     const from = cut ? at - 38 : boundary;
     let snippet = body.slice(from, from + 155).trim();
     if (body.length > from + 155) {
@@ -81,6 +27,7 @@
     }
     return (cut ? '…' : '') + snippet;
   }
+
   function highlight(node, value, pattern) {
     let start = 0;
     for (const hit of value.matchAll(pattern)) {
@@ -91,70 +38,120 @@
     }
     node.append(value.slice(start));
   }
-  function render(matches, terms) {
-    const pattern = new RegExp(terms.sort((a,b) => b.length - a.length)
-      .map(term => term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'giu');
-    let offset = 0;
-    function page() {
-      const rows = document.createDocumentFragment();
-      for (const hit of matches.slice(offset, offset + 12)) {
-        const { post, best } = hit;
-        const row = document.createElement('article');
-        row.className = 'issue';
-        row.innerHTML = '<time></time><div><h3><a></a></h3><p></p></div>';
-        const date = row.querySelector('time');
-        date.dateTime = post.date;
-        date.textContent = post.date.replaceAll('-', '.');
-        const link = row.querySelector('a');
-        link.href = post.url + (best ? '#' + best.id : '');
-        const lead = post.sections.find(s => /^1\. /.test(s.title));
-        highlight(link, (best || lead || post).title.replace(/^\d+\. /, ''), pattern);
-        highlight(row.querySelector('p'), excerpt(hit, terms), pattern);
-        rows.append(row);
-      }
-      results.append(rows);
-      offset += 12;
-      more.hidden = offset >= matches.length;
+
+  function result([date, path, title, body, card, quote], terms, pattern) {
+    const row = document.createElement('article');
+    row.className = 'issue';
+    row.innerHTML = '<time></time><div><h3><a></a></h3><p></p></div>';
+    const time = row.querySelector('time');
+    time.dateTime = date;
+    time.textContent = date.replaceAll('-', '.');
+    const link = row.querySelector('a');
+    link.href = url(path);
+    highlight(link, title.replace(/^\d+\. /, ''), pattern);
+    const snippet = quote && terms.every(term => fold(title).includes(term)) ? quote : excerpt(body, terms);
+    highlight(row.querySelector('p'), snippet, pattern);
+    if (card) {
+      const [key, id, question] = card;
+      const explore = document.createElement('a');
+      explore.className = 'explore-link';
+      explore.textContent = '同题阅读 · ' + question;
+      explore.href = '?topic=' + key + '&item=' + id;
+      row.querySelector('div').append(explore);
     }
-    page();
-    more.onclick = page;
+    return row;
+  }
+
+  function retry(id, action) {
+    if (id !== request) return;
+    summary.textContent = '这部分数据没能加载，请稍后重试。';
+    more.textContent = '重新加载';
+    more.hidden = false;
+    more.disabled = false;
+    more.onclick = action;
   }
 
   async function run() {
     const id = ++request;
     const query = input.value.trim().slice(0, 200);
-    const url = new URL(location.href);
-    if (query) url.searchParams.set('q', query);
-    else url.searchParams.delete('q');
-    try { history.replaceState(null, '', url); } catch {}
+    const here = new URL(location.href);
+    if (query && !here.searchParams.has('q')) showGraph.href = here.href;
+    if (query) here.searchParams.set('q', query);
+    else here.searchParams.delete('q');
+    if (query) {
+      here.searchParams.delete('topic');
+      here.searchParams.delete('item');
+      here.searchParams.delete('compare');
+    }
+    try { history.replaceState(null, '', here); } catch {}
     results.replaceChildren();
     more.hidden = true;
-    examples.hidden = Boolean(query);
+    more.disabled = false;
+    more.onclick = null;
+    showGraph.hidden = !query;
+    discovery.hidden = Boolean(query);
+    summary.textContent = '';
     if (!query) {
-      summary.textContent = help;
+      const loading = setTimeout(() => {
+        if (request === id) summary.textContent = '正在打开问题图谱…';
+      }, 400);
+      try {
+        await window.DailyGraph.open(here.searchParams);
+        if (request === id) summary.textContent = '';
+      } catch {
+        if (id === request) discovery.hidden = true;
+        retry(id, run);
+      } finally {
+        clearTimeout(loading);
+      }
       return;
     }
-    const terms = [...new Set(fold(query).split(/\s+/))];
-    summary.textContent = '正在搜索…';
-    try {
-      index ||= load();
-      const posts = await index;
+
+    const terms = [...new Set(fold(query).split(/\s+/).filter(Boolean))];
+    const pattern = new RegExp([...terms].sort((a, b) => b.length - a.length)
+      .map(t => t.replace(/[.*+?^$(){}|[\]\\]/g, '\\$&')).join('|'), 'giu');
+    let cursor;
+    let hits = [];
+    let shown = 0;
+
+    async function page() {
       if (id !== request) return;
-      const matches = posts.map(post => match(post, terms)).filter(Boolean)
-        .sort((a, b) => b.score - a.score || b.post.date.localeCompare(a.post.date));
-      summary.textContent = matches.length
-        ? '找到 ' + matches.length + ' 期，点击标题可阅读相关内容。'
-        : '没有找到同时包含这些词的日报。试试减少关键词或换个说法。';
-      render(matches, terms);
-    } catch {
-      index = null;
-      if (id === request) summary.textContent = '搜索索引未能加载。请重新搜索，或按日期查看归档。';
+      more.disabled = true;
+      summary.textContent = '正在搜索…';
+      try {
+        cursor ||= await search(terms);
+        // Bound the work per interaction, including rare combinations that
+        // have no common day in the latest time slice.
+        for (let i = 0; i < 3 && !hits.length && cursor.more; i++) {
+          if (id !== request) return;
+          hits = await cursor.next();
+        }
+        if (id !== request) return;
+        const data = await Promise.all(hits.slice(0, 8).map(hit => load('s/' + hit.day + '/' + hit.section)));
+        if (id !== request) return;
+        results.append(...data.map(section => result(section, terms, pattern)));
+        shown += data.length;
+        hits.splice(0, data.length);
+        more.disabled = false;
+        more.hidden = !hits.length && !cursor.more;
+        more.textContent = hits.length ? '查看更多' : '继续查找更早的日报';
+        if (shown) {
+          summary.textContent = (more.hidden ? '共找到 ' : '已显示 ') + shown + ' 期，点击标题直达相关段落。';
+        } else {
+          summary.textContent = cursor.more ? '这段时间没有匹配项，可以继续往前查。' :
+            '没有找到同时包含这些词的日报。试试减少关键词或换个说法。';
+        }
+      } catch {
+        retry(id, page);
+      }
     }
+    more.onclick = page;
+    await page();
   }
 
   function schedule() {
     clearTimeout(timer);
-    if (!composing) timer = setTimeout(run, 220);
+    if (!composing) timer = setTimeout(run, 200);
   }
   input.addEventListener('compositionstart', () => { composing = true; clearTimeout(timer); });
   input.addEventListener('compositionend', () => { composing = false; schedule(); });
@@ -164,6 +161,11 @@
     clearTimeout(timer);
     run();
   });
-  input.value = new URLSearchParams(location.search).get('q')?.slice(0, 200) || '';
-  if (input.value) run();
+  function restore() {
+    clearTimeout(timer);
+    input.value = new URLSearchParams(location.search).get('q')?.slice(0, 200) || '';
+    run();
+  }
+  window.addEventListener('popstate', restore);
+  restore();
 })();
