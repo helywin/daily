@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-11（Asia/Shanghai）
+> 最后更新：2026-12-12（Asia/Shanghai）
+>
+> 2026-12-12 新增 5 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 9 条新记录，累计 1,647 条。
 >
 > 2026-12-11 新增 6 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选，共 9 条新记录；另更新 D* Lite 经典复盘 1 条，累计 1,638 条。
 >
@@ -2016,6 +2018,16 @@
 | 2026-12-11 | Programmatic Discovery of Physical Dynamics (AutoSim) | [论文](https://arxiv.org/abs/2612.11280) · [代码](https://github.com/SakanaAI/AutoSim) · [项目](https://pub.sakana.ai/autosim/) | AI 附属框架/组件；时间回补 v1 2026-12-07，v2 12-09；Apache-2.0，程序化回归、独立评价器、SQLite；未安装运行。 |
 | 2026-12-11 | AI Coding 实战技巧精选：Codex exec --cloud 非交互任务环境检查 | [PR](https://github.com/openai/codex/pull/65586) | AI Coding 实战技巧精选；0.175.0 2026-12-09；Cloud环境、JSONL与异常终态，未调用模型。 |
 | 2026-12-11 | AI Coding 实战技巧精选：Codex /diff 子目录全工作树审查 | [PR](https://github.com/openai/codex/pull/65094) | AI Coding 实战技巧精选；0.175.0 2026-12-09；全工作树修改与未跟踪文件，独立Git核验。 |
+| 2026-12-12 | BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion | [论文](https://arxiv.org/abs/2612.16671) | 主动态；时间回补 v1 2026-12-10 UTC；DR02、RK3588、10 Hz点云与100 Hz高程图、50 Hz策略；源码未核实。 |
+| 2026-12-12 | WarpVox: Observation-Guided Deformable Voxel Maps for Efficient TSDF Correction after Loop Closure | [论文](https://arxiv.org/abs/2612.16897) · [DOI](https://doi.org/10.1109/LRA.2026.3761684) | 主动态；时间回补 v1 2026-12-10 UTC；ARAP及旧体积支持迁移、TSDF回环修正；源码未核实。 |
+| 2026-12-12 | Quantised GBP: Information Theoretic Compression For Multi-Robot Communication | [论文](https://arxiv.org/abs/2612.17096) | 主动态；时间回补 v1 2026-12-10 UTC；预测量化、白化、KL预算；通信元数据与编码成本。 |
+| 2026-12-12 | Learning Vacancy Flow Fields for Clearance-Aware Online 3D Navigation with Directional Continuity (VacFlow-Net) | [论文](https://arxiv.org/abs/2612.16977) | 主动态；时间回补 v1 2026-12-10 UTC；自由空间流场与神经网络近似；仿真。 |
+| 2026-12-12 | Can Coding Agents Build Search Engines? (Search-Engine Bench) | [论文](https://arxiv.org/abs/2612.16984) · [项目](https://search-engine-bench.github.io/) · [代码](https://github.com/VectorSpaceLab/Search-Engine-Bench) | 主动态；时间回补 v1 2026-12-10 UTC；47项检索任务、独立留出查询与资源约束；Apache-2.0。 |
+| 2026-12-12 | Rethinking Mutation Testing When the Natural Language Specification Is the Program (SpecMut) | [论文](https://arxiv.org/abs/2612.16085) · [代码](https://github.com/dbr7/spec-mutation-artifact-public) | AI 附属框架/组件；时间回补 v1 2026-12-10 UTC；自然语言需求变异、子句覆盖及存活诊断；许可未核实，未运行。 |
+| 2026-12-12 | AI Coding 实战技巧精选：Codex 自动压缩后核验 steering 指令 | [PR](https://github.com/openai/codex/pull/66531) | AI Coding 实战技巧精选；0.177.0 2026-12-11；排队指令、独立改动范围核验。 |
+| 2026-12-12 | AI Coding 实战技巧精选：Codex TUI 保留实时线程视图并核对工作树 | [PR](https://github.com/openai/codex/pull/66555) | AI Coding 实战技巧精选；0.177.0 2026-12-11；并行会话切换及真实工作树核验。 |
+| 2026-12-12 | A Volumetric Method for Building Complex Models from Range Images (Curless–Levoy, 1996) | [原文](https://graphics.stanford.edu/papers/volrange/paper_2_levels/gamma-corrected/paper.html) · [DOI](https://doi.org/10.1145/237170.237269) | 经典论文回顾；加权TSDF融合与回环后观测归属。 |
+
 
 ## 维护检查表
 
