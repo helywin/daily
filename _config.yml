@@ -26,3 +26,8 @@ exclude:
   - Gemfile.lock
   - vendor
   - README.md
+  - PRODUCT.md
+  - DESIGN.md
+  - preview
+  - daily-preview.zip
+  - tools

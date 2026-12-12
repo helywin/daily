@@ -1,82 +1,68 @@
 ---
 layout: default
 ---
+{% assign report = content | strip %}
+{% assign prefix = report | slice: 0, 3 %}
+{% if prefix == '<h1' %}
+  {% assign old_heading = report | split: '</h1>' | first | append: '</h1>' %}
+  {% if old_heading contains 'id="' %}{% assign old_id = old_heading | split: 'id="' | last | split: '"' | first %}{% endif %}
+  {% assign report = report | remove_first: old_heading %}
+{% endif %}
+{% assign sections = report | split: '<h2 ' %}
+{% assign length = report | strip_html | strip_newlines | remove: ' ' | size %}
 <article class="post">
-  <header class="post-header">
-    <a class="back-link" href="{{ '/archive/' | relative_url }}">← 返回归档</a>
-    <p class="eyebrow">技术深度简报</p>
-    <h1>{{ page.title }}</h1>
-    <div class="post-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y 年 %m 月 %d 日" }}</time>
-      <span>约 {{ content | number_of_words }} 字</span>
+  <header class="cover report-title">
+    <div class="opening">
+      <h1{% if old_id %} id="{{ old_id }}"{% endif %}>
+        <span class="sr">{{ page.title | escape }}</span>
+        <span aria-hidden="true">
+          <time class="project" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time>
+          <span class="finding">技术深度简报</span>
+        </span>
+      </h1>
+      <p class="dek">{{ page.description | strip_html | remove: '**' | escape_once }}</p>
+      <div class="signature">
+        <span>约 {{ length }} 字</span>
+        <a class="jump" href="#article-content">阅读正文 {% include arrow.html %}</a>
+      </div>
     </div>
-    <div class="tag-row">
-      {% for tag in page.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
-    </div>
+    {% include chapters.html sections=sections start=1 date=page.date link="" %}
   </header>
-
-  <div class="post-layout">
-    <aside class="toc-rail" aria-label="文章目录">
-      <details class="toc-card">
-        <summary>本期目录</summary>
-        <nav id="toc" aria-label="本期目录"></nav>
+  <div class="reading">
+    <aside class="rail" aria-label="阅读工具">
+      <details class="contents">
+        <summary>本期目录<svg viewBox="0 0 18 12" aria-hidden="true"><path d="m2 3 7 6 7-6"/></svg></summary>
+        <nav id="toc" aria-label="本期目录">
+          {% for part in sections offset:1 %}
+            {% assign heading = part | split: '</h2>' | first %}
+            {% assign anchor = heading | split: 'id="' | last | split: '"' | first %}
+            <a href="#{{ anchor }}">{{ heading | prepend: '<h2 ' | strip_html | strip | escape_once }}</a>
+          {% endfor %}
+        </nav>
+      </details>
+      <details class="reader-options">
+        <summary aria-label="阅读设置" title="阅读设置">Aa</summary>
+        <div class="chooser">
+          <div role="group" aria-label="正文字体" data-preference="face">
+            <button type="button" data-value="serif">宋体</button>
+            <button type="button" data-value="sans">黑体</button>
+          </div>
+          <div role="group" aria-label="正文字号" data-preference="size">
+            <button type="button" data-value="small">小</button>
+            <button type="button" data-value="normal">标准</button>
+            <button type="button" data-value="large">大</button>
+          </div>
+        </div>
       </details>
     </aside>
-
-    <div class="post-main">
-      <div class="post-content" id="article-content">
-        {{ content }}
-      </div>
-
-      <nav class="post-nav">
-        {% if page.previous %}
-          <a href="{{ page.previous.url | relative_url }}"><span>上一篇</span>{{ page.previous.date | date: "%Y-%m-%d" }}</a>
-        {% endif %}
-        {% if page.next %}
-          <a href="{{ page.next.url | relative_url }}"><span>下一篇</span>{{ page.next.date | date: "%Y-%m-%d" }}</a>
-        {% endif %}
+    <div class="spine" aria-hidden="true">{{ page.date | date: '%Y.%m.%d' }}</div>
+    <div class="column">
+      <div class="post-content" id="article-content">{{ report }}</div>
+      <nav class="post-nav" aria-label="相邻日报">
+        {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">{% include arrow.html %}<span>上一期 <time>{{ page.previous.date | date: '%m.%d' }}</time></span></a>{% endif %}
+        <a href="#top">回到页首</a>
+        {% if page.next %}<a href="{{ page.next.url | relative_url }}"><span>下一期 <time>{{ page.next.date | date: '%m.%d' }}</time></span>{% include arrow.html %}</a>{% endif %}
       </nav>
     </div>
   </div>
 </article>
-<script>
-(() => {
-  const root = document.getElementById('article-content');
-  const toc = document.getElementById('toc');
-  const details = document.querySelector('.toc-card');
-  if (!root || !toc || !details) return;
-
-  const headings = [...root.querySelectorAll('h2')];
-  const links = new Map();
-
-  headings.forEach((heading, index) => {
-    if (!heading.id) heading.id = `section-${index + 1}`;
-    const link = document.createElement('a');
-    link.href = `#${heading.id}`;
-    link.textContent = heading.textContent;
-    toc.appendChild(link);
-    links.set(heading.id, link);
-  });
-
-  const syncTocMode = () => {
-    if (window.matchMedia('(min-width: 1025px)').matches) details.open = true;
-  };
-  syncTocMode();
-  window.addEventListener('resize', syncTocMode, { passive: true });
-
-  const observer = new IntersectionObserver((entries) => {
-    const visible = entries
-      .filter((entry) => entry.isIntersecting)
-      .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
-    if (!visible) return;
-    links.forEach((link) => link.classList.remove('is-active'));
-    const active = links.get(visible.target.id);
-    if (active) {
-      active.classList.add('is-active');
-      active.scrollIntoView({ block: 'nearest' });
-    }
-  }, { rootMargin: '-96px 0px -70% 0px', threshold: [0, 1] });
-
-  headings.forEach((heading) => observer.observe(heading));
-})();
-</script>

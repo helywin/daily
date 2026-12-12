@@ -1,0 +1,345 @@
+@font-face {
+  font-family: "Daily Serif";
+  src: url("../fonts/serif.woff2") format("woff2");
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --paper: #f2f0e8;
+  --ink: #182c2d;
+  --copy: #2a3c3b;
+  --quiet: #51615e;
+  --accent: #884317;
+  --line: #243f4038;
+  --well: #e7e8df;
+  --tint: #e7ba8273;
+  --pearl: #3b737e;
+  --gold: #ad5919;
+  --glow: #b6ced34f;
+  --serif: Georgia, "Iowan Old Style", "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
+  --display: "Daily Serif", var(--serif);
+  --sans: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --edge: clamp(1.375rem, 3.5vw, 5rem);
+  --measure: min(84%, 80rem);
+  --page: min(76%, 69rem);
+  --ease: cubic-bezier(.2,.75,.23,1);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #102023;
+  --ink: #f6eee0;
+  --copy: #d2dbd6;
+  --quiet: #a7bab6;
+  --accent: #f4b87f;
+  --line: #c0e2dd36;
+  --well: #192e31;
+  --tint: #efae7045;
+  --pearl: #b0e4fb;
+  --gold: #ffa856;
+  --glow: #79aba61a;
+}
+*,
+*::before,
+*::after { box-sizing: border-box }
+html {
+  background: var(--paper);
+  color: var(--ink);
+  accent-color: var(--accent);
+  scroll-padding-top: 2.25rem;
+  scrollbar-color: var(--quiet) var(--paper);
+  scrollbar-width: thin;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  font: 1rem/1.8 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+main { flex: 1; min-width: 0; overflow-x: clip }
+main:focus { outline: none }
+:where(h1,h2,h3,h4,p,figure,pre,blockquote,ol,ul) { margin: 0 }
+:where(h1,h2,h3,h4) { font: 400 1em/1.5 var(--serif); text-wrap: balance; overflow-wrap: anywhere }
+a { text-decoration: none; color: inherit }
+input,button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: none;
+  caret-color: var(--accent);
+}
+input { min-width: 0 }
+input::placeholder { color: var(--quiet); opacity: 1 }
+button,summary { cursor: pointer }
+a,button,summary { transition: color .2s var(--ease) }
+a:hover,button:hover,summary:hover { color: var(--accent) }
+svg { vertical-align: middle; flex: none; stroke: currentColor; fill: none; stroke-width: 1.4 }
+[hidden] { display: none !important }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px }
+::selection,mark { background: var(--tint); color: var(--ink) }
+.sr { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap }
+.skip { position: fixed; top: .5rem; left: .5rem; padding: .5rem 1rem; background: var(--paper); z-index: 20; transform: translateY(-155%) }
+.skip:focus { transform: none }
+
+/* The mast has its own paint layer during the change of light. */
+.mast,.colophon {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.3rem, 2.8vw, 3.125rem);
+  margin-inline: var(--edge);
+}
+.mast {
+  position: relative;
+  z-index: 4;
+  min-height: clamp(5rem, 5.8vw, 6.75rem);
+  font: 1.06rem/1.4 var(--display);
+  letter-spacing: .1em;
+}
+.brand { margin-right: auto; font-size: 1.18rem; letter-spacing: .16em; white-space: nowrap }
+.mast nav { display: flex; align-items: center; gap: inherit }
+.mast nav a,.mast button,.brand { min-height: 2.75rem; display: inline-flex; align-items: center; justify-content: center }
+.mast nav [aria-current] { color: var(--accent) }
+.external { width: .65em; margin-left: .18em; margin-top: -.45em }
+.mast button { width: 2.75rem; margin: 0 -.7rem }
+.mast button svg { width: 1.28rem }
+.mast .menu,html:not(.js) .theme-toggle,[data-theme="dark"] .moon,[data-theme="light"] .sun { display: none }
+.colophon { margin-top: clamp(5rem, 10vw, 10rem); border-top: 1px solid var(--line); padding: 1.8rem 0 2rem; font: .9rem/1.7 var(--display); color: var(--quiet) }
+.colophon a { margin-left: auto }
+.arrow { width: 2.2rem; height: 1em; stroke-width: 1.2; transition: transform .38s var(--ease) }
+:is(.jump,.read-latest):hover .arrow,.issue:has(a:hover) .arrow { transform: translateX(.4rem) }
+
+/* Each issue opens on one actual paper, with the other titles in the folds. */
+.cover {
+  width: var(--measure);
+  margin: 0 auto;
+  position: relative;
+  display: grid;
+  grid-template-columns: 50% 44%;
+  justify-content: space-between;
+  align-items: center;
+  min-height: clamp(33rem, 45vw, 46rem);
+  padding-block: clamp(4rem, 6vw, 6.5rem) clamp(5rem, 7.5vw, 8rem);
+}
+.opening { position: relative; z-index: 1; min-width: 0 }
+.opening h1 { font-family: var(--serif) }
+.project {
+  display: block;
+  font-size: clamp(3rem, 5.55vw, 5.8rem);
+  line-height: 1.1;
+  letter-spacing: -.025em;
+  margin-bottom: 1.4rem;
+}
+.long-name { font-size: clamp(2.5rem, 4vw, 4.2rem); line-height: 1.22 }
+.finding {
+  display: block;
+  font-variant-numeric: lining-nums;
+  font-size: clamp(1.8rem, 2.65vw, 2.75rem);
+  line-height: 1.55;
+  margin-left: 7%;
+  letter-spacing: .018em;
+  text-wrap: balance;
+}
+.dek {
+  font: clamp(1rem, 1.27vw, 1.24rem)/1.95 var(--serif);
+  color: var(--copy);
+  max-width: 29em;
+  margin: 1.45rem 0 0 7%;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+.signature,.jump,.read-latest { display: flex; align-items: center }
+.signature {
+  color: var(--quiet);
+  gap: clamp(1.7rem, 4vw, 4rem);
+  margin: 2.15rem 0 0 7%;
+  font: .97rem/1.7 var(--display);
+  letter-spacing: .07em;
+  flex-wrap: wrap;
+}
+.read-latest,.jump {
+  font: 1.07rem/1.5 var(--display);
+  letter-spacing: .08em;
+  color: var(--accent);
+  gap: .85rem;
+  width: fit-content;
+  min-height: 2.75rem;
+}
+.read-latest:hover,.jump:hover { color: var(--ink) }
+.chapters { position: relative; isolation: isolate; min-width: 0 }
+.tide {
+  position: absolute;
+  width: 169%;
+  height: 156%;
+  top: -28%;
+  left: -25%;
+  z-index: -1;
+  pointer-events: none;
+  overflow: visible;
+  stroke: none;
+  background: radial-gradient(ellipse at 60% 50%,var(--glow),transparent 68%);
+}
+.tide g { transition: opacity .5s var(--ease) }
+.tide.lit g:not(.near) { opacity: .25 }
+.movements { padding-left: 16%; font: clamp(1.13rem, 1.54vw, 1.52rem)/1.4 var(--serif) }
+.movements a {
+  display: flex;
+  gap: 1.15rem;
+  padding: .6rem 0;
+  width: fit-content;
+  max-width: 98%;
+  min-height: clamp(4.3rem, 6.1vw, 6.5rem);
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.movements a:nth-child(2),.movements a:nth-child(4) { margin-left: 7%; max-width: 93% }
+.movements a:nth-child(3) { margin-left: 10%; max-width: 90% }
+.ordinal { font-size: .7em; letter-spacing: .08em; color: var(--quiet); font-variant-numeric: tabular-nums }
+.movements a:is(:focus-visible,:hover) .ordinal { color: inherit }
+
+/* A quiet running index in place of a grid of identical issue titles. */
+.shelf { width: var(--page); margin: 0 auto }
+.section-title,.query,.shelf-search { display: flex; align-items: center; justify-content: space-between; gap: 1rem }
+.section-title { padding-bottom: 1.45rem }
+.section-title h2,.search h2 { font: 400 clamp(1.55rem, 2.2vw, 2.08rem)/1.5 var(--display); letter-spacing: .1em }
+.shelf-search { border-bottom: 1px solid var(--line); color: var(--quiet); gap: .38rem }
+.shelf-search input { width: clamp(8rem, 13vw, 15rem); font: .95rem/2 var(--display); letter-spacing: .04em }
+.shelf-search button { width: 1.65rem; min-height: 2.5rem }
+.shelf-search svg,.query svg { width: 1.18rem; height: 1.18rem }
+:is(.shelf-search,.query):focus-within { border-color: var(--accent) }
+:is(.shelf-search,.query) input:focus { outline: none }
+.issue {
+  display: grid;
+  grid-template-columns: 7rem minmax(0,1fr) 2.5rem;
+  align-items: baseline;
+  gap: clamp(1.4rem, 3vw, 3.5rem);
+  position: relative;
+  border-top: 1px solid var(--line);
+  padding: 2rem 0 2.2rem;
+}
+.issue time,.month h2,.months { font-family: var(--display); color: var(--quiet); font-variant-numeric: tabular-nums; letter-spacing: .045em }
+.issue h3 { font-size: clamp(1.25rem, 1.72vw, 1.65rem); line-height: 1.6; text-wrap: pretty; font-variant-numeric: lining-nums }
+.issue h3 a::after { content: ""; position: absolute; inset: 0 }
+.issue p { margin-top: .57rem; color: var(--quiet); font: 1rem/1.87 var(--sans); text-wrap: pretty; overflow-wrap: anywhere }
+.issue .arrow { align-self: center; color: var(--quiet) }
+.shelf > .jump { margin: 2rem 0 0 auto }
+.page-title {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(4.4rem, 7.5vw, 7rem) 0 clamp(3.6rem, 5.5vw, 6rem);
+}
+.page-title h1 { font: 400 clamp(2.56rem, 4.25vw, 4.6rem)/1.4 var(--display); letter-spacing: .09em }
+.page-title p { margin-top: 1.25rem; font: 1.06rem/1.8 var(--serif); letter-spacing: .04em; color: var(--quiet) }
+.page-title .tide { right: -32%; left: auto; width: 98%; height: 112%; top: -6% }
+.months { display: flex; flex-wrap: wrap; gap: .5rem 2.25rem; padding: .55rem 0; margin-bottom: 3rem; border-block: 1px solid var(--line) }
+.months a { display: inline-flex; align-items: center; min-height: 2.5rem }
+.month { display: grid; grid-template-columns: minmax(8rem, 17%) minmax(0,1fr); margin-bottom: 4rem }
+.month h2 { position: sticky; top: 2rem; align-self: start; font-size: clamp(1.35rem, 1.9vw, 1.85rem); color: var(--ink); padding-top: 1.35rem; text-align: left }
+.month .issue { grid-template-columns: 6.5rem minmax(0,1fr) 2.3rem; padding: 1.55rem 0; gap: 1.5rem }
+.month .issue h3 { font-size: clamp(1.16rem, 1.5vw, 1.4rem) }
+.month .issue p { font-size: .945rem }
+.prose { max-width: 38em; font: clamp(1.13rem, 1.42vw, 1.35rem)/2 var(--serif); color: var(--copy) }
+.prose > * + * { margin-top: 1.2em }
+.prose h2 { margin-top: 2em; font-size: 1.4em; color: var(--ink) }
+.prose ul { padding-inline-start: 1.3em }
+.prose a { text-decoration: underline; text-underline-offset: .28em; text-decoration-color: var(--accent); text-decoration-thickness: 1px }
+.query { border-bottom: 1px solid var(--quiet); padding-bottom: .65rem }
+.query input { flex: 1; font: clamp(1.18rem, 2vw, 1.7rem)/1.7 var(--serif) }
+.query button { display: flex; align-items: center; gap: .65rem; min-height: 2.75rem; color: var(--accent); font: 1.1rem/1.5 var(--display) }
+#search-summary { color: var(--quiet); margin: .9rem 0 3rem; overflow-wrap: anywhere }
+#examples h2 { margin-bottom: 1.3rem }
+
+@media (max-width: 72rem) {
+  :root { --measure: 88%; --page: 85% }
+  .cover { grid-template-columns: 53% 44% }
+  .movements { padding-left: 11% }
+}
+@media (max-width: 54rem) {
+  :root { --page: var(--measure); --measure: calc(100% - 2 * var(--edge)) }
+  .mast { min-height: 4.5rem; font-size: .99rem }
+  .brand { font-size: 1.1rem }
+  .cover { grid-template-columns: 1fr; gap: 3.75rem; padding-block: 3.8rem 5.8rem }
+  .opening { max-width: 38rem }
+  .project { font-size: clamp(3.4rem, 9vw, 4.5rem); margin-bottom: 1.35rem }
+  .long-name { font-size: clamp(2rem, 7vw, 3rem) }
+  .finding { font-size: clamp(1.57rem, 5.7vw, 2.2rem); line-height: 1.56 }
+  .finding,.dek,.signature { margin-left: 4% }
+  .dek { margin-top: 1.15rem; line-height: 1.9; font-size: 1.09rem }
+  .signature { margin-top: 1.4rem; gap: 2rem }
+  .movements { padding-left: 27%; font-size: 1.15rem }
+  .movements a { min-height: 4.3rem }
+  .tide { height: 156%; width: 126%; left: -10% }
+  .issue,.month .issue { grid-template-columns: minmax(0,1fr) 2.4rem; gap: .7rem 1rem; align-items: center; padding: 1.5rem 0 1.8rem }
+  .issue time { font-size: .94rem }
+  .issue > div { grid-column: 1/-1 }
+  .issue .arrow { grid-column: 2; grid-row: 1; width: 1.8rem }
+  .issue p { font-size: .94rem }
+  .month { grid-template-columns: minmax(0,1fr); gap: 1.15rem; margin: 0 0 2.25rem }
+  .month h2 { position: static; padding: 0; font-size: 1.7rem }
+  .months { margin-bottom: 2.3rem; gap: .2rem 1.45rem }
+}
+@media (max-width: 42rem) {
+  .mast { flex-wrap: wrap; gap: 0 1.5rem; min-height: 4.25rem }
+  .mast nav { order: 1; width: 100%; justify-content: space-between; gap: .65rem; border-block: 1px solid var(--line); padding-block: .4rem }
+  .js .mast .menu { display: inline-flex }
+  .js .mast nav { display: none }
+  .js .mast.expanded nav { display: flex }
+  .mast.expanded { padding-top: .75rem; row-gap: .75rem }
+  .brand { font-size: 1.04rem; letter-spacing: .11em }
+  .mast button svg { width: 1.17rem }
+  .cover { gap: 2.55rem; padding-block: 2.45rem 5.7rem }
+  .opening .project { margin-bottom: 1rem }
+  .movements { padding-left: 15% }
+  .movements a { min-height: 3.45rem; gap: 1rem }
+  .tide { width: 149%; left: -22% }
+  .signature { font-size: .87rem; gap: 1.4rem }
+  .read-latest,.jump { font-size: 1rem }
+  .section-title { padding-bottom: 1rem }
+  .shelf-search input { width: 6rem }
+  .page-title { padding-block: 3.5rem }
+  .page-title .tide { right: -65%; width: 135% }
+  .page-title p { margin-top: .85rem; font-size: 1rem; max-width: 20em }
+  .query { gap: .3rem }
+  .query input { font-size: 1rem }
+  .query button { font-size: 1rem; gap: .35rem }
+  #search-summary { font-size: .92rem }
+  .colophon { display: grid; grid-template-columns: 1fr auto; gap: .5rem; padding-block: 1.5rem; font-size: .86rem }
+  .colophon span:last-of-type { grid-column: 1/-1 }
+  .colophon a { grid-area: 1/2 }
+}
+
+.relighting .mast { view-transition-name: masthead }
+.relighting :is(a,button,summary,svg) { transition: none }
+/* One soft moving edge on paper, two complementary masks over the type. */
+@supports (mask-image: linear-gradient(black,transparent)) {
+  .relighting::view-transition-old(root) { animation: none; mix-blend-mode: normal }
+  .relighting::view-transition-new(root) { mask-image: linear-gradient(113deg,transparent 40%,black 60%) }
+  .relighting::view-transition-old(masthead) { mask-image: linear-gradient(113deg,black 50%,transparent 50%) }
+  .relighting::view-transition-new(masthead) { mask-image: linear-gradient(113deg,transparent 50%,black 50%) }
+  .relighting::view-transition-new(root),
+  .relighting::view-transition-old(masthead),
+  .relighting::view-transition-new(masthead) {
+    mix-blend-mode: normal;
+    mask-size: calc(250% + 65dvh) 100dvh;
+    animation: pass-light .8s cubic-bezier(.42,.06,.25,1) both;
+  }
+  @keyframes pass-light {
+    from { mask-position: 0% 0 }
+    to { mask-position: 100% 0 }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { transition: none !important; animation: none !important }
+}
+@media print {
+  .mast,.colophon,.tide,.chapters,.signature,.shelf-search,.arrow { display: none }
+  .cover,.shelf { display: block; padding: 0; margin: 0; width: auto; min-height: 0 }
+  .cover { margin-bottom: 2rem }
+  .project { font-size: 2.2rem }
+  .finding,.dek { margin-left: 0 }
+  .issue { break-inside: avoid }
+  html,html[data-theme] { color-scheme: light; --paper: white; --ink: black; --copy: black; --accent: #46290b; --quiet: #333; --line: #aaa; --well: #eee }
+}

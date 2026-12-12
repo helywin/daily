@@ -1,45 +1,66 @@
 (() => {
-  const storageKey = 'daily-theme';
   const root = document.documentElement;
-  const toggle = document.querySelector('.theme-toggle');
+  const mast = document.querySelector('.mast');
+  const toggle = mast.querySelector('.theme-toggle');
+  const menu = mast.querySelector('.menu');
   const themeColor = document.querySelector('meta[name="theme-color"]');
-  const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const system = matchMedia('(prefers-color-scheme: dark)');
+  let transition;
+  let requested = root.dataset.theme;
 
-  const getSavedTheme = () => {
-    try {
-      const savedTheme = localStorage.getItem(storageKey);
-      return savedTheme === 'light' || savedTheme === 'dark' ? savedTheme : null;
-    } catch (_) {
-      return null;
-    }
-  };
-
-  const updateToggle = (theme) => {
-    if (!toggle) return;
-    const nextThemeLabel = theme === 'dark' ? '亮色' : '暗色';
-    const label = `切换到${nextThemeLabel}模式`;
-    toggle.setAttribute('aria-label', label);
-    toggle.setAttribute('title', label);
-  };
-
-  const applyTheme = (theme, persist = false) => {
+  function paint(theme) {
     root.dataset.theme = theme;
-    root.style.colorScheme = theme;
-    if (themeColor) themeColor.content = theme === 'dark' ? '#0b1120' : '#f4f6f8';
-    updateToggle(theme);
+    themeColor.content = theme === 'dark' ? '#102023' : '#f2f0e8';
+    toggle.title = theme === 'dark' ? '切换到亮色模式' : '切换到暗色模式';
+    toggle.setAttribute('aria-label', toggle.title);
+  }
 
-    if (persist) {
-      try { localStorage.setItem(storageKey, theme); } catch (_) {}
+  function change(theme) {
+    requested = theme;
+    transition?.skipTransition();
+    if (!document.startViewTransition || motion.matches) {
+      paint(theme);
+      return;
     }
-  };
+    root.classList.add('relighting');
+    const current = document.startViewTransition(() => paint(requested));
+    transition = current;
+    // Cancelling an earlier sweep rejects ready even though its update still runs.
+    current.ready.catch(() => {});
+    current.finished.finally(() => {
+      if (transition !== current) return;
+      root.classList.remove('relighting');
+      transition = null;
+    });
+  }
 
-  applyTheme(root.dataset.theme === 'dark' ? 'dark' : 'light');
-
-  toggle?.addEventListener('click', () => {
-    applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark', true);
+  paint(requested);
+  toggle.addEventListener('click', () => {
+    change(requested === 'dark' ? 'light' : 'dark');
+    try { localStorage.setItem('daily-theme', requested); } catch {}
+  });
+  system.addEventListener('change', () => {
+    try { if (localStorage.getItem('daily-theme')) return; } catch {}
+    change(system.matches ? 'dark' : 'light');
   });
 
-  systemTheme.addEventListener?.('change', (event) => {
-    if (!getSavedTheme()) applyTheme(event.matches ? 'dark' : 'light');
+  function expand(open) {
+    mast.classList.toggle('expanded', open);
+    menu.setAttribute('aria-expanded', String(open));
+  }
+  menu.addEventListener('click', event => {
+    const open = !mast.classList.contains('expanded');
+    expand(open);
+    if (open && event.detail === 0) mast.querySelector('nav a').focus();
+  });
+  document.addEventListener('click', event => {
+    if (!mast.contains(event.target)) expand(false);
+  });
+  mast.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mast.classList.contains('expanded')) {
+      expand(false);
+      menu.focus();
+    }
   });
 })();

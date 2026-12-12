@@ -4,13 +4,32 @@ permalink: /search.json
 ---
 [
 {% for post in site.posts %}
+  {% assign sections = post.content | split: '<h2 ' %}
   {
     "title": {{ post.title | jsonify }},
     "url": {{ post.url | relative_url | jsonify }},
     "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
     "description": {{ post.description | default: post.excerpt | strip_html | jsonify }},
     "tags": {{ post.tags | join: " " | jsonify }},
-    "content": {{ post.content | strip_html | jsonify }}
+    "content": {{ post.content | strip_html | jsonify }},
+    "sections": [
+      {% for part in sections offset:1 %}
+        {% assign heading = part | split: '</h2>' | first %}
+        {% assign section = heading | prepend: '<h2 ' | strip_html | strip %}
+        [{{ heading | split: 'id="' | last | split: '"' | first | jsonify }},{{ section | jsonify }}]
+        {% if section == 'AI 作品与实践' or section == 'AI / LLM 附属框架与开源工程组件' %}
+          {% assign works = part | split: '<h3 ' %}
+          {% for work in works offset:1 %}
+            {% assign sub = work | split: '</h3>' | first %}
+            {% assign name = sub | prepend: '<h3 ' | strip_html | strip %}
+            {% if section == 'AI 作品与实践' or forloop.first or name contains '组件 ' %}
+              ,[{{ sub | split: 'id="' | last | split: '"' | first | jsonify }},{{ name | jsonify }}]
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+        {% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ]
   }{% unless forloop.last %},{% endunless %}
 {% endfor %}
 ]

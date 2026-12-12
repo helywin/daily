@@ -1,0 +1,12 @@
+{%- comment -%}Use the first numbered heading, preserving old issues' inline text and punctuation.{%- endcomment -%}
+{%- assign lead = '' -%}
+{%- assign blocks = include.issue.content | split: '<h2 ' -%}
+{%- for block in blocks offset:1 -%}
+  {%- assign name = block | split: '</h2>' | first | prepend: '<h2 ' | strip_html | strip -%}
+  {%- assign prefix = name | slice: 0, 3 -%}
+  {%- if prefix == '1. ' -%}
+    {%- assign lead = name | remove_first: '1. ' | strip -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- lead | default: include.issue.title | escape_once -}}

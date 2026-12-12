@@ -2,38 +2,50 @@
 layout: default
 title: 首页
 ---
-<section class="hero">
-  <p class="eyebrow">Daily Engineering Intelligence</p>
-  <h1>机器人、SLAM、控制与 AI Coding<br>每日技术深度简报</h1>
-  <p class="hero-copy">筛选论文、开源项目和官方发布，重点提炼算法结构、实时性、可复现性、落地价值与工程风险。</p>
-  <div class="hero-actions">
-    {% assign latest = site.posts.first %}
-    <a class="button primary" href="{{ latest.url | relative_url }}">阅读最新一期</a>
-    <a class="button" href="{{ '/archive/' | relative_url }}">查看全部归档</a>
-  </div>
-</section>
-
-<section class="section-head">
-  <div>
-    <p class="eyebrow">Latest reports</p>
-    <h2>最近更新</h2>
-  </div>
-  <form class="search-box" action="{{ '/search/' | relative_url }}" method="get" role="search">
-    <label for="report-search">搜索</label>
-    <input id="report-search" name="q" type="search" placeholder="搜索全部历史文章正文…" autocomplete="off">
-  </form>
-</section>
-
-<div class="report-grid" id="report-grid">
-  {% for post in site.posts %}
-  <article class="report-card">
-    <div class="card-top">
-      <time>{{ post.date | date: "%Y-%m-%d" }}</time>
-      <span>{{ post.tags | first }}</span>
+{% assign latest = site.posts.first %}
+{% if latest %}
+{% assign link = latest.url | relative_url %}
+{% assign sections = latest.content | split: '<h2 ' %}
+{% capture headline %}{% include lead.html issue=latest %}{% endcapture %}
+{% assign project = headline | split: '：' | first %}
+{% assign prefix = project | append: '：' %}
+{% assign summary = latest.description %}
+{% if sections[2] contains '>为什么重要</h3>' %}
+  {% assign intro = sections[2] | split: '>为什么重要</h3>' | last | split: '</p>' | first | strip_html | strip %}
+  {% if intro.size > 15 and intro.size < 155 %}{% assign summary = intro %}{% endif %}
+{% endif %}
+<section class="cover">
+  <div class="opening">
+    <h1>
+      <a href="{{ link }}">
+        {% if headline contains '：' and project.size < 30 %}
+          <span class="project{% if project.size > 16 %} long-name{% endif %}">{{ project }}</span>
+          <span class="finding">{{ headline | remove_first: prefix | strip }}</span>
+        {% else %}
+          <span class="finding">{{ headline }}</span>
+        {% endif %}
+      </a>
+    </h1>
+    <p class="dek">{{ summary | strip_html | remove: '**' | truncate: 150 | escape_once }}</p>
+    <div class="signature">
+      <time datetime="{{ latest.date | date: '%F' }}">{{ latest.date | date: '%Y.%m.%d' }}</time>
+      <a class="read-latest" href="{{ link }}">阅读本期 {% include arrow.html %}</a>
     </div>
-    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-    <p>{{ post.description | default: post.excerpt | strip_html | truncate: 150 }}</p>
-    <a class="read-more" href="{{ post.url | relative_url }}">阅读全文 →</a>
-  </article>
+  </div>
+  {% include chapters.html sections=sections start=2 date=latest.date link=link %}
+</section>
+{% endif %}
+
+<section class="shelf">
+  <div class="section-title">
+    <h2>近期日报</h2>
+    <form role="search" method="get" action="{{ '/search/' | relative_url }}" class="shelf-search">
+      <button type="submit" aria-label="搜索全部日报">{% include lens.html %}</button>
+      <input name="q" type="search" aria-label="搜索全部日报" placeholder="搜索全文" autocomplete="off">
+    </form>
+  </div>
+  {% for issue in site.posts offset:1 limit:7 %}
+    {% include issue.html issue=issue %}
   {% endfor %}
-</div>
+  <a class="jump" href="{{ '/archive/' | relative_url }}">全部 {{ site.posts.size }} 期 {% include arrow.html %}</a>
+</section>

@@ -1,0 +1,8 @@
+<article class="issue">
+  <time datetime="{{ include.issue.date | date: '%F' }}">{{ include.issue.date | date: '%Y.%m.%d' }}</time>
+  <div>
+    <h3><a href="{{ include.issue.url | relative_url }}">{% include lead.html issue=include.issue %}</a></h3>
+    <p>{{ include.issue.description | default: include.issue.excerpt | strip_html | remove: '**' | strip | truncate: 130 | escape_once }}</p>
+  </div>
+  {% include arrow.html %}
+</article>

@@ -3,9 +3,11 @@ layout: default
 title: 页面未找到
 permalink: /404.html
 ---
-<section class="page-heading center">
-  <p class="eyebrow">404</p>
-  <h1>页面没有找到</h1>
-  <p>链接可能已经移动，返回归档继续浏览。</p>
-  <a class="button primary" href="{{ '/archive/' | relative_url }}">返回归档</a>
-</section>
+<div class="shelf">
+  <header class="page-title">
+    <h1>找不到这一页</h1>
+    <p>404</p>
+    {% include tide.html %}
+  </header>
+  <div class="prose"><p>可以在<a href="{{ '/archive/' | relative_url }}">日报归档</a>按日期查找，也可以<a href="{{ '/search/' | relative_url }}">搜索全文</a>。</p></div>
+</div>

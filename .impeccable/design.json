@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T14:11:35Z",
+  "title": "Design System: 机器人技术日报",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "日间琥珀",
+        "tonalRamp": ["oklch(15% 0.0495 49.1)", "oklch(27% 0.0818 49.1)", "oklch(38% 0.1014 49.1)", "oklch(50% 0.1091 49.1)", "oklch(62% 0.1014 49.1)", "oklch(73% 0.0818 49.1)", "oklch(84% 0.0526 49.1)", "oklch(95% 0.0171 49.1)"]
+      },
+      "accent-night": {
+        "role": "primary",
+        "displayName": "夜间琥珀",
+        "tonalRamp": ["oklch(15% 0.0458 64.2)", "oklch(27% 0.0757 64.2)", "oklch(38% 0.0939 64.2)", "oklch(50% 0.101 64.2)", "oklch(62% 0.0939 64.2)", "oklch(73% 0.0757 64.2)", "oklch(84% 0.0486 64.2)", "oklch(95% 0.0158 64.2)"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "日间纸面",
+        "tonalRamp": ["oklch(15% 0.0049 95.2)", "oklch(27% 0.0081 95.2)", "oklch(38% 0.0101 95.2)", "oklch(50% 0.0108 95.2)", "oklch(62% 0.0101 95.2)", "oklch(73% 0.0081 95.2)", "oklch(84% 0.0052 95.2)", "oklch(95% 0.0017 95.2)"]
+      },
+      "paper-night": {
+        "role": "neutral",
+        "displayName": "夜间纸面",
+        "tonalRamp": ["oklch(15% 0.0102 210.7)", "oklch(27% 0.0168 210.7)", "oklch(38% 0.0208 210.7)", "oklch(50% 0.0224 210.7)", "oklch(62% 0.0208 210.7)", "oklch(73% 0.0168 210.7)", "oklch(84% 0.0108 210.7)", "oklch(95% 0.0035 210.7)"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "日间标题",
+        "tonalRamp": ["oklch(15% 0.0118 199.8)", "oklch(27% 0.0195 199.8)", "oklch(38% 0.0241 199.8)", "oklch(50% 0.0259 199.8)", "oklch(62% 0.0241 199.8)", "oklch(73% 0.0195 199.8)", "oklch(84% 0.0125 199.8)", "oklch(95% 0.0041 199.8)"]
+      },
+      "ink-night": {
+        "role": "neutral",
+        "displayName": "夜间标题",
+        "tonalRamp": ["oklch(15% 0.0093 81.8)", "oklch(27% 0.0154 81.8)", "oklch(38% 0.019 81.8)", "oklch(50% 0.0205 81.8)", "oklch(62% 0.019 81.8)", "oklch(73% 0.0154 81.8)", "oklch(84% 0.0099 81.8)", "oklch(95% 0.0032 81.8)"]
+      },
+      "copy": {
+        "role": "neutral",
+        "displayName": "日间正文",
+        "tonalRamp": ["oklch(15% 0.0105 191.8)", "oklch(27% 0.0174 191.8)", "oklch(38% 0.0216 191.8)", "oklch(50% 0.0232 191.8)", "oklch(62% 0.0216 191.8)", "oklch(73% 0.0174 191.8)", "oklch(84% 0.0112 191.8)", "oklch(95% 0.0036 191.8)"]
+      },
+      "copy-night": {
+        "role": "neutral",
+        "displayName": "夜间正文",
+        "tonalRamp": ["oklch(15% 0.0054 162)", "oklch(27% 0.0089 162)", "oklch(38% 0.011 162)", "oklch(50% 0.0118 162)", "oklch(62% 0.011 162)", "oklch(73% 0.0089 162)", "oklch(84% 0.0057 162)", "oklch(95% 0.0019 162)"]
+      },
+      "quiet": {
+        "role": "neutral",
+        "displayName": "日间日期与辅助文字",
+        "tonalRamp": ["oklch(15% 0.0092 182.9)", "oklch(27% 0.0151 182.9)", "oklch(38% 0.0188 182.9)", "oklch(50% 0.0202 182.9)", "oklch(62% 0.0188 182.9)", "oklch(73% 0.0151 182.9)", "oklch(84% 0.0097 182.9)", "oklch(95% 0.0032 182.9)"]
+      },
+      "quiet-night": {
+        "role": "neutral",
+        "displayName": "夜间日期与辅助文字",
+        "tonalRamp": ["oklch(15% 0.0098 181.7)", "oklch(27% 0.0163 181.7)", "oklch(38% 0.0201 181.7)", "oklch(50% 0.0217 181.7)", "oklch(62% 0.0201 181.7)", "oklch(73% 0.0163 181.7)", "oklch(84% 0.0104 181.7)", "oklch(95% 0.0034 181.7)"]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "日间细分隔线",
+        "tonalRamp": ["oklch(15% 0.015 198.8 / 0.22)", "oklch(27% 0.0247 198.8 / 0.22)", "oklch(38% 0.0307 198.8 / 0.22)", "oklch(50% 0.033 198.8 / 0.22)", "oklch(62% 0.0307 198.8 / 0.22)", "oklch(73% 0.0247 198.8 / 0.22)", "oklch(84% 0.0159 198.8 / 0.22)", "oklch(95% 0.0052 198.8 / 0.22)"]
+      },
+      "line-night": {
+        "role": "neutral",
+        "displayName": "夜间细分隔线",
+        "tonalRamp": ["oklch(15% 0.0165 185.7 / 0.212)", "oklch(27% 0.0273 185.7 / 0.212)", "oklch(38% 0.0338 185.7 / 0.212)", "oklch(50% 0.0363 185.7 / 0.212)", "oklch(62% 0.0338 185.7 / 0.212)", "oklch(73% 0.0273 185.7 / 0.212)", "oklch(84% 0.0175 185.7 / 0.212)", "oklch(95% 0.0057 185.7 / 0.212)"]
+      },
+      "well": {
+        "role": "neutral",
+        "displayName": "日间代码与表头底色",
+        "tonalRamp": ["oklch(15% 0.0055 111.8)", "oklch(27% 0.009 111.8)", "oklch(38% 0.0112 111.8)", "oklch(50% 0.012 111.8)", "oklch(62% 0.0112 111.8)", "oklch(73% 0.009 111.8)", "oklch(84% 0.0058 111.8)", "oklch(95% 0.0019 111.8)"]
+      },
+      "well-night": {
+        "role": "neutral",
+        "displayName": "夜间代码与表头底色",
+        "tonalRamp": ["oklch(15% 0.0124 207.3)", "oklch(27% 0.0206 207.3)", "oklch(38% 0.0255 207.3)", "oklch(50% 0.0274 207.3)", "oklch(62% 0.0255 207.3)", "oklch(73% 0.0206 207.3)", "oklch(84% 0.0132 207.3)", "oklch(95% 0.0043 207.3)"]
+      },
+      "tint": {
+        "role": "primary",
+        "displayName": "日间文字选区与搜索命中",
+        "tonalRamp": ["oklch(15% 0.0404 72.1 / 0.451)", "oklch(27% 0.0668 72.1 / 0.451)", "oklch(38% 0.0828 72.1 / 0.451)", "oklch(50% 0.089 72.1 / 0.451)", "oklch(62% 0.0828 72.1 / 0.451)", "oklch(73% 0.0668 72.1 / 0.451)", "oklch(84% 0.0429 72.1 / 0.451)", "oklch(95% 0.0139 72.1 / 0.451)"]
+      },
+      "tint-night": {
+        "role": "primary",
+        "displayName": "夜间文字选区与搜索命中",
+        "tonalRamp": ["oklch(15% 0.0497 63.8 / 0.271)", "oklch(27% 0.0822 63.8 / 0.271)", "oklch(38% 0.1019 63.8 / 0.271)", "oklch(50% 0.1096 63.8 / 0.271)", "oklch(62% 0.1019 63.8 / 0.271)", "oklch(73% 0.0822 63.8 / 0.271)", "oklch(84% 0.0528 63.8 / 0.271)", "oklch(95% 0.0171 63.8 / 0.271)"]
+      },
+      "pearl": {
+        "role": "secondary",
+        "displayName": "日间光纹的青色",
+        "tonalRamp": ["oklch(15% 0.0278 211.9)", "oklch(27% 0.046 211.9)", "oklch(38% 0.057 211.9)", "oklch(50% 0.0613 211.9)", "oklch(62% 0.057 211.9)", "oklch(73% 0.046 211.9)", "oklch(84% 0.0295 211.9)", "oklch(95% 0.0096 211.9)"]
+      },
+      "pearl-night": {
+        "role": "secondary",
+        "displayName": "夜间光纹的青色",
+        "tonalRamp": ["oklch(15% 0.0282 226.8)", "oklch(27% 0.0465 226.8)", "oklch(38% 0.0577 226.8)", "oklch(50% 0.062 226.8)", "oklch(62% 0.0577 226.8)", "oklch(73% 0.0465 226.8)", "oklch(84% 0.0299 226.8)", "oklch(95% 0.0097 226.8)"]
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "日间光纹的金色",
+        "tonalRamp": ["oklch(15% 0.0595 52.2)", "oklch(27% 0.0983 52.2)", "oklch(38% 0.1218 52.2)", "oklch(50% 0.131 52.2)", "oklch(62% 0.1218 52.2)", "oklch(73% 0.0983 52.2)", "oklch(84% 0.0631 52.2)", "oklch(95% 0.0205 52.2)"]
+      },
+      "gold-night": {
+        "role": "secondary",
+        "displayName": "夜间光纹的金色",
+        "tonalRamp": ["oklch(15% 0.0641 61.7)", "oklch(27% 0.1059 61.7)", "oklch(38% 0.1313 61.7)", "oklch(50% 0.1412 61.7)", "oklch(62% 0.1313 61.7)", "oklch(73% 0.1059 61.7)", "oklch(84% 0.068 61.7)", "oklch(95% 0.0221 61.7)"]
+      },
+      "glow": {
+        "role": "secondary",
+        "displayName": "日间光纹底光",
+        "tonalRamp": ["oklch(15% 0.0122 211.6 / 0.31)", "oklch(27% 0.0201 211.6 / 0.31)", "oklch(38% 0.0249 211.6 / 0.31)", "oklch(50% 0.0268 211.6 / 0.31)", "oklch(62% 0.0249 211.6 / 0.31)", "oklch(73% 0.0201 211.6 / 0.31)", "oklch(84% 0.0129 211.6 / 0.31)", "oklch(95% 0.0042 211.6 / 0.31)"]
+      },
+      "glow-night": {
+        "role": "secondary",
+        "displayName": "夜间光纹底光",
+        "tonalRamp": ["oklch(15% 0.0243 188.2 / 0.102)", "oklch(27% 0.0402 188.2 / 0.102)", "oklch(38% 0.0498 188.2 / 0.102)", "oklch(50% 0.0536 188.2 / 0.102)", "oklch(62% 0.0498 188.2 / 0.102)", "oklch(73% 0.0402 188.2 / 0.102)", "oklch(84% 0.0258 188.2 / 0.102)", "oklch(95% 0.0084 188.2 / 0.102)"]
+      }
+    },
+    "typographyMeta": {
+      "project": {
+        "displayName": "项目名",
+        "purpose": "首页首篇研究的短名称。"
+      },
+      "finding": {
+        "displayName": "研究标题",
+        "purpose": "首篇研究标题中紧接项目名的部分。"
+      },
+      "dek": {
+        "displayName": "导读",
+        "purpose": "首篇研究或当期内容提要。"
+      },
+      "chapter": {
+        "displayName": "选读",
+        "purpose": "篇首按编号排列的选题。"
+      },
+      "title": {
+        "displayName": "期目",
+        "purpose": "近期日报的标题。"
+      },
+      "body": {
+        "displayName": "正文",
+        "purpose": "默认宋体，可在阅读设置里换为黑体。"
+      },
+      "heading": {
+        "displayName": "章节",
+        "purpose": "正文二级标题，随正文字号变化。"
+      },
+      "summary": {
+        "displayName": "列表摘要",
+        "purpose": "近期日报与搜索结果中的摘要。"
+      },
+      "label": {
+        "displayName": "主导航",
+        "purpose": "页首的导航文字。"
+      },
+      "jump": {
+        "displayName": "阅读入口",
+        "purpose": "阅读本期、阅读正文和更多条目。"
+      },
+      "toc": {
+        "displayName": "本期目录",
+        "purpose": "阅读时随正文滚动高亮的章节。"
+      },
+      "code": {
+        "displayName": "代码",
+        "purpose": "行内代码与代码块。"
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.2,.75,.23,1)",
+        "purpose": "链接、箭头和选读光纹共用的缓动曲线。"
+      },
+      {
+        "name": "link",
+        "value": ".2s",
+        "purpose": "链接、按钮和可展开标题的文字变色。"
+      },
+      {
+        "name": "arrow",
+        "value": ".38s",
+        "purpose": "阅读入口和期目箭头移动。"
+      },
+      {
+        "name": "tide",
+        "value": ".5s",
+        "purpose": "选读项之外的光纹淡至原亮度的四分之一。"
+      },
+      {
+        "name": "pass-light",
+        "value": ".8s cubic-bezier(.42,.06,.25,1)",
+        "purpose": "切换主题时斜向扫过纸面，减少动态效果时跳过。"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "menu",
+        "value": "42rem"
+      },
+      {
+        "name": "single-column",
+        "value": "54rem"
+      },
+      {
+        "name": "compact-reader",
+        "value": "68rem"
+      },
+      {
+        "name": "narrow-cover",
+        "value": "72rem"
+      },
+      {
+        "name": "medium-reader",
+        "value": "86rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "主导航",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "琥珀色标记当前页面。",
+      "html": "<nav class=\"ds-nav\" aria-label=\"主导航\"><a href=\"#home\" aria-current=\"page\">首页</a><a href=\"#search\">搜索</a><a href=\"#archive\">归档</a><a href=\"#about\">关于</a><a href=\"#github\">GitHub<svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M3 13 13 3M4 3h9v9\"/></svg></a></nav>",
+      "css": ".ds-nav{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(1.3rem,2.8vw,3.125rem);font:1.06rem/1.4 var(--display,\"Daily Serif\", Georgia, \"Iowan Old Style\", \"Songti SC\", \"Noto Serif CJK SC\", \"Source Han Serif SC\", SimSun, serif);letter-spacing:.1em;color:var(--ink,#182c2d)}.ds-nav a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:none;color:inherit}.ds-nav [aria-current]{color:var(--accent,#884317)}.ds-nav svg{fill:none;stroke:currentColor;stroke-width:1.4;vertical-align:middle;width:.65em;margin:-.45em 0 0 .18em}.ds-nav a{transition:color .2s var(--ease,cubic-bezier(.2,.75,.23,1))}.ds-nav a:hover{color:var(--accent,#884317)}.ds-nav a:focus-visible{outline:2px solid var(--accent,#884317);outline-offset:4px}@media(max-width:42rem){.ds-nav{gap:.65rem;font-size:.99rem;justify-content:space-between;border-block:1px solid var(--line,#243f4038);padding-block:.4rem}}@media(prefers-reduced-motion:reduce){:where(a,button,svg){transition:none!important}}"
+    },
+    {
+      "name": "主题切换",
+      "kind": "button",
+      "refersTo": "theme-toggle",
+      "description": "日间显示月亮，夜间显示太阳。",
+      "html": "<button class=\"ds-theme\" type=\"button\" aria-label=\"切换到暗色模式\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M21 16A10 10 0 0 1 8 3a9.7 9.7 0 1 0 13 13Z\"/></svg></button>",
+      "css": ".ds-theme{background:none;border:0;border-radius:0;padding:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:2.75rem;min-height:2.75rem;color:var(--ink,#182c2d)}.ds-theme svg{fill:none;stroke:currentColor;stroke-width:1.4;vertical-align:middle;width:1.28rem}.ds-theme{transition:color .2s var(--ease,cubic-bezier(.2,.75,.23,1))}.ds-theme:hover{color:var(--accent,#884317)}.ds-theme:focus-visible{outline:2px solid var(--accent,#884317);outline-offset:4px}@media(prefers-reduced-motion:reduce){:where(a,button,svg){transition:none!important}}"
+    },
+    {
+      "name": "阅读本期",
+      "kind": "custom",
+      "refersTo": "read-issue",
+      "description": "悬停时恢复墨色，箭头向右移动。",
+      "html": "<a class=\"ds-jump\" href=\"#issue\">阅读本期 <svg viewBox=\"0 0 36 16\" aria-hidden=\"true\"><path d=\"M1 8h33m-8-7 8 7-8 7\"/></svg></a>",
+      "css": ".ds-jump{display:inline-flex;align-items:center;min-height:2.75rem;gap:.85rem;color:var(--accent,#884317);font:1.07rem/1.5 var(--display,\"Daily Serif\", Georgia, \"Iowan Old Style\", \"Songti SC\", \"Noto Serif CJK SC\", \"Source Han Serif SC\", SimSun, serif);letter-spacing:.08em;text-decoration:none}.ds-jump svg{fill:none;stroke:currentColor;stroke-width:1.4;vertical-align:middle;width:2.2rem;height:1em;stroke-width:1.2;transition:transform .38s var(--ease,cubic-bezier(.2,.75,.23,1))}.ds-jump:hover svg{transform:translateX(.4rem)}.ds-jump{transition:color .2s var(--ease,cubic-bezier(.2,.75,.23,1))}.ds-jump:hover{color:var(--ink,#182c2d)}.ds-jump:focus-visible{outline:2px solid var(--accent,#884317);outline-offset:4px}@media(prefers-reduced-motion:reduce){:where(a,button,svg){transition:none!important}}"
+    },
+    {
+      "name": "本期选读",
+      "kind": "nav",
+      "refersTo": "chapter-link",
+      "description": "项目名保留编号与原始章节链接。",
+      "html": "<nav class=\"ds-chapters\" aria-label=\"本期选读\"><a href=\"#warpvox\" aria-label=\"02 WarpVox：回环纠正以后，不必完整重放历史点云\"><span>02</span>WarpVox</a><a href=\"#quantised-gbp\" aria-label=\"03 Quantised GBP：分布式SLAM的信息更新不必每次完整发送\"><span>03</span>Quantised GBP</a></nav>",
+      "css": ".ds-chapters{font:clamp(1.13rem,1.54vw,1.52rem)/1.4 var(--serif,Georgia, \"Iowan Old Style\", \"Songti SC\", \"Noto Serif CJK SC\", \"Source Han Serif SC\", SimSun, serif);padding-left:16%}.ds-chapters a{display:flex;align-items:center;gap:1.15rem;padding:.6rem 0;width:fit-content;min-height:clamp(4.3rem,6.1vw,6.5rem);color:var(--ink,#182c2d);text-decoration:none;overflow-wrap:anywhere}.ds-chapters a:nth-child(2){margin-left:7%}.ds-chapters span{font-size:.7em;letter-spacing:.08em;color:var(--quiet,#51615e);font-variant-numeric:tabular-nums}.ds-chapters a:is(:hover,:focus-visible) span{color:inherit}.ds-chapters a{transition:color .2s var(--ease,cubic-bezier(.2,.75,.23,1))}.ds-chapters a:hover{color:var(--accent,#884317)}.ds-chapters a:focus-visible{outline:2px solid var(--accent,#884317);outline-offset:4px}@media(prefers-reduced-motion:reduce){:where(a,button,svg){transition:none!important}}"
+    },
+    {
+      "name": "搜索全文",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "近期日报标题旁的短输入框，聚焦时底线变色。",
+      "html": "<div class=\"ds-search\" role=\"search\"><button type=\"button\" aria-label=\"搜索全部日报\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"10\" cy=\"10\" r=\"7.5\"/><path d=\"M15.5 15.5 22 22\"/></svg></button><input type=\"search\" aria-label=\"搜索全部日报\" placeholder=\"搜索全文\" autocomplete=\"off\"></div>",
+      "css": ".ds-search{display:inline-flex;align-items:center;gap:.38rem;border-bottom:1px solid var(--line,#243f4038);color:var(--quiet,#51615e)}.ds-search:focus-within{border-color:var(--accent,#884317)}.ds-search input{border:0;border-radius:0;background:none;padding:0;font:.95rem/2 var(--display,\"Daily Serif\", Georgia, \"Iowan Old Style\", \"Songti SC\", \"Noto Serif CJK SC\", \"Source Han Serif SC\", SimSun, serif);letter-spacing:.04em;width:clamp(8rem,13vw,15rem);color:inherit;caret-color:var(--accent,#884317)}.ds-search input:focus{outline:none}.ds-search input::placeholder{opacity:1;color:inherit}.ds-search button{background:none;border:0;border-radius:0;padding:0;cursor:pointer;color:inherit;width:1.65rem;min-height:2.5rem}.ds-search svg{fill:none;stroke:currentColor;stroke-width:1.4;vertical-align:middle;width:1.18rem;height:1.18rem}.ds-search button{transition:color .2s var(--ease,cubic-bezier(.2,.75,.23,1))}.ds-search button:hover{color:var(--accent,#884317)}.ds-search button:focus-visible{outline:2px solid var(--accent,#884317);outline-offset:4px}@media(prefers-reduced-motion:reduce){:where(a,button,svg){transition:none!important}}"
+    },
+    {
+      "name": "近期日报",
+      "kind": "custom",
+      "refersTo": "issue-row",
+      "description": "日期、标题和摘要共用一条分隔线。",
+      "html": "<article class=\"ds-issue\"><time datetime=\"2026-12-11\">2026.12.11</time><div><h3><a href=\"#issue\">Tube GCS：规划的不仅是中心轨迹，而是整个跟踪误差管</a></h3><p>Tube GCS鲁棒规划、SCALE尺度回环、WOLF三维轮速里程计、Tartan*多模态数据集、跨雷达开放词汇分割、Agent效率及AutoSim。</p></div><svg viewBox=\"0 0 36 16\" aria-hidden=\"true\"><path d=\"M1 8h33m-8-7 8 7-8 7\"/></svg></article>",
+      "css": ".ds-issue{display:grid;position:relative;grid-template-columns:7rem minmax(0,1fr) 2.5rem;align-items:baseline;gap:clamp(1.4rem,3vw,3.5rem);padding:2rem 0 2.2rem;border-top:1px solid var(--line,#243f4038);color:var(--quiet,#51615e)}.ds-issue time{font:1rem/1.8 var(--display,\"Daily Serif\", Georgia, \"Iowan Old Style\", \"Songti SC\", \"Noto Serif CJK SC\", \"Source Han Serif SC\", SimSun, serif);font-variant-numeric:tabular-nums;letter-spacing:.045em}.ds-issue h3{margin:0;font:400 clamp(1.25rem,1.72vw,1.65rem)/1.6 var(--serif,Georgia, \"Iowan Old Style\", \"Songti SC\", \"Noto Serif CJK SC\", \"Source Han Serif SC\", SimSun, serif);overflow-wrap:anywhere}.ds-issue a{color:var(--ink,#182c2d);text-decoration:none}.ds-issue a::after{content:'';position:absolute;inset:0}.ds-issue p{margin:.57rem 0 0;font:1rem/1.87 var(--sans,\"PingFang SC\", \"Microsoft YaHei\", system-ui, sans-serif);overflow-wrap:anywhere}.ds-issue svg{fill:none;stroke:currentColor;stroke-width:1.4;vertical-align:middle;width:2.2rem;height:1em;stroke-width:1.2;transition:transform .38s var(--ease,cubic-bezier(.2,.75,.23,1));align-self:center}.ds-issue:has(a:hover) svg{transform:translateX(.4rem)}.ds-issue a{transition:color .2s var(--ease,cubic-bezier(.2,.75,.23,1))}.ds-issue a:hover{color:var(--accent,#884317)}.ds-issue a:focus-visible{outline:2px solid var(--accent,#884317);outline-offset:4px}@media(max-width:54rem){.ds-issue{grid-template-columns:minmax(0,1fr) 2.4rem;gap:.7rem 1rem;padding:1.5rem 0 1.8rem}.ds-issue div{grid-column:1/-1}.ds-issue svg{grid-area:1/2;width:1.8rem}.ds-issue p,.ds-issue time{font-size:.94rem}}@media(prefers-reduced-motion:reduce){:where(a,button,svg){transition:none!important}}"
+    },
+    {
+      "name": "本期目录",
+      "kind": "nav",
+      "refersTo": "toc-link",
+      "description": "显示完整章节名，当前章节使用琥珀色。",
+      "html": "<nav class=\"ds-toc\" aria-label=\"本期目录\"><a href=\"#summary\">摘要</a><a href=\"#brill\" aria-current=\"location\">1. BriLL：10 Hz雷达数据也可以生成100 Hz机器人相对高程图</a><a href=\"#warpvox\">2. WarpVox：回环纠正以后，不必完整重放历史点云</a></nav>",
+      "css": ".ds-toc{max-width:21rem;background:var(--paper,#f2f0e8);color:var(--quiet,#51615e);font:.935rem/1.76 var(--serif,Georgia, \"Iowan Old Style\", \"Songti SC\", \"Noto Serif CJK SC\", \"Source Han Serif SC\", SimSun, serif);padding:.72rem .7rem .75rem .15rem;border-top:1px solid var(--line,#243f4038)}.ds-toc a{display:block;padding:.5rem .3rem;color:inherit;text-decoration:none;overflow-wrap:anywhere}.ds-toc [aria-current]{color:var(--accent,#884317)}.ds-toc a{transition:color .2s var(--ease,cubic-bezier(.2,.75,.23,1))}.ds-toc a:hover{color:var(--accent,#884317)}.ds-toc a:focus-visible{outline:2px solid var(--accent,#884317);outline-offset:-1px}@media(prefers-reduced-motion:reduce){:where(a,button,svg){transition:none!important}}"
+    },
+    {
+      "name": "阅读设置",
+      "kind": "button",
+      "refersTo": "reading-options",
+      "description": "宋体与标准字号处于选中状态。",
+      "html": "<div class=\"ds-options\"><div role=\"group\" aria-label=\"正文字体\"><button type=\"button\" aria-pressed=\"true\">宋体</button><button class=\"ds-sans\" type=\"button\" aria-pressed=\"false\">黑体</button></div><div role=\"group\" aria-label=\"正文字号\"><button type=\"button\" aria-pressed=\"false\">小</button><button type=\"button\" aria-pressed=\"true\">标准</button><button type=\"button\" aria-pressed=\"false\">大</button></div></div>",
+      "css": ".ds-options{width:13.5rem;background:var(--paper,#f2f0e8);color:var(--ink,#182c2d);border:1px solid var(--line,#243f4038);font:1rem/1.7 var(--display,\"Daily Serif\", Georgia, \"Iowan Old Style\", \"Songti SC\", \"Noto Serif CJK SC\", \"Source Han Serif SC\", SimSun, serif);padding:.5rem .85rem}.ds-options div{display:flex}.ds-options div+div{border-top:1px solid var(--line,#243f4038)}.ds-options button{background:none;border:0;border-radius:0;padding:0;cursor:pointer;flex:1;min-height:2.85rem;font:inherit;color:inherit}.ds-options .ds-sans{font-family:var(--sans,\"PingFang SC\", \"Microsoft YaHei\", system-ui, sans-serif)}.ds-options [aria-pressed=true]{color:var(--accent,#884317);text-decoration:underline;text-underline-offset:.35em}.ds-options button{transition:color .2s var(--ease,cubic-bezier(.2,.75,.23,1))}.ds-options button:hover{color:var(--accent,#884317)}.ds-options button:focus-visible{outline:2px solid var(--accent,#884317);outline-offset:4px}@media(prefers-reduced-motion:reduce){:where(a,button,svg){transition:none!important}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "内海日报",
+    "overview": "沿用「内海」阅读页的宋体、纸色和书脊。翻到新一期，先看到当天研究的题目和说明。页首的青金色细线从选题之间穿过，随期日改变弧度。\n\n进入正文，读者靠章节标题、细线和留白辨认层次。日期留在左侧，右侧目录标出读到的章节。",
+    "keyCharacteristics": [
+      "日间暖瓷白，夜间深青。",
+      "项目名与研究结论分行，长标题自然换行。",
+      "光纹停在篇首，正文保持静止。"
+    ],
+    "rules": [],
+    "dos": [
+      "保留项目名、原有编号和章节链接，长标题允许换行。",
+      "为正文链接保留下划线，为键盘焦点保留清晰的轮廓或底线。"
+    ],
+    "donts": [
+      "不要给每一期另加卡片底色、圆角或投影。",
+      "不要把篇首的光纹铺到正文，也不要让它循环播放。"
+    ]
+  }
+}

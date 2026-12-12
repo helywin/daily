@@ -3,3 +3,6 @@ _site/
 .jekyll-cache/
 .bundle/
 vendor/
+.impeccable/review/
+preview/
+daily-preview.zip

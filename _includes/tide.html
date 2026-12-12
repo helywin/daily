@@ -1,0 +1,18 @@
+<svg class="tide" data-phase="{{ include.date | default: site.posts.first.date | date: '%s' | divided_by: 86400 }}" aria-hidden="true" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="pearl">
+      <stop stop-color="var(--pearl)" stop-opacity="0"/>
+      <stop offset=".34" stop-color="var(--pearl)"/>
+      <stop offset=".61" stop-color="var(--pearl)" stop-opacity=".34"/>
+      <stop offset=".88" stop-color="var(--gold)"/>
+      <stop offset="1" stop-color="var(--pearl)" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="gold">
+      <stop stop-color="var(--gold)" stop-opacity="0"/>
+      <stop offset=".29" stop-color="var(--gold)"/>
+      <stop offset=".67" stop-color="var(--pearl)" stop-opacity=".35"/>
+      <stop offset=".93" stop-color="var(--gold)"/>
+      <stop offset="1" stop-color="var(--gold)" stop-opacity=".36"/>
+    </linearGradient>
+  </defs>
+</svg>

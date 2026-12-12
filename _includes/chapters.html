@@ -1,0 +1,29 @@
+<nav class="chapters" aria-label="本期选读">
+  {% include tide.html date=include.date %}
+  <div class="movements">
+    {% assign count = 0 %}
+    {% for part in include.sections offset:1 %}
+      {% assign heading = part | split: '</h2>' | first %}
+      {% assign name = heading | prepend: '<h2 ' | strip_html | strip %}
+      {% if name == 'AI 作品与实践' or name == 'AI / LLM 附属框架与开源工程组件' %}
+        {% unless part contains '<h3 id="' %}{% continue %}{% endunless %}
+        {% assign item = part | split: '<h3 ' %}
+        {% assign heading = item[1] | split: '</h3>' | first %}
+        {% assign topic = heading | prepend: '<h3 ' | strip_html | strip | remove_first: '组件 1｜' %}
+        {% assign number = 'AI' %}
+      {% else %}
+        {% assign ordinal = name | split: '. ' | first | plus: 0 %}
+        {% if ordinal < include.start or ordinal > 8 or count >= 5 %}{% continue %}{% endif %}
+        {% assign prefix = ordinal | append: '. ' %}
+        {% assign topic = name | remove_first: prefix | strip %}
+        {% assign number = ordinal | prepend: '0' %}
+        {% assign count = count | plus: 1 %}
+      {% endif %}
+      {% assign anchor = heading | split: 'id="' | last | split: '"' | first %}
+      {% assign label = topic | split: '：' | first %}
+      <a href="{{ include.link }}#{{ anchor }}" aria-label="{{ number }} {{ topic | escape_once }}" title="{{ topic | escape_once }}">
+        <span class="ordinal">{{ number }}</span><span>{{ label | escape_once }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</nav>
