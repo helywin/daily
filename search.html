@@ -26,9 +26,9 @@ permalink: /search/
       <nav aria-label="选择领域" id="domains"></nav>
     </div>
     <div class="inquiry">
-      <h3 id="question"></h3>
+      <h3 id="question" aria-live="polite"></h3>
       <details class="questions">
-        <summary>换个问题 <svg viewBox="0 0 14 8" width="14" height="8" aria-hidden="true"><path d="m1 1 6 6 6-6"/></svg></summary>
+        <summary aria-describedby="question">换个问题 <svg viewBox="0 0 14 8" width="14" height="8" aria-hidden="true"><path d="m1 1 6 6 6-6"/></svg></summary>
         <nav aria-label="同一领域的问题" id="alternatives"></nav>
       </details>
     </div>
@@ -54,5 +54,5 @@ permalink: /search/
   <noscript><p>搜索和图谱需要启用 JavaScript。也可<a href="{{ '/archive/' | relative_url }}">按日期浏览归档</a>。</p></noscript>
 </section>
 <script src="{{ '/assets/js/lookup.js' | relative_url }}" defer></script>
-<script src="{{ '/assets/js/graph.js' | relative_url }}" defer></script>
-<script src="{{ '/assets/js/search.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/graph.js' | relative_url }}?v=2" defer></script>
+<script src="{{ '/assets/js/search.js' | relative_url }}?v=2" defer></script>

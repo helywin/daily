@@ -7,6 +7,8 @@
   const question = root.querySelector('#question');
   const chooser = root.querySelector('.questions');
   const alternatives = root.querySelector('#alternatives');
+  const explore = root.querySelector('.explore');
+  const branches = root.querySelector('.branches');
   const paths = root.querySelector('.paths');
   const works = root.querySelector('#works');
   const previous = root.querySelector('#previous-set');
@@ -130,6 +132,18 @@
 
   const section = id => load('s/' + id.replace('-', '/'));
 
+  // Keep the page still while replacing a topic and then its excerpt.
+  function pending(message) {
+    if (!evidence.hasAttribute('aria-busy')) explore.style.minHeight = explore.offsetHeight + 'px';
+    evidence.setAttribute('aria-busy', 'true');
+    evidence.replaceChildren(element('p', 'graph-progress', message));
+  }
+
+  function settled() {
+    evidence.removeAttribute('aria-busy');
+    explore.style.minHeight = '';
+  }
+
   async function select(item, remember = true) {
     const token = ++reading;
     selected = item;
@@ -147,7 +161,7 @@
     compare.textContent = pinned ? '退出对照' : '对照阅读';
     draw();
     neighbors(items);
-    evidence.setAttribute('aria-busy', 'true');
+    pending('正在读取 ' + item.label + ' 的摘录…');
     try {
       const sections = await Promise.all(items.map(x => section(x.id)));
       if (token !== reading) return;
@@ -160,7 +174,7 @@
       retry.onclick = () => select(item);
       evidence.replaceChildren(retry);
     } finally {
-      if (token === reading) evidence.removeAttribute('aria-busy');
+      if (token === reading) settled();
     }
   }
 
@@ -244,21 +258,15 @@
     }
   };
 
-  async function open(params) {
-    const version = ++revision;
-    reading++;
-    catalog ||= await load('g/index');
-    if (version !== revision) return;
-    if (!catalog.length) {
-      root.hidden = true;
-      return;
-    }
-    const row = catalog.find(x => x[0] === params.get('topic')) || catalog[0];
-    const key = row[0];
+  async function readTopic(key, params, avoid) {
     const data = await load('g/' + key);
-    if (version !== revision) return;
-    const id = params.get('item');
+    let id = params.get('item');
     const nodes = data.nodes.slice();
+    // Two questions can share their top result. Only the question picker
+    // seeks a fresh excerpt. Explicit article links keep their exact target.
+    if (!id && avoid.includes(nodes[0].id)) {
+      id = nodes.find(x => !avoid.includes(x.id))?.id;
+    }
     async function locate(value) {
       if (!value || !/^\d{1,7}-\d{1,4}$/.test(value)) return;
       const local = nodes.find(x => x.id === value);
@@ -270,22 +278,56 @@
       return past?.nodes.find(x => x.id === value);
     }
     const [current, other] = await Promise.all([locate(id), locate(params.get('compare'))]);
-    if (version !== revision) return;
-    pinned = current && other && other.id !== current.id ? other : null;
-    for (const entry of [current, pinned]) {
+    const anchor = current && other && other.id !== current.id ? other : null;
+    for (const entry of [current, anchor]) {
       if (!entry) continue;
       const index = nodes.indexOf(entry);
       if (index < 0) nodes.unshift(entry);
       else if (index >= 3) nodes.unshift(...nodes.splice(index, 1));
     }
-    if (pinned && !nodes.slice(0, 3).includes(current)) nodes.unshift(...nodes.splice(nodes.indexOf(current), 1));
-    topic = row;
-    home = page = { nodes, older: data.older };
-    stack = [];
-    offset = 0;
-    next.disabled = previous.disabled = false;
+    if (anchor && !nodes.slice(0, 3).includes(current)) nodes.unshift(...nodes.splice(nodes.indexOf(current), 1));
+    return { nodes, older: data.older, id, anchor };
+  }
+
+  async function open(params, avoid = []) {
+    const version = ++revision;
+    reading++;
+    if (!catalog) {
+      chooser.hidden = true;
+      question.textContent = '正在打开问题图谱…';
+      catalog = await load('g/index');
+    }
+    if (version !== revision) return;
+    if (!catalog.length) {
+      root.hidden = true;
+      return;
+    }
+    // The catalog is already in memory when choosing a question. Reflect
+    // the choice before waiting for the network and retire all old actions.
+    topic = catalog.find(x => x[0] === params.get('topic')) || catalog[0];
     menu();
-    await showSet(id, false);
+    pending('正在查找相关项目…');
+    root.classList.remove('comparing');
+    branches.hidden = follow.hidden = true;
+    works.replaceChildren();
+    paths.replaceChildren();
+    try {
+      const { nodes, older, id, anchor } = await readTopic(topic[0], params, avoid);
+      if (version !== revision) return;
+      pinned = anchor;
+      home = page = { nodes, older };
+      stack = [];
+      offset = 0;
+      next.disabled = previous.disabled = false;
+      branches.hidden = false;
+      await showSet(id, Boolean(id && !params.has('item')));
+    } catch {
+      if (version !== revision) return;
+      settled();
+      const retry = element('button', 'jump', '相关项目加载失败，点此重试');
+      retry.onclick = () => open(params, avoid);
+      evidence.replaceChildren(retry);
+    }
   }
 
   root.addEventListener('click', event => {
@@ -293,19 +335,14 @@
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const onDomain = domains.contains(link);
     const below = follow.contains(link);
+    const avoid = chooser.contains(link) ? [selected?.id, pinned?.id] : [];
     const href = new URL(link.href);
-    try { history.pushState(null, '', href); } catch { return; }
     event.preventDefault();
-    chooser.open = false;
-    open(href.searchParams).then(() => {
-      if (below) root.scrollIntoView({ block: 'start' });
-      if (onDomain) domains.querySelector('[aria-current]')?.focus({ preventScroll: true });
-      else chooser.querySelector('summary').focus({ preventScroll: true });
-    }).catch(() => {
-      const retry = element('a', 'jump', '图谱加载失败，重新打开');
-      retry.href = href;
-      evidence.replaceChildren(retry);
-    });
+    try { history.pushState(null, '', href); } catch {}
+    open(href.searchParams, avoid);
+    if (below) root.scrollIntoView({ block: 'start' });
+    if (onDomain) domains.querySelector('[aria-current]')?.focus({ preventScroll: true });
+    else chooser.querySelector('summary').focus({ preventScroll: true });
   });
   function closeOutside(event) {
     if (chooser.open && !chooser.contains(event.target)) chooser.open = false;

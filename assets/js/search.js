@@ -92,17 +92,11 @@
     discovery.hidden = Boolean(query);
     summary.textContent = '';
     if (!query) {
-      const loading = setTimeout(() => {
-        if (request === id) summary.textContent = '正在打开问题图谱…';
-      }, 400);
       try {
         await window.DailyGraph.open(here.searchParams);
-        if (request === id) summary.textContent = '';
       } catch {
         if (id === request) discovery.hidden = true;
         retry(id, run);
-      } finally {
-        clearTimeout(loading);
       }
       return;
     }
