@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-12（Asia/Shanghai）
+> 最后更新：2026-12-13（Asia/Shanghai）
+>
+> 2026-12-13 新增 6 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 8 条新记录，累计 1,655 条。
 >
 > 2026-12-12 新增 5 条主动态、1 条 AI/LLM 附属框架/组件、2 条 AI Coding 实战技巧精选与 1 篇经典论文回顾，共 9 条新记录，累计 1,647 条。
 >
@@ -2027,6 +2029,14 @@
 | 2026-12-12 | AI Coding 实战技巧精选：Codex 自动压缩后核验 steering 指令 | [PR](https://github.com/openai/codex/pull/66531) | AI Coding 实战技巧精选；0.177.0 2026-12-11；排队指令、独立改动范围核验。 |
 | 2026-12-12 | AI Coding 实战技巧精选：Codex TUI 保留实时线程视图并核对工作树 | [PR](https://github.com/openai/codex/pull/66555) | AI Coding 实战技巧精选；0.177.0 2026-12-11；并行会话切换及真实工作树核验。 |
 | 2026-12-12 | A Volumetric Method for Building Complex Models from Range Images (Curless–Levoy, 1996) | [原文](https://graphics.stanford.edu/papers/volrange/paper_2_levels/gamma-corrected/paper.html) · [DOI](https://doi.org/10.1145/237170.237269) | 经典论文回顾；加权TSDF融合与回环后观测归属。 |
+| 2026-12-13 | Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs | [论文](https://arxiv.org/abs/2612.16950) | 主动态；时间回补 v1 2026-12-10；稀疏VIO地标、低频语义掩码传播、Orin NX场景图6.9 Hz；源码未核实。 |
+| 2026-12-13 | FACT: Curating Learned Dynamics for MPPI When Most Logs Are Wrong | [论文](https://arxiv.org/abs/2612.17272) · [代码](https://github.com/soovadeep/few-crash-curation) | 主动态；时间回补 v1 2026-12-10；可信部署参照、梯度日志筛选及MPPI仿真；公开结果制品，许可未核实。 |
+| 2026-12-13 | How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control | [论文](https://arxiv.org/abs/2612.15817) | 主动态；时间回补 v1 2026-12-09；混合IBVS/PBVS、鞍结分岔、权重与视场对照，闭环仿真。 |
+| 2026-12-13 | CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies | [论文](https://arxiv.org/abs/2612.16912) · [项目](https://123qwedsa123.github.io/CodeScaff/) · [代码](https://github.com/123qwedsa123/CodeScaff) | 主动态；时间回补 v1 2026-12-10；程序脚手架、强化学习教师、DAgger纠正与六项真机任务；Apache-2.0通用示例未运行。 |
+| 2026-12-13 | Real-Time VLAs with World Model Foresight (WM4VLA) | [论文](https://arxiv.org/abs/2612.17132) | 主动态；时间回补 v1 2026-12-10；执行时域预测、31.3 ms图像预测、传送带真机对照；权重源码未核实。 |
+| 2026-12-13 | Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments | [论文](https://arxiv.org/abs/2606.06312v2) · [DOI](https://doi.org/10.1109/LRA.2026.3754364) · [项目](https://acl.mit.edu/meridian_website/) · [代码](https://github.com/mit-acl/meridian) | 主动态；补充回顾 v1 2026-06-04，v2 2026-12-10；跨视角语义点线、鲁棒位姿图；BSD-3-Clause，完整数据及ROS2待发布。 |
+| 2026-12-13 | MOAT: Porting 100+ CUDA Projects to ROCm with AI Agents | [作者报告](https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html) · [代码](https://github.com/AMD-Ecosystem/moat) | AI 作品与实践；回补 2026-12-11 阶段报告；真实GPU门控、127项移植、38项上游合并或落地；MIT控制平面，未运行。 |
+| 2026-12-13 | Visual Servo Control, Part I: Basic Approaches (Chaumette–Hutchinson, 2006) | [原文](https://faculty.cc.gatech.edu/~seth/ResPages/pdfs/ChaHut06.pdf) · [IEEE](https://ieeexplore.ieee.org/abstract/document/4015997) · [DOI](https://doi.org/10.1109/MRA.2006.250573) · [ViSP](https://github.com/lagadic/visp) | 经典论文回顾；交互矩阵、IBVS/PBVS、视场与低维云台控制；原始代码未核实。 |
 
 
 ## 维护检查表
