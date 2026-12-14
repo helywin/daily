@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-13（Asia/Shanghai）
+> 最后更新：2026-12-14（Asia/Shanghai）
+>
+> 2026-12-14 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,662 条。
 >
 > 2026-12-13 新增 6 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 8 条新记录，累计 1,655 条。
 >
@@ -2037,6 +2039,14 @@
 | 2026-12-13 | Meridian: Metric-Semantic Primitive Matching for Cross-View Geo-Localization Beyond Urban Environments | [论文](https://arxiv.org/abs/2606.06312v2) · [DOI](https://doi.org/10.1109/LRA.2026.3754364) · [项目](https://acl.mit.edu/meridian_website/) · [代码](https://github.com/mit-acl/meridian) | 主动态；补充回顾 v1 2026-06-04，v2 2026-12-10；跨视角语义点线、鲁棒位姿图；BSD-3-Clause，完整数据及ROS2待发布。 |
 | 2026-12-13 | MOAT: Porting 100+ CUDA Projects to ROCm with AI Agents | [作者报告](https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html) · [代码](https://github.com/AMD-Ecosystem/moat) | AI 作品与实践；回补 2026-12-11 阶段报告；真实GPU门控、127项移植、38项上游合并或落地；MIT控制平面，未运行。 |
 | 2026-12-13 | Visual Servo Control, Part I: Basic Approaches (Chaumette–Hutchinson, 2006) | [原文](https://faculty.cc.gatech.edu/~seth/ResPages/pdfs/ChaHut06.pdf) · [IEEE](https://ieeexplore.ieee.org/abstract/document/4015997) · [DOI](https://doi.org/10.1109/MRA.2006.250573) · [ViSP](https://github.com/lagadic/visp) | 经典论文回顾；交互矩阵、IBVS/PBVS、视场与低维云台控制；原始代码未核实。 |
+
+| 2026-12-14 | FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources | [论文](https://arxiv.org/abs/2612.16809) | 主动态；时间回补 v1 2026-12-10；六台异构机器人现场科考、统一舰队状态、STL提案验证；源码未核实。 |
+| 2026-12-14 | SL-MAP: Leveraging Subjective Logic for Hierarchical HD Map Assessment in Autonomous Driving | [论文](https://arxiv.org/abs/2612.16599) | 主动态；时间回补 v1 2026-12-10，ITSC 2026九月发表；拓扑、几何、环境冲突及bootstrap主观逻辑；源码未核实。 |
+| 2026-12-14 | Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation (WarpGeo-VLA) | [论文](https://arxiv.org/abs/2612.17206) | 主动态；时间回补 v1 2026-12-10；动作条件重投影及未来深度、仿真；权重未核实。 |
+| 2026-12-14 | Asynchronous Sim-Real Co-training for On-Policy Robot Learning with Limited Real Hardware (ASRC) | [论文](https://arxiv.org/abs/2612.16584) | 主动态；时间回补 v1 2026-12-10；异步真机仿真采样、策略版本及残差PPO；机械臂真机实验。 |
+| 2026-12-14 | L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning | [论文](https://arxiv.org/abs/2612.17077) | 主动态；时间回补 v1 2026-12-10；语言确定性解码、差速残差轮速控制及仿真，缺参拒绝局限。 |
+| 2026-12-14 | Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market (Broker WorkBench) | [作者报告](https://arxiv.org/abs/2612.15607) | AI 作品与实践；回补 2026-12-09；Marsh生产交付、隔离原型与行为需求提取、数据库约束；单案例，成本口径矛盾，源码未公开。 |
+| 2026-12-14 | On the Representation and Estimation of Spatial Uncertainty (Smith–Cheeseman, 1986) | [DOI](https://doi.org/10.1177/027836498600500404) · [NASA](https://ntrs.nasa.gov/citations/19870043226) | 经典论文回顾；空间关系不确定性、协方差传播与公共外参误差；原始实现未核实。 |
 
 
 ## 维护检查表
