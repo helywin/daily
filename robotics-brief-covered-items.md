@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-14（Asia/Shanghai）
+> 最后更新：2026-12-15（Asia/Shanghai）
+>
+> 2026-12-15 新增 6 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 8 条新记录，累计 1,670 条。
 >
 > 2026-12-14 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,662 条。
 >
@@ -2047,6 +2049,15 @@
 | 2026-12-14 | L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning | [论文](https://arxiv.org/abs/2612.17077) | 主动态；时间回补 v1 2026-12-10；语言确定性解码、差速残差轮速控制及仿真，缺参拒绝局限。 |
 | 2026-12-14 | Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market (Broker WorkBench) | [作者报告](https://arxiv.org/abs/2612.15607) | AI 作品与实践；回补 2026-12-09；Marsh生产交付、隔离原型与行为需求提取、数据库约束；单案例，成本口径矛盾，源码未公开。 |
 | 2026-12-14 | On the Representation and Estimation of Spatial Uncertainty (Smith–Cheeseman, 1986) | [DOI](https://doi.org/10.1177/027836498600500404) · [NASA](https://ntrs.nasa.gov/citations/19870043226) | 经典论文回顾；空间关系不确定性、协方差传播与公共外参误差；原始实现未核实。 |
+
+| 2026-12-15 | Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification (SAGE-Map) | [论文](https://arxiv.org/abs/2612.17922) · [项目](https://ori-drs.github.io/SAGE-Map/) | 主动态；时间回补 v1 2026-12-11，12-14公开列表；语义几何交互、复用回环特征、Thor部署；代码与数据待发布。 |
+| 2026-12-15 | RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation | [论文](https://arxiv.org/abs/2612.17894) | 主动态；时间回补 v1 2026-12-11；共享刚性机架轨迹、恒定安装修正、三模态场景重建；制品待核实。 |
+| 2026-12-15 | Exposure timing ambiguity in GNSS-assisted self-calibrating UAV photogrammetry: invariances, identifiability, and timing without exposure feedback | [论文](https://arxiv.org/abs/2612.17566) | 主动态；时间回补 v1 2026-12-10；主点与曝光偏差等价、真实航测、独立时钟事件及参数可观测性。 |
+| 2026-12-15 | Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners (CollaParte / Fermata) | [论文](https://arxiv.org/abs/2612.17541) · [项目](https://worv-ai.github.io/collaparte/) | 主动态；时间回补 v1 2026-12-10；动作块提前离开、等待修正、YAM真机对照；训练代码未核实。 |
+| 2026-12-15 | ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments | [论文](https://arxiv.org/abs/2612.18174) | 主动态；时间回补 v1 2026-12-11；路径相关语义不确定性触发VLM、LiDAR代价图、51 m真机展示。 |
+| 2026-12-15 | What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark? (starRoboEval) | [论文](https://arxiv.org/abs/2612.17522) · [项目](https://starvla.github.io/blogs/starRoboEval/) | 主动态；时间回补 v1 2026-12-10；14项独立仿真服务、统一策略、动作及终态验证、成本估算。 |
+| 2026-12-15 | Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review | [论文](https://arxiv.org/abs/2612.17494) · [作者工程报告](https://about.roblox.com/newsroom/2026/12/part-2-how-we-build-verify-and-scale-the-code-review-agent) | AI 作品与实践；论文v1 2026-12-09、官方报告12-14；40万PR、作用域示例、独立审查与变更风险门控；生产代码未公开。 |
+| 2026-12-15 | Data Association in Stochastic Mapping Using the Joint Compatibility Test (Neira–Tardós, 2001) | [DOI](https://doi.org/10.1109/70.976019) · [IEEE](https://ieeexplore.ieee.org/abstract/document/976019?signout=success) · [MRPT](https://docs.mrpt.org/reference/latest/group_data_assoc_grp.html) | 经典论文回顾；联合创新协方差、JCBB、重复场景地标联合验证；历史源码未核实。 |
 
 
 ## 维护检查表
