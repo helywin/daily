@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-15（Asia/Shanghai）
+> 最后更新：2026-12-16（Asia/Shanghai）
+>
+> 2026-12-16 新增 6 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 8 条新记录，累计 1,678 条。
 >
 > 2026-12-15 新增 6 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 8 条新记录，累计 1,670 条。
 >
@@ -2059,6 +2061,14 @@
 | 2026-12-15 | Scaling Engineering Judgment at Roblox: Building Safe Autonomy into AI Code Review | [论文](https://arxiv.org/abs/2612.17494) · [作者工程报告](https://about.roblox.com/newsroom/2026/12/part-2-how-we-build-verify-and-scale-the-code-review-agent) | AI 作品与实践；论文v1 2026-12-09、官方报告12-14；40万PR、作用域示例、独立审查与变更风险门控；生产代码未公开。 |
 | 2026-12-15 | Data Association in Stochastic Mapping Using the Joint Compatibility Test (Neira–Tardós, 2001) | [DOI](https://doi.org/10.1109/70.976019) · [IEEE](https://ieeexplore.ieee.org/abstract/document/976019?signout=success) · [MRPT](https://docs.mrpt.org/reference/latest/group_data_assoc_grp.html) | 经典论文回顾；联合创新协方差、JCBB、重复场景地标联合验证；历史源码未核实。 |
 
+| 2026-12-16 | Cone-LIO: Cone Casting for Dynamic Point Removal in LiDAR-Inertial Odometry in Urban Environments | [论文](https://arxiv.org/abs/2612.20116) · [项目](https://github.com/hku-mars/Cone-LIO) · [DOI](https://doi.org/10.1109/LRA.2026.3763496) | 主动态；时间回补 v1 2026-12-12，12-15公开；光束锥体、静态点保护、动态点去除；项目有演示，源码待发布。 |
+| 2026-12-16 | PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry | [论文](https://arxiv.org/abs/2612.20706) | 主动态；时间回补 v1 2026-12-13；显式12维惯性状态、逆方差融合、Orin CUDA Graph推理；权重源码未核实。 |
+| 2026-12-16 | AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes | [论文](https://arxiv.org/abs/2612.19983) | 主动态；时间回补 v1 2026-12-12；虚拟视图三角化、紧凑地标与PnP，在线不渲染；代码待发布。 |
+| 2026-12-16 | Online RL Must Earn Control of the Robot (EARN) | [论文](https://arxiv.org/abs/2612.19296) · [代码](https://github.com/ShayManor/EARN) | 主动态；时间回补 v1 2026-12-11；任务成功驱动控制权、Spot真机单次对照、速度与跟踪精度取舍；Apache-2.0，未运行。 |
+| 2026-12-16 | Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines | [论文](https://arxiv.org/abs/2612.19468) | 主动态；时间回补 v1 2026-12-11；暂停注入识别截止时间、CPU/GPU裕量协调、真实服务器运行仿真；CUDA版本未完成。 |
+| 2026-12-16 | Drift-Aware Cooperative Localization on SE(3) for MAV Swarms | [论文](https://arxiv.org/abs/2612.21203) · [代码](https://github.com/sfarzan/drift-aware-cooperative-localization) · [DOI](https://doi.org/10.1109/LRA.2026.3761574) | 主动态；时间回补 v1 2026-12-13；恒定坐标变换与动态漂移分离、真机及日志注入；MIT仿真，不含硬件日志。 |
+| 2026-12-16 | SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps | [论文](https://arxiv.org/abs/2612.20489) · [代码](https://github.com/SMAT-Lab/SWE-OpenHarmony) · [数据](https://huggingface.co/datasets/mathieu123/SWE-OpenHarmony) | AI 作品与实践；回补 2026-12-13；HomeTrans安卓行为迁移、Hypium设备级验收、560次试验仅8.9%完整通过；Apache-2.0评测仓库，未运行。 |
+| 2026-12-16 | Globally Consistent Range Scan Alignment for Environment Mapping (Lu–Milios, 1997) | [出版者](https://link.springer.com/article/10.1023/A:1008854305733) · [DOI](https://doi.org/10.1023/A:1008854305733) | 经典论文回顾；局部扫描保留、相对空间约束与联合位姿优化；原始源码数据未核实。 |
 
 ## 维护检查表
 
