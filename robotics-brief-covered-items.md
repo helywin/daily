@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-16（Asia/Shanghai）
+> 最后更新：2026-12-17（Asia/Shanghai）
+>
+> 2026-12-17 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 Horn 经典复盘 1 条，累计 1,684 条。
 >
 > 2026-12-16 新增 6 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 8 条新记录，累计 1,678 条。
 >
@@ -1676,7 +1678,7 @@
 | 2026-11-11 | Ninada: Sub-Clause Split-Graph VITS Streaming and Capability-Routed 24 kHz Speech Synthesis Across Twelve Scripts | [原始来源](https://github.com/hemanth/ninada) | AI 附属框架/组件；时间回补v1 2026-11-05；流式24kHz PCM、Python/JS、移动端ONNX，暂不支持普通话。 |
 | 2026-11-11 | AI Coding 实战技巧精选：Codex 配 ast-grep 做 C++ AST 结构检索 | [原始来源](https://github.com/ast-grep/ast-grep) | AI Coding 实战技巧精选；Codex专用；AST模式定位调用点、降低全文件读取；早期项目工程工具补充回顾。 |
 | 2026-11-11 | AI Coding 实战技巧精选：NVIDIA 官方 Skills 按需安装到 Codex | [原始来源](https://github.com/NVIDIA/skills) | AI Coding 实战技巧精选；Codex专用；npx skills add按需安装cuOpt等专业Skill；安全审查和A/B。 |
-| 2026-11-11 | Closed-form Solution of Absolute Orientation Using Unit Quaternions (Horn 1987) | [原始来源](https://doi.org/10.1364/JOSAA.4.000629) | 经典论文回顾；1987年4月；四元数点集对齐解析旋转、平移和可选尺度，不能替代时钟标定。 |
+| 2026-12-17 | Closed-form Solution of Absolute Orientation Using Unit Quaternions (Horn 1987) | [原始来源](https://doi.org/10.1364/JOSAA.4.000629) | 经典论文回顾；1987年4月；四元数点集对齐解析旋转、平移和可选尺度，不能替代时钟标定。；首次覆盖2026-11-11；2026-12-17经典复盘：近共线旋转退化、最大特征值间隔及独立几何验证。 |
 | 2026-11-12 | Maze Runner: Autonomous Maze Navigation with Line-Based Localization and Control Barrier Functions | [论文](https://arxiv.org/abs/2611.12949) · [源码](https://github.com/alvgaona/maze-runner) | 主动态；时间回补v1 2026-11-06；2D LiDAR线特征EKF/EKF-SLAM、A*/Hybrid A*、NMPC+离散CBF；C++ ROS2 Pixi可构建。 |
 | 2026-11-12 | GEMOR-GS: Global Extrinsic-calibration-refined Mapping and Online Relocalization for 3D Gaussian-Splatting SLAM | [论文](https://arxiv.org/abs/2611.13528) | 主动态；时间回补v1 2026-11-10；LiDAR-Camera外参直接法、3DGS全局修正、XFeat/RANSAC-PnP重定位；官方工程未核实。 |
 | 2026-11-12 | HiPFuse: Real-Time LiDAR Semantic Segmentation for Robotic Perception on Edge Devices | [论文](https://arxiv.org/abs/2611.14025) · [作者仓库](https://github.com/haiyang2022/HiPFuse) | 主动态；时间回补v1 2026-11-10；高度分组Point-BEV语义分割Jetson14.2/22.4FPS；仓库当前仅README，不可直接复现。 |
@@ -2069,6 +2071,13 @@
 | 2026-12-16 | Drift-Aware Cooperative Localization on SE(3) for MAV Swarms | [论文](https://arxiv.org/abs/2612.21203) · [代码](https://github.com/sfarzan/drift-aware-cooperative-localization) · [DOI](https://doi.org/10.1109/LRA.2026.3761574) | 主动态；时间回补 v1 2026-12-13；恒定坐标变换与动态漂移分离、真机及日志注入；MIT仿真，不含硬件日志。 |
 | 2026-12-16 | SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps | [论文](https://arxiv.org/abs/2612.20489) · [代码](https://github.com/SMAT-Lab/SWE-OpenHarmony) · [数据](https://huggingface.co/datasets/mathieu123/SWE-OpenHarmony) | AI 作品与实践；回补 2026-12-13；HomeTrans安卓行为迁移、Hypium设备级验收、560次试验仅8.9%完整通过；Apache-2.0评测仓库，未运行。 |
 | 2026-12-16 | Globally Consistent Range Scan Alignment for Environment Mapping (Lu–Milios, 1997) | [出版者](https://link.springer.com/article/10.1023/A:1008854305733) · [DOI](https://doi.org/10.1023/A:1008854305733) | 经典论文回顾；局部扫描保留、相对空间约束与联合位姿优化；原始源码数据未核实。 |
+
+| 2026-12-17 | FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications | [论文](https://arxiv.org/abs/2612.24759) | 主动态；时间回补 v1 2026-12-15 UTC，12-16公开；OG/OGA轮速三轴陀螺仪、真实道路回放、弱先验地图匹配。 |
+| 2026-12-17 | CROSS 2: Multi-Session Mapping with Change-Robust Relocalization | [论文](https://arxiv.org/abs/2612.23926) · [项目](https://jiaming.im/CROSS/) · [代码](https://github.com/jiaming-ai/CROSS) | 主动态；时间回补 v1 2026-12-15；VGGT-X、SE(3)多假设及跨时段验证；MIT主代码与非商业模型许可区分，权重未独立核实。 |
+| 2026-12-17 | Amortized Nonlinear Model Predictive Control with High-Order Control Barrier Function Safety | [论文](https://arxiv.org/abs/2612.23996) | 主动态；时间回补 v1 2026-12-15；Cholesky正定代价、解析HOCBF、固定规模QP；仿真。 |
+| 2026-12-17 | Plann3r: Predicting Planning Costs Grounded in 3D (VGGT-Nav) | [论文](https://arxiv.org/abs/2612.24826) · [项目](https://plann3r.github.io/) · [代码](https://github.com/MostlyKIGuess/plann3r-code) · [模型](https://huggingface.co/MostlyK/plann3r) | 主动态；时间回补 v1 2026-12-15；像素测地代价、轻量地图、自动停止退化；代码模型入口可访问。 |
+| 2026-12-17 | Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | [论文](https://arxiv.org/abs/2612.24290) | 主动态；时间回补 v1 2026-12-15；RoboIAD-40、姿态对齐正常模板与主动视角；闭环仿真。 |
+| 2026-12-17 | LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design (Pallas14) | [论文](https://arxiv.org/abs/2612.23474) · [作者声明制品](https://github.com/amirbehbahanian/MyChipAgent-Paper) | AI 作品与实践；回补 2026-12-15；五种工程软件、工具经验使PCB完整验收8/30→16/30，未连接焊盘错误不变；制品访问失败，未安装。 |
 
 ## 维护检查表
 
