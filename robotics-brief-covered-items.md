@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-17（Asia/Shanghai）
+> 最后更新：2026-12-18（Asia/Shanghai）
+>
+> 2026-12-18 新增 6 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 8 条新记录，累计 1,692 条。
 >
 > 2026-12-17 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 Horn 经典复盘 1 条，累计 1,684 条。
 >
@@ -2078,6 +2080,15 @@
 | 2026-12-17 | Plann3r: Predicting Planning Costs Grounded in 3D (VGGT-Nav) | [论文](https://arxiv.org/abs/2612.24826) · [项目](https://plann3r.github.io/) · [代码](https://github.com/MostlyKIGuess/plann3r-code) · [模型](https://huggingface.co/MostlyK/plann3r) | 主动态；时间回补 v1 2026-12-15；像素测地代价、轻量地图、自动停止退化；代码模型入口可访问。 |
 | 2026-12-17 | Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition | [论文](https://arxiv.org/abs/2612.24290) | 主动态；时间回补 v1 2026-12-15；RoboIAD-40、姿态对齐正常模板与主动视角；闭环仿真。 |
 | 2026-12-17 | LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design (Pallas14) | [论文](https://arxiv.org/abs/2612.23474) · [作者声明制品](https://github.com/amirbehbahanian/MyChipAgent-Paper) | AI 作品与实践；回补 2026-12-15；五种工程软件、工具经验使PCB完整验收8/30→16/30，未连接焊盘错误不变；制品访问失败，未安装。 |
+| 2026-12-18 | TGS-Planner: Trajectory-Guided Surface Mapping and Planning for Ground Robot Navigation in Multi-Level Environments | [论文](https://arxiv.org/abs/2612.26670) · [代码](https://github.com/DXL-robotlab/TGS-Planner) | 主动态；时间回补 v1 2026-12-16，12-17公开；轨迹引导跨层支撑面、边界规划和在线射线验证；Go2真机与Orin Nano CPU；BSD-3-Clause，未运行。 |
+| 2026-12-18 | AA-LIO: Axis-Aware LiDAR-Inertial Odometry for Dynamic and Geometrically Degenerate Road Tunnels | [论文](https://arxiv.org/abs/2612.26110) · [代码](https://github.com/yandanshu/AA-LIO) | 主动态；时间回补 v1 2026-12-16；隧道圆弧轴线、横截面动态过滤、轴向分组归一化与四自由度重力保护；真实道路回放、CPU，README已核实。 |
+| 2026-12-18 | Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors | [论文](https://arxiv.org/abs/2612.25705) | 主动态；时间回补 v1 2026-12-16；shadow frame接收端重定位与FSQ压缩、EuRoC和四代理Wi-Fi Direct原型；源码权重未核实。 |
+| 2026-12-18 | Industrial-Grade Visual Odometry: Tightly Coupled Encoder Fusion in cuVSLAM | [论文](https://arxiv.org/abs/2612.25196) | 主动态；补充回顾，v1记录2026-10-14，12-17公开列表；轮速SE(2)预积分、独立视觉PnP门控、真实记录故障注入；扩展源码未核实。 |
+| 2026-12-18 | World-Model-Based System Identification and Adaptive Humanoid Control (WMsysID) | [论文](https://arxiv.org/abs/2612.25700) · [项目](https://wenxichen2746.github.io/WMsysID/) | 主动态；时间回补 v1 2026-12-16；域参数条件可微世界模型、多步辨识及MK1真机；代码待发布。 |
+| 2026-12-18 | LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation | [论文](https://arxiv.org/abs/2612.26008) · [项目](https://laronav.github.io/) | 主动态；时间回补 v1 2026-12-16；共享潜空间世界模型候选生成与排序、四足真机52/60成功且5次碰撞；代码待发布。 |
+| 2026-12-18 | Agentic Programming of Articulated Motion for Video Authoring and Editing (Agentic Motion) | [论文](https://arxiv.org/abs/2612.25288) · [作品](https://maxwelljon.es/agentic-motion/) | AI 作品与实践；回补 2026-12-15；GPT-6-Astra生成与修改持久化三维动作程序、视频编辑人工对照及API成本；交互演示，独立下载实现未核实。 |
+| 2026-12-18 | Measurement and Correction of Systematic Odometry Errors in Mobile Robots (UMBmark, Borenstein–Feng 1996) | [DOI](https://doi.org/10.1109/70.544770) · [IEEE](https://ieeexplore.ieee.org/abstract/document/544770) | 经典论文回顾；双方向方形路径、有效轮径及轮距误差辨识；原始实现未核实。 |
+
 
 ## 维护检查表
 
