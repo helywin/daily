@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-18（Asia/Shanghai）
+> 最后更新：2026-12-19（Asia/Shanghai）
+>
+> 2026-12-19 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 DWA 经典复盘 1 条，累计 1,698 条。
 >
 > 2026-12-18 新增 6 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 8 条新记录，累计 1,692 条。
 >
@@ -538,7 +540,7 @@
 | 2026-08-09 | GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models | [论文](https://arxiv.org/abs/2608.05948) | 时间回补；sim-to-real 物理真实性 |
 | 2026-08-09 | DCAS: Decoupling CLI Agent Scaffolding to Internalize Planning across Scaffolds | [论文](https://arxiv.org/abs/2608.06113) | 时间回补；AI Coding 跨 scaffold |
 | 2026-08-09 | AgentExecutor: Partial Code Execution via Agentic Context Generation | [论文](https://arxiv.org/abs/2608.05959) | 时间回补；AI Coding 动态验证 |
-| 2026-11-24 | The Dynamic Window Approach to Collision Avoidance | [论文页](https://publications.ri.cmu.edu/the-dynamic-window-approach-to-collision-avoidance) · [DOI](https://doi.org/10.1109/100.580977) | 经典论文回顾；首次覆盖2026-08-09；2026-11-24经典复盘：状态年龄、停车距离与真实制动时延预算。 |
+| 2026-12-19 | The Dynamic Window Approach to Collision Avoidance | [论文页](https://publications.ri.cmu.edu/the-dynamic-window-approach-to-collision-avoidance) · [DOI](https://doi.org/10.1109/100.580977) | 经典论文回顾；首次覆盖2026-08-09；2026-11-24经典复盘：状态年龄、停车距离与真实制动时延预算；2026-12-19经典复盘：动力学可达窗口与预测时域分离、采样密度及连续扫掠足迹检查。 |
 | 2026-08-10 | Prior-SG: Task and Prior Driven Region Segmentation for Scene Graphs in Arbitrarily-Structured Environments | [论文](https://arxiv.org/abs/2608.06170) | 时间回补；8 月 10 日早间尚无新 arXiv 批次 |
 | 2026-08-10 | ATP: Anatomical Torque with Passivity-based Control Framework for Safe Upper-Limb Exoskeleton Assistance | [论文](https://arxiv.org/abs/2608.05723) | 时间回补；安全外骨骼控制 |
 | 2026-08-10 | Observation-Grounded Self-Predictive Reinforcement Learning for Visual Continuous Control / OG-SPR | [论文](https://arxiv.org/abs/2608.05989) | 时间回补；视觉强化学习 |
@@ -2088,6 +2090,13 @@
 | 2026-12-18 | LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation | [论文](https://arxiv.org/abs/2612.26008) · [项目](https://laronav.github.io/) | 主动态；时间回补 v1 2026-12-16；共享潜空间世界模型候选生成与排序、四足真机52/60成功且5次碰撞；代码待发布。 |
 | 2026-12-18 | Agentic Programming of Articulated Motion for Video Authoring and Editing (Agentic Motion) | [论文](https://arxiv.org/abs/2612.25288) · [作品](https://maxwelljon.es/agentic-motion/) | AI 作品与实践；回补 2026-12-15；GPT-6-Astra生成与修改持久化三维动作程序、视频编辑人工对照及API成本；交互演示，独立下载实现未核实。 |
 | 2026-12-18 | Measurement and Correction of Systematic Odometry Errors in Mobile Robots (UMBmark, Borenstein–Feng 1996) | [DOI](https://doi.org/10.1109/70.544770) · [IEEE](https://ieeexplore.ieee.org/abstract/document/544770) | 经典论文回顾；双方向方形路径、有效轮径及轮距误差辨识；原始实现未核实。 |
+
+| 2026-12-19 | The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity | [论文](https://arxiv.org/abs/2612.28101) · [代码](https://github.com/MOLAorg/lidar_bag_correction) | 主动态；时间回补 v1 2026-12-17，12-18公开；跨LIO重力弯曲、光束俯仰校正与独立序列；BSD-3-Clause Bag工具，未运行。 |
+| 2026-12-19 | MoM: Metric World Mapping on Maps | [论文](https://arxiv.org/abs/2612.28885) | 主动态；时间回补 v1 2026-12-17；二维街道先验、多视图公制重建、多峰位姿图空假设；代码权重未核实。 |
+| 2026-12-19 | Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning (TO-MPPI) | [论文](https://arxiv.org/abs/2612.28852) | 主动态；时间回补 v1 2026-12-17；固定步数联合采样预测步长、固定执行周期对齐、仿真；源码未核实。 |
+| 2026-12-19 | EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild | [论文](https://arxiv.org/abs/2612.28282) | 主动态；时间回补 v1 2026-12-17；头腕联合VIO、运动学时钟估计、离线反向修正；Vicon与实际记录，源码未核实。 |
+| 2026-12-19 | RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments | [论文](https://arxiv.org/abs/2612.28726) · [项目](https://rac-nav.github.io/) · [代码](https://github.com/SII-ESILab/RAC-Nav) · [数据](https://huggingface.co/datasets/SII-ESILab/RAC-NavBench) | 主动态；时间回补 v1 2026-12-17；真实时间导航、异步航点与10Hz检查器、安全到达；摘要及演示已核实，全文访问失败，未运行。 |
+| 2026-12-19 | Claude Conjectures | [作者报告](https://www.anthropic.com/conjectures) · [候选目录](https://conjectures.claude.com/) | AI 作品与实践；回补 2026-12-17；大量Agent探索公开科学数据、复核与人员审查、公开待验证候选；非实验确认的发现，完整编排和成本未核实。 |
 
 
 ## 维护检查表
