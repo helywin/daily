@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-19（Asia/Shanghai）
+> 最后更新：2026-12-20（Asia/Shanghai）
+>
+> 2026-12-20 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 PRM 经典复盘 1 条，累计 1,704 条。
 >
 > 2026-12-19 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 DWA 经典复盘 1 条，累计 1,698 条。
 >
@@ -928,7 +930,7 @@
 | 2026-09-15 | 社区精选：把 prompt cache 命中率当基础设施指标，稳定 cached prefix | [Reddit](https://www.reddit.com/r/ClaudeCode/comments/1wbclml/claude_code_promptcache_bugs_who_pays_for_the/) | 社区精选；社区经验；2026-09-15。 |
 | 2026-09-15 | 社区精选：/rewind → /compact → /clear，并用 spec map 保留高价值上下文 | [Reddit](https://www.reddit.com/r/ClaudeAI/comments/1wgh4my/stop_writing_handoff_docs_rewind_is_the_tool_90/) | 社区精选；社区经验；2026-09-15。 |
 
-| 2026-09-15 | Probabilistic Roadmaps for Path Planning in High-Dimensional Configuration Spaces / PRM | [DOI](https://doi.org/10.1109/70.508439) · [Kavraki Lab](https://kavrakilab.rice.edu/publications/kavraki-svestka1996probabilistic-roadmaps-for.html) · [OMPL](https://ompl.kavrakilab.org/classompl_1_1geometric_1_1PRM.html) | 经典论文回顾；IEEE TRA 1996；可复用 roadmap + local planner + multi-query 图搜索。 |
+| 2026-12-20 | Probabilistic Roadmaps for Path Planning in High-Dimensional Configuration Spaces / PRM | [DOI](https://doi.org/10.1109/70.508439) · [Kavraki Lab](https://kavrakilab.rice.edu/publications/kavraki-svestka1996probabilistic-roadmaps-for.html) · [OMPL](https://ompl.kavrakilab.org/classompl_1_1geometric_1_1PRM.html) | 经典论文回顾；IEEE TRA 1996；可复用 roadmap + local planner + multi-query 图搜索；首次覆盖2026-09-15，本次经典复盘：地图版本变化、局部边失效及独立重新验证。 |
 
 | 2026-09-15 | P-POSEMEM: Projective Semantic Memory for Consistent Language Grounding under Pose-Graph Rewrites | [论文](https://arxiv.org/abs/2609.15475) | 9 月 15 日最新公开批次；v1 2026-09-14；pose-graph rewrite / marginalization 下保持语言目标语义一致性。 |
 | 2026-09-15 | JEPLO: Joint-Embedding Predictive Learning for LiDAR-Based Legged Locomotion | [论文](https://arxiv.org/abs/2609.15770) · [代码](https://github.com/ASIG-X/JEPLO) | 9 月 15 日最新公开批次；v1 2026-09-14；MID360 + proprioception、mapping-free JEPA 感知运动、Go2 sim-to-real。 |
@@ -2097,6 +2099,13 @@
 | 2026-12-19 | EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild | [论文](https://arxiv.org/abs/2612.28282) | 主动态；时间回补 v1 2026-12-17；头腕联合VIO、运动学时钟估计、离线反向修正；Vicon与实际记录，源码未核实。 |
 | 2026-12-19 | RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments | [论文](https://arxiv.org/abs/2612.28726) · [项目](https://rac-nav.github.io/) · [代码](https://github.com/SII-ESILab/RAC-Nav) · [数据](https://huggingface.co/datasets/SII-ESILab/RAC-NavBench) | 主动态；时间回补 v1 2026-12-17；真实时间导航、异步航点与10Hz检查器、安全到达；摘要及演示已核实，全文访问失败，未运行。 |
 | 2026-12-19 | Claude Conjectures | [作者报告](https://www.anthropic.com/conjectures) · [候选目录](https://conjectures.claude.com/) | AI 作品与实践；回补 2026-12-17；大量Agent探索公开科学数据、复核与人员审查、公开待验证候选；非实验确认的发现，完整编排和成本未核实。 |
+
+| 2026-12-20 | GenZ-LIO: Generalizable LiDAR-Inertial Odometry Beyond Confined-Open Boundaries | [论文](https://arxiv.org/abs/2603.16273v4) · [代码](https://github.com/cocel-postech/genz-lio) · [数据](https://github.com/cocel-postech/NarrowWide) | 主动态；补充回顾 v1 2026-03-17、v4 2026-12-17；尺度自适应体素、混合点面点点ESIKF、42序列零发散（作者定义）；GPL-2.0，Python入口已核实未运行。 |
+| 2026-12-20 | Exact Input Coupling with Bounded Drift Residuals: Koopman Modeling and Control of Quadrotors | [论文](https://arxiv.org/abs/2612.28474) · [项目](https://cks0314.github.io/GEBKD_project_page/) | 主动态；时间回补 v1 2026-12-17；精确双线性输入生成元、有界漂移余项、树莓派5真机100Hz；代码链接访问失败。 |
+| 2026-12-20 | Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics | [论文](https://arxiv.org/abs/2612.29337) | 主动态；时间回补 v1 2026-12-17；校准数字孪生、CUDA Graph融合物理及PPO、Go2平地仿真训练15倍；完整引擎源码许可未核实。 |
+| 2026-12-20 | Multiple Shooting for Gradient-Based Planning with World Models (PALM) | [论文](https://arxiv.org/abs/2612.27954) | 主动态；时间回补 v1 2026-12-17；增广拉格朗日多重射击、世界模型一致性与真实可行性区分；仿真，代码权重待发布。 |
+| 2026-12-20 | TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators | [论文](https://arxiv.org/abs/2612.29012) · [代码](https://github.com/Pampaj7/TETHER) | 主动态；时间回补 v1 2026-12-17；冻结双目、光流历史对齐、逐像素融合及重锚；世界系退化反例，MIT代码未运行。 |
+| 2026-12-20 | SpannerCG: Spanner Code Graph | [作者报告](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) · [代码](https://github.com/cloudspannerecosystem/spannercg) | AI 作品与实践；2026-12-19发布；共享跨仓代码图、MCP与SCIP、内部A/B最高50% Token及65%工具调用减少；MIT，依赖Spanner，未运行。 |
 
 
 ## 维护检查表
