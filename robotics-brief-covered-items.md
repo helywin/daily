@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-20（Asia/Shanghai）
+> 最后更新：2026-12-22（Asia/Shanghai）
+>
+> 2026-12-22 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新粒子滤波教程经典复盘 1 条，累计 1,710 条。
 >
 > 2026-12-20 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 PRM 经典复盘 1 条，累计 1,704 条。
 >
@@ -1876,7 +1878,7 @@
 | 2026-11-26 | The Defect Is in the Arithmetic Between the Files: Static Detection of Exactly-Once Violations in Payment Pipelines (StreamCheck) | [论文](https://arxiv.org/abs/2611.31298) · [源码](https://github.com/abhisheksharma2411/streamcheck) · [DOI](https://doi.org/10.5281/zenodo.24412123) | AI 附属框架/组件；时间回补 v1 2026-11-21 UTC；确定性跨配置分析与可执行反例；MIT。 |
 | 2026-11-26 | AI Coding 实战技巧精选：git merge-tree 预检并行工作树合并冲突 | [官方文档](https://git-scm.com/docs/git-merge-tree) | AI Coding 实战技巧精选；工程补充回顾；不改变工作树与索引的合并预检。 |
 | 2026-11-26 | AI Coding 实战技巧精选：git diff-tree 验收单笔 Agent 提交的文件范围 | [官方文档](https://git-scm.com/docs/git-diff-tree) | AI Coding 实战技巧精选；工程补充回顾；提交对象路径清单、NUL 分隔范围检查。 |
-| 2026-11-26 | A Tutorial on Particle Filters for Online Nonlinear/Non-Gaussian Bayesian Tracking (Arulampalam et al., 2002) | [DOI](https://doi.org/10.1109/78.978374) · [书目](https://openalex.org/works/W2160337655) | 经典论文回顾；多峰重定位、重要性采样及 ESS，现代 AMCL 参考。 |
+| 2026-12-22 | A Tutorial on Particle Filters for Online Nonlinear/Non-Gaussian Bayesian Tracking (Arulampalam et al., 2002) | [DOI](https://doi.org/10.1109/78.978374) · [书目](https://openalex.org/works/W2160337655) | 经典论文回顾；多峰重定位、重要性采样及 ESS，现代 AMCL 参考。；首次覆盖2026-11-26，2026-12-22经典复盘：观测驱动提议分布的支持范围、候选混合与错误高分模式注入。 |
 
 | 2026-11-27 | xFORM: Accelerating Fixed-Lag LiDAR Odometry with Exact Factor Compression | [论文](https://arxiv.org/abs/2611.34053) | 主动态；时间回补 v1 2026-11-25 UTC；34 维扫描对残差，固定对应与共同各向同性权重；CPU/GPU 加速。 |
 | 2026-11-27 | Autonomous Vineyard Exploration using LiDAR Sensing: A Field Evaluation on Legged-Wheeled Quadruped Robot | [论文](https://arxiv.org/abs/2611.34246) | 主动态；时间回补 v1 2026-11-25 UTC；Go2 Wheeled 370 m 实地行跟踪与行间切换局限。 |
@@ -2106,6 +2108,13 @@
 | 2026-12-20 | Multiple Shooting for Gradient-Based Planning with World Models (PALM) | [论文](https://arxiv.org/abs/2612.27954) | 主动态；时间回补 v1 2026-12-17；增广拉格朗日多重射击、世界模型一致性与真实可行性区分；仿真，代码权重待发布。 |
 | 2026-12-20 | TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators | [论文](https://arxiv.org/abs/2612.29012) · [代码](https://github.com/Pampaj7/TETHER) | 主动态；时间回补 v1 2026-12-17；冻结双目、光流历史对齐、逐像素融合及重锚；世界系退化反例，MIT代码未运行。 |
 | 2026-12-20 | SpannerCG: Spanner Code Graph | [作者报告](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) · [代码](https://github.com/cloudspannerecosystem/spannercg) | AI 作品与实践；2026-12-19发布；共享跨仓代码图、MCP与SCIP、内部A/B最高50% Token及65%工具调用减少；MIT，依赖Spanner，未运行。 |
+
+| 2026-12-22 | MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM | [论文](https://arxiv.org/abs/2612.30703) | 主动态；时间回补 v1 2026-12-18，12-21公开；解析位姿雅可比、量化哈希网格、GAP9 56.1 mW及1.91 FPS；源码未核实。 |
+| 2026-12-22 | PIONEER: Panoramic Imagined Occupancy-guided Active Mapping for Efficient Aerial Exploration | [论文](https://arxiv.org/abs/2612.30857) | 主动态；时间回补 v1 2026-12-18；全景占据先验、动态beam search预算与覆盖率，真实资产仿真；制品未核实。 |
+| 2026-12-22 | SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation | [论文](https://arxiv.org/abs/2612.29622) · [代码](https://github.com/nvidia-isaac/foundationpose_perception_pipeline) | 主动态；时间回补 v1 2026-12-17；CAD几何反馈、双目深度与SAM3、BOP及Piper真机展示；Apache-2.0主仓，权重独立许可。 |
+| 2026-12-22 | Targeted Reinforcement Learning via Agentic Programmatic Exploration (EdgeRunner) | [论文](https://arxiv.org/abs/2612.29497) | 主动态；时间回补 v1 2026-12-17；程序探索图与RL桥接预算，仿真及G1特权状态真机；源码未核实。 |
+| 2026-12-22 | REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials | [论文](https://arxiv.org/abs/2612.30665) | 主动态；时间回补 v1 2026-12-18；独立成功判定、自动复位、700次真机RL交互；制品待发布核实。 |
+| 2026-12-22 | NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use | [论文](https://arxiv.org/abs/2612.29645) · [代码](https://github.com/NVIDIA/NOCA) · [发布](https://github.com/NVIDIA/NOCA/releases/tag/v0.0.1) | AI 作品与实践；回补 v0.0.1 2026-12-16，论文2026-12-17；独立执行权、观测版本与不确定回执核对、完成证据，区分Native与Codex；Apache-2.0，未运行。 |
 
 
 ## 维护检查表
