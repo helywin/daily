@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-22（Asia/Shanghai）
+> 最后更新：2026-12-23（Asia/Shanghai）
+>
+> 2026-12-23 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 Kalman 经典复盘 1 条，累计 1,716 条。
 >
 > 2026-12-22 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新粒子滤波教程经典复盘 1 条，累计 1,710 条。
 >
@@ -1598,7 +1600,7 @@
 | 2026-11-04 | VerusWeave: A Benchmark for Proof Repair in Concurrent Verus Programs | [论文](https://arxiv.org/abs/2611.00287) | 主动态；时间回补 v1 2026-10-30；75局部+17整模块并发Rust Verus证明修复，完整模块29-47%成功。 |
 | 2026-11-04 | AI Coding 实战技巧精选：Claude Code v2.1.318 mod fork effort与续会话/MCP锁回归 | [官方Release](https://github.com/anthropics/claude-code/releases/tag/v2.1.318) | AI Coding 实战技巧精选；北京时间2026-11-04 08:01；mod模型fork低推理档位、--continue恢复、共享配置与MCP锁回归。 |
 | 2026-11-04 | AI Coding 实战技巧精选：Copilot CLI v1.0.106-6 MCP异常信息与SQL超时恢复 | [官方Release](https://github.com/github/copilot-cli/releases/tag/v1.0.106-6) | AI Coding 实战技巧精选；北京时间2026-11-03 14:11；失败工具调用展开、MCP安全错误显示、SQL查询60秒超时。 |
-| 2026-11-04 | A New Approach to Linear Filtering and Prediction Problems (Kalman, Journal of Basic Engineering 1960) | [论文DOI](https://doi.org/10.1115/1.3662552) | 经典论文回顾；1960；线性状态空间预测/校正和误差协方差递推，结合MISLAM分析观测相关和退化。 |
+| 2026-12-23 | A New Approach to Linear Filtering and Prediction Problems (Kalman, Journal of Basic Engineering 1960) | [论文DOI](https://doi.org/10.1115/1.3662552) | 经典论文回顾；1960；线性状态空间预测/校正和误差协方差递推，结合MISLAM分析观测相关和退化。；首次覆盖2026-11-04；2026-12-23经典复盘：IMU截幅、缺失速度增量及独立运动约束，不重复观测相关性角度。 |
 
 | 2026-11-05 | CoReMatch: Recurrent Continuous Coordinate Refinement for Real-Time Robotic Feature Matching | [论文](https://arxiv.org/abs/2611.03932) | 主动态；时间回补 v1 2026-11-02；连续坐标迭代特征匹配；边缘硬件相对 Efficient LoFTR 速度大于10倍（指定条件）。 |
 | 2026-11-05 | Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy | [论文](https://arxiv.org/abs/2611.04096) | 主动态；时间回补 v1 2026-11-03；GPU WENO5/TVD-RK3 HJ BRT，3D Air3D 112Hz，Thor 66Hz。 |
@@ -2115,6 +2117,13 @@
 | 2026-12-22 | Targeted Reinforcement Learning via Agentic Programmatic Exploration (EdgeRunner) | [论文](https://arxiv.org/abs/2612.29497) | 主动态；时间回补 v1 2026-12-17；程序探索图与RL桥接预算，仿真及G1特权状态真机；源码未核实。 |
 | 2026-12-22 | REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials | [论文](https://arxiv.org/abs/2612.30665) | 主动态；时间回补 v1 2026-12-18；独立成功判定、自动复位、700次真机RL交互；制品待发布核实。 |
 | 2026-12-22 | NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use | [论文](https://arxiv.org/abs/2612.29645) · [代码](https://github.com/NVIDIA/NOCA) · [发布](https://github.com/NVIDIA/NOCA/releases/tag/v0.0.1) | AI 作品与实践；回补 v0.0.1 2026-12-16，论文2026-12-17；独立执行权、观测版本与不确定回执核对、完成证据，区分Native与Codex；Apache-2.0，未运行。 |
+
+| 2026-12-23 | SmartPNT-WLR: A Diverse-Scenario Multisensor Dataset for Wheel-Legged Robots and a Robust LIVO Framework Incorporating Leg-Kinematic and Wheel-Speed Constraints | [论文](https://arxiv.org/abs/2612.33859) | 主动态；时间回补 v1 2026-12-21，12-22公开；三雷达轮足数据、着地IMU截幅与承重轮约束；原始摘要已核实，全文及制品未核实。 |
+| 2026-12-23 | LEVEL: Calibrating the LiDAR Elevation Offset to Suppress Vertical Drift in LiDAR Odometry | [论文](https://arxiv.org/abs/2612.34621) | 主动态；时间回补 v1 2026-12-21；无位姿地面锥形标定、宿主两次漂移修正、KITTI与Odyssey回放；源码未核实。 |
+| 2026-12-23 | RewriteSLAM: Rewriting Visual Memory for a Changing World | [论文](https://arxiv.org/abs/2612.34614) | 主动态；时间回补 v1 2026-12-21；相对位姿条件历史特征残差改写、变化区恢复与真实重访；项目页访问失败。 |
+| 2026-12-23 | Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots (CRL) | [论文](https://arxiv.org/abs/2612.34182) | 主动态；时间回补 v1 2026-12-21；反事实静臂参考、轮端残差、Genesis到MuJoCo及IGOR真机100Hz；源码未核实。 |
+| 2026-12-23 | Keep Moving, Robot (AsyncRUA) | [论文](https://arxiv.org/abs/2612.35234) · [项目](https://suhzhang.github.io/AsyncRUA/) · [代码](https://github.com/SuhZhang/AsyncRUA) | 主动态；时间回补 v1 2026-12-21；推测预测、指令修订与运动混合、LIBERO仿真；代码入口可访问，未运行。 |
+| 2026-12-23 | ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? | [论文](https://arxiv.org/abs/2612.33947) | AI 作品与实践；回补 v1 2026-12-21；37款黑盒软件、独立前后端场景验收、八小时委派消融；制品许可未核实。 |
 
 
 ## 维护检查表
