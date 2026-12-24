@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-23（Asia/Shanghai）
+> 最后更新：2026-12-24（Asia/Shanghai）
+>
+> 2026-12-24 新增 6 条主动态、1 条 AI 作品与实践，共 7 条新记录；另更新 OctoMap 经典复盘 1 条，累计 1,723 条。
 >
 > 2026-12-23 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 Kalman 经典复盘 1 条，累计 1,716 条。
 >
@@ -865,7 +867,7 @@
 | 2026-09-10 | TANGO: Humanoid Navigation in Cluttered Environments with a Whole-Body Vision-Language-Action Model | [论文](https://arxiv.org/abs/2609.09158) | 时间回补；v1 2026-09-08；29-DoF 全身 VLA、仿真训练、Unitree G1 零样本真机 |
 | 2026-09-10 | Authority Is Not a String: A Capability-Scoped Harness for Prompt-Injection-Resistant Coding Agents / CapScope | [论文](https://arxiv.org/abs/2609.08371) | 时间回补；v1 2026-09-08；模型上下文外 typed capability、子 Agent 权限隔离与间接提示注入防护 |
 | 2026-09-10 | ExecCritic: Learn to Test, Test to Improve for Coding Agents | [论文](https://arxiv.org/abs/2609.09133) · [代码](https://github.com/MSR-Orchard/execcritic) | 时间回补；v1 2026-09-08；Test/Repair 分权、fail-closed 测试冻结与角色化后训练 |
-| 2026-09-10 | OctoMap: An Efficient Probabilistic 3D Mapping Framework Based on Octrees | [项目页](https://octomap.github.io/) · [代码](https://github.com/OctoMap/octomap) · [DOI](https://doi.org/10.1007/s10514-012-9321-0) | 经典论文回顾；Autonomous Robots 2013；概率八叉树、occupied/free/unknown 与多分辨率 3D occupancy |
+| 2026-12-24 | OctoMap: An Efficient Probabilistic 3D Mapping Framework Based on Octrees | [项目页](https://octomap.github.io/) · [代码](https://github.com/OctoMap/octomap) · [DOI](https://doi.org/10.1007/s10514-012-9321-0) | 经典论文回顾；Autonomous Robots 2013；概率八叉树、occupied/free/unknown 与多分辨率 3D occupancy；首次覆盖2026-09-10；2026-12-24经典复盘：裁剪log-odds非可逆、回环证据重放与独立验收，未运行。 |
 
 | 2026-09-11 | Odometer-Agnostic Drift Correction Using OpenStreetMap Lane Geometry | [论文](https://arxiv.org/abs/2609.10336) · [代码](https://github.com/Joaquinecc/icp_trajectory_alignment_osm) | 时间回补；OSM 车道几何 + trimmed SE(2) ICP；odometer-agnostic 纠漂 |
 | 2026-09-11 | AccelMPC: High-Rate, Low-Power FPGA-Accelerated Model Predictive Control for Tiny Drones | [论文](https://arxiv.org/abs/2609.09380) · [硬件](https://github.com/A2R-Lab/Crazyflie_FPGA_Deck) · [求解器](https://github.com/A2R-Lab/ADMM_FPGA) | 时间回补；35 g Crazyflie；1 kHz FPGA MPC |
@@ -2124,6 +2126,14 @@
 | 2026-12-23 | Counterfactual Residual Learning for Arm-Induced Dynamic Coupling in Wheeled Bipedal Robots (CRL) | [论文](https://arxiv.org/abs/2612.34182) | 主动态；时间回补 v1 2026-12-21；反事实静臂参考、轮端残差、Genesis到MuJoCo及IGOR真机100Hz；源码未核实。 |
 | 2026-12-23 | Keep Moving, Robot (AsyncRUA) | [论文](https://arxiv.org/abs/2612.35234) · [项目](https://suhzhang.github.io/AsyncRUA/) · [代码](https://github.com/SuhZhang/AsyncRUA) | 主动态；时间回补 v1 2026-12-21；推测预测、指令修订与运动混合、LIBERO仿真；代码入口可访问，未运行。 |
 | 2026-12-23 | ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? | [论文](https://arxiv.org/abs/2612.33947) | AI 作品与实践；回补 v1 2026-12-21；37款黑盒软件、独立前后端场景验收、八小时委派消融；制品许可未核实。 |
+
+| 2026-12-24 | Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions | [论文](https://arxiv.org/abs/2612.36775) | 主动态；v1 2026-12-22；区域—关键帧证据不变性、局部重算与裁剪重放，TUM/ETH3D记录回放；源码未核实。 |
+| 2026-12-24 | VGGT-Confluence: Frame Sinks as Bridges for Consistent Long-Sequence 3D Reconstruction | [论文](https://arxiv.org/abs/2612.36944) | 主动态；v1 2026-12-22；选择性跨窗注意力、分层尺度协调、H20长序列实验；代码待发布。 |
+| 2026-12-24 | VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation | [论文](https://arxiv.org/abs/2612.36946) · [项目](https://vsap-robot.github.io/) | 主动态；v1 2026-12-22；离线Agent任务规格、在线MPC/DOB、理想特征仿真与Astribot真机演示；源码未核实。 |
+| 2026-12-24 | FLEX: Online Polygon Exploration on Grids via Flow Matching | [论文](https://arxiv.org/abs/2612.36295) | 主动态；v1 2026-12-22；折扣轨迹热图与流匹配、二维网格覆盖仿真；制品未核实。 |
+| 2026-12-24 | RoboNemesis: Active Testing of Agentic Robotics | [论文](https://arxiv.org/abs/2612.35259) · [项目](https://research.nvidia.com/labs/agentic-robot-intelligence-lab/projects/robneme/) | 主动态；时间回补 v1 2026-12-21；针对冻结程序生成合法反例、独立可解性验证，仿真初步实验；源码未核实。 |
+| 2026-12-24 | Scaling Reinforcement Learning in World Models for Generalist Embodied Agents | [论文](https://arxiv.org/abs/2612.35592) | 主动态；时间回补 v1 2026-12-21；Agent构造任务、世界模型rollout、PPO及VLM奖励、228项真机留出任务；仅摘要核实，全文访问失败。 |
+| 2026-12-24 | Staying in the loop: Measuring human oversight of agent-mediated AI research | [作者报告](https://openai.com/index/human-oversight-of-ai-research/) | AI 作品与实践；回补 2026-12-18；Codex研究设计决定、94人540题事后理解测验、最高重要度尝试答题正确率51%；内部观察研究，原始制品未核实。 |
 
 
 ## 维护检查表
