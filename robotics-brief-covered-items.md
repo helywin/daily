@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-24（Asia/Shanghai）
+> 最后更新：2026-12-25（Asia/Shanghai）
+>
+> 2026-12-25 新增 6 条主动态、1 条 AI 作品与实践，共 7 条新记录；另更新 Tsai–Lenz 经典复盘 1 条，累计 1,730 条。
 >
 > 2026-12-24 新增 6 条主动态、1 条 AI 作品与实践，共 7 条新记录；另更新 OctoMap 经典复盘 1 条，累计 1,723 条。
 >
@@ -1991,7 +1993,7 @@
 | 2026-12-06 | lowfat: slim your command output | [代码](https://github.com/zdk/lowfat) · [Release](https://github.com/zdk/lowfat/releases) | AI 附属框架/组件；工程补充回顾；v0.9.0 2026-10-09；Apache-2.0；本地命令过滤及证据保留。 |
 | 2026-12-06 | AI Coding 实战技巧精选：CTest RESOURCE_GROUPS 硬件资源分配 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/RESOURCE_GROUPS.html) | AI Coding 实战技巧精选；工程补充回顾；设备槽位与实际绑定。 |
 | 2026-12-06 | AI Coding 实战技巧精选：CTest ATTACHED_FILES_ON_FAIL 收集失败诊断 | [官方文档](https://cmake.org/cmake/help/latest/prop_test/ATTACHED_FILES_ON_FAIL.html) | AI Coding 实战技巧精选；工程补充回顾；Dashboard失败附件与本地诊断隔离。 |
-| 2026-12-06 | A New Technique for Fully Autonomous and Efficient 3D Robotics Hand/Eye Calibration (Tsai–Lenz, 1989) | [DOI](https://doi.org/10.1109/70.34770) · [机构](https://research.ibm.com/publications/a-new-technique-for-fully-autonomous-and-efficient-3d-robotics-handeye-calibration) | 经典论文回顾；AX=XB旋转平移分解及多轴运动激励。 |
+| 2026-12-25 | A New Technique for Fully Autonomous and Efficient 3D Robotics Hand/Eye Calibration (Tsai–Lenz, 1989) | [DOI](https://doi.org/10.1109/70.34770) · [机构](https://research.ibm.com/publications/a-new-technique-for-fully-autonomous-and-efficient-3d-robotics-handeye-calibration) | 经典论文回顾；AX=XB旋转平移分解及多轴运动激励。；首次覆盖2026-12-06；2026-12-25经典复盘：时间误差与空间外参耦合、变速反向运动及留出验证，原始制品未核实。 |
 | 2026-12-07 | Learning Visual Navigation Policies through Differentiable Motion Prediction | [论文](https://arxiv.org/abs/2612.04842) | 主动态；时间回补 v1 2026-12-03 UTC；轮足速度执行响应预测、冻结预测器训练视觉导航、Go2真机展示。 |
 | 2026-12-07 | Predict the Product, Not the Observation: Product-Level World Models for Coding Agents (PreVision) | [论文](https://arxiv.org/abs/2612.04946) · [代码](https://github.com/SIMONLQY/PreVision) · [数据](https://huggingface.co/datasets/simonlqy/ProWM-Bench) | 主动态；时间回补 v1 2026-12-03 UTC；产品级测试及渲染预测、独立验收。 |
 | 2026-12-07 | Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting in Software-Agent Evaluation | [论文](https://arxiv.org/abs/2612.04803) · [制品](https://github.com/LIUYOU2015/execution-contract-artifact) | 主动态；时间回补 v1 2026-12-03 UTC；取消后的容器回收、资源全周期核算。 |
@@ -2134,6 +2136,14 @@
 | 2026-12-24 | RoboNemesis: Active Testing of Agentic Robotics | [论文](https://arxiv.org/abs/2612.35259) · [项目](https://research.nvidia.com/labs/agentic-robot-intelligence-lab/projects/robneme/) | 主动态；时间回补 v1 2026-12-21；针对冻结程序生成合法反例、独立可解性验证，仿真初步实验；源码未核实。 |
 | 2026-12-24 | Scaling Reinforcement Learning in World Models for Generalist Embodied Agents | [论文](https://arxiv.org/abs/2612.35592) | 主动态；时间回补 v1 2026-12-21；Agent构造任务、世界模型rollout、PPO及VLM奖励、228项真机留出任务；仅摘要核实，全文访问失败。 |
 | 2026-12-24 | Staying in the loop: Measuring human oversight of agent-mediated AI research | [作者报告](https://openai.com/index/human-oversight-of-ai-research/) | AI 作品与实践；回补 2026-12-18；Codex研究设计决定、94人540题事后理解测验、最高重要度尝试答题正确率51%；内部观察研究，原始制品未核实。 |
+
+| 2026-12-25 | ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts | [论文](https://arxiv.org/abs/2612.39182) | 主动态；时间回补 v1 2026-12-23，12-24公开；相对时间平移监督、角速度残差评分、相机/雷达–IMU真实记录注入实验；源码未核实。 |
+| 2026-12-25 | MARO: Bounding Heading Drift in Single-Chip Radar Odometry with Indoor Walls | [论文](https://arxiv.org/abs/2612.39231) | 主动态；时间回补 v1 2026-12-23；毫米波BEV墙面方向、90度候选及增益门控、零样本12路线；源码未核实。 |
+| 2026-12-25 | ReDO: Radar Ego-Velocity Estimation by Learning and Refining Doppler Evidence | [论文](https://arxiv.org/abs/2612.39250) | 主动态；时间回补 v1 2026-12-23；多普勒几何投票及混叠、33k参数、CPU实测作者报告；源码未核实。 |
+| 2026-12-25 | Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion | [论文](https://arxiv.org/abs/2612.38079) | 主动态；时间回补 12-24公开；缩减逆动力学、地形接触约束、Go2真机跳跃与托盘跨越；代码未核实。 |
+| 2026-12-25 | MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula | [论文](https://arxiv.org/abs/2612.39768) · [项目](https://mimicnow.github.io/) · [数据](https://huggingface.co/datasets/bones-studio/seed) | 主动态；时间回补 v1 2026-12-23；世界模型筛选难动作、自碰撞可靠域、单5090训练15分钟指定动作库零仿真失败；真机演示，代码入口未确认。 |
+| 2026-12-25 | OpenXNav: A Generalist Physical Agent for Any Open-World Navigation | [论文](https://arxiv.org/abs/2612.39195) | 主动态；时间回补 v1 2026-12-23；全景历史、数字地图、像素目标，16次5.270km真机试验，3次物理协助；源码未核实。 |
+| 2026-12-25 | Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems | [论文](https://arxiv.org/abs/2612.37838) | AI 作品与实践；回补 v1 2026-12-22，12-24公开；持续运行服务、正常发布路径、部署后事件重放及损害评分，40模型12999次运行；作者声明公开10任务，下载入口未核实。 |
 
 
 ## 维护检查表
