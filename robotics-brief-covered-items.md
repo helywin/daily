@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-25（Asia/Shanghai）
+> 最后更新：2026-12-26（Asia/Shanghai）
+>
+> 2026-12-26 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,737 条。
 >
 > 2026-12-25 新增 6 条主动态、1 条 AI 作品与实践，共 7 条新记录；另更新 Tsai–Lenz 经典复盘 1 条，累计 1,730 条。
 >
@@ -2144,6 +2146,14 @@
 | 2026-12-25 | MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula | [论文](https://arxiv.org/abs/2612.39768) · [项目](https://mimicnow.github.io/) · [数据](https://huggingface.co/datasets/bones-studio/seed) | 主动态；时间回补 v1 2026-12-23；世界模型筛选难动作、自碰撞可靠域、单5090训练15分钟指定动作库零仿真失败；真机演示，代码入口未确认。 |
 | 2026-12-25 | OpenXNav: A Generalist Physical Agent for Any Open-World Navigation | [论文](https://arxiv.org/abs/2612.39195) | 主动态；时间回补 v1 2026-12-23；全景历史、数字地图、像素目标，16次5.270km真机试验，3次物理协助；源码未核实。 |
 | 2026-12-25 | Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems | [论文](https://arxiv.org/abs/2612.37838) | AI 作品与实践；回补 v1 2026-12-22，12-24公开；持续运行服务、正常发布路径、部署后事件重放及损害评分，40模型12999次运行；作者声明公开10任务，下载入口未核实。 |
+
+| 2026-12-26 | NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements | [论文](https://arxiv.org/abs/2612.40204) · [项目](https://neufieldrobotics.github.io/NeuROAM/) · [数据](https://huggingface.co/datasets/NEUFR/NeuROAM) · [仓库](https://github.com/neufieldrobotics/NeuROAM) | 主动态；时间回补 v1 2026-12-24，12-25公开；五机14楼层、实测链路回放与跨层错误回环，MCAP入口已核实未下载运行。 |
+| 2026-12-26 | HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model | [论文](https://arxiv.org/abs/2612.41122) · [项目](https://geneta2580.github.io/HyViGS-SLAM.io/) | 主动态；时间回补 v1 2026-12-24；传统VIO及GFM异步批量高斯建图，R03峰值9.73GiB；源码待核实。 |
+| 2026-12-26 | A Differentiable Stabilization Layer for Blind Quadruped Stair Locomotion | [论文](https://arxiv.org/abs/2612.40524) | 主动态；时间回补 v1 2026-12-24；接触预测、可微QP、单楼梯评价与Go1真机展示，单独真机成功率和源码未核实。 |
+| 2026-12-26 | SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller | [论文](https://arxiv.org/abs/2612.39819) · [项目](https://rcl-robotics.github.io/ssparc-project/) | 主动态；时间回补 v1 2026-12-23；多轨文本流式生成、世界模型训练跟踪和跌倒恢复，G1真机展示及浏览器仿真入口；完整制品许可未核实。 |
+| 2026-12-26 | Blink: Efficient Egocentric Video Labeling for Robot Foundation Models | [论文](https://arxiv.org/abs/2612.40092) | 主动态；时间回补 v1 2026-12-23；编码运动索引、自适应锚帧与CPU跨锚跟踪，离线视频标注GPU小时及下游标签评价；源码未核实。 |
+| 2026-12-26 | DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses | [论文](https://arxiv.org/abs/2612.39844) | AI 作品与实践；回补 v1 2026-12-23，12-25公开；固定模型、50受控场景、10000次运行及实际副作用独立判定；完整制品未核实。 |
+| 2026-12-26 | Inference on Networks of Mixtures for Robust Robot Mapping (Max-Mixture) | [会议](https://www.roboticsproceedings.org/rss08/p40.html) · [实现](https://openslam-org.github.io/maxmixture.html) | 经典论文回顾；RSS 2012-07；混合似然近似及跨楼层成组错误回环的现代验证建议；OpenSLAM插件说明已核实未运行。 |
 
 
 ## 维护检查表
