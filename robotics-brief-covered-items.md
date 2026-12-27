@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-26（Asia/Shanghai）
+> 最后更新：2026-12-27（Asia/Shanghai）
+>
+> 2026-12-27 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,744 条。
 >
 > 2026-12-26 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,737 条。
 >
@@ -2155,6 +2157,14 @@
 | 2026-12-26 | DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses | [论文](https://arxiv.org/abs/2612.39844) | AI 作品与实践；回补 v1 2026-12-23，12-25公开；固定模型、50受控场景、10000次运行及实际副作用独立判定；完整制品未核实。 |
 | 2026-12-26 | Inference on Networks of Mixtures for Robust Robot Mapping (Max-Mixture) | [会议](https://www.roboticsproceedings.org/rss08/p40.html) · [实现](https://openslam-org.github.io/maxmixture.html) | 经典论文回顾；RSS 2012-07；混合似然近似及跨楼层成组错误回环的现代验证建议；OpenSLAM插件说明已核实未运行。 |
 
+
+| 2026-12-27 | LiZARD: Probabilistic Implicit LiDAR Mapping with Non-Carving Distance Priors | [论文](https://arxiv.org/abs/2612.39901) · [作者代码入口](https://github.com/mcdermatt/LiZARD) | 主动态；回补 v1 2026-12-23；非雕刻UDF、概率射线场、局部子地图回环与五真实环境重建；代码访问失败。 |
+| 2026-12-27 | Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots | [论文](https://arxiv.org/abs/2612.41439) | 主动态；回补 v1 2026-12-24；180次采集、实例与事件历史、时间先验失效评价；下载制品未核实。 |
+| 2026-12-27 | A Robust SLAM System Enhanced for Degenerate Motion Scenarios via Semantic Filtering and Bayesian Motion Consistency | [论文](https://arxiv.org/abs/2612.39860) | 主动态；回补，原记录2026-11-16提交，12-25列表；多帧贝叶斯动态判别与关键帧、TUM回放；源码未核实。 |
+| 2026-12-27 | Learning Snake Robot Locomotion over Challenging Terrain with Adversarial Motion Priors | [论文](https://arxiv.org/abs/2612.40509) | 主动态；回补 v1 2026-12-24；解析波形运动先验、仿真与真机差异；仅摘要核实。 |
+| 2026-12-27 | WAM Beats VLA on Most Tasks in a Controlled Comparison | [论文](https://arxiv.org/abs/2612.41454) · [代码](https://github.com/iPPLab/WAM-vs-VLA) | 主动态；回补 v1 2026-12-24；匹配动作专家、未来视频监督、仿真与真机对照；MIT代码入口，未运行。 |
+| 2026-12-27 | RSIBench: Can AI Agents Improve Their Own Harnesses? | [论文](https://arxiv.org/abs/2612.41450) | AI 作品与实践；回补 v1 2026-12-24；固定权重修改Pi harness、训练门控及留出迁移、28次搜索；项目站访问失败。 |
+| 2026-12-27 | From Swimming to Walking with a Salamander Robot Driven by a Spinal Cord Model | [DOI](https://doi.org/10.1126/science.1138353) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/17347441/) | 经典论文回顾；Science 2007-03-09；耦合节律网络及两栖机器人模式切换；原始代码数据未核实。 |
 
 ## 维护检查表
 
