@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-27（Asia/Shanghai）
+> 最后更新：2026-12-28（Asia/Shanghai）
+>
+> 2026-12-28 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,751 条。
 >
 > 2026-12-27 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,744 条。
 >
@@ -2165,6 +2167,14 @@
 | 2026-12-27 | WAM Beats VLA on Most Tasks in a Controlled Comparison | [论文](https://arxiv.org/abs/2612.41454) · [代码](https://github.com/iPPLab/WAM-vs-VLA) | 主动态；回补 v1 2026-12-24；匹配动作专家、未来视频监督、仿真与真机对照；MIT代码入口，未运行。 |
 | 2026-12-27 | RSIBench: Can AI Agents Improve Their Own Harnesses? | [论文](https://arxiv.org/abs/2612.41450) | AI 作品与实践；回补 v1 2026-12-24；固定权重修改Pi harness、训练门控及留出迁移、28次搜索；项目站访问失败。 |
 | 2026-12-27 | From Swimming to Walking with a Salamander Robot Driven by a Spinal Cord Model | [DOI](https://doi.org/10.1126/science.1138353) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/17347441/) | 经典论文回顾；Science 2007-03-09；耦合节律网络及两栖机器人模式切换；原始代码数据未核实。 |
+
+| 2026-12-28 | AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping | [论文](https://arxiv.org/abs/2612.41073) | 主动态；回补 v1 2026-12-24；稀疏位姿与路标监督VGGT LoRA在线适配、Replica/ICL回放与EuRoC定性；源码未核实。 |
+| 2026-12-28 | SwiftRTC: Accelerating Real-Time Chunking in World Action Models Without Retraining | [论文](https://arxiv.org/abs/2612.39884) | 主动态；回补 v1 2026-12-23；AutoAct、FC-VJP与跨步重叠，PiPER 30Hz传送带真机13/15，源码未核实。 |
+| 2026-12-28 | Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map | [论文](https://arxiv.org/abs/2612.36778) | 主动态；回补 v1 2026-12-22；视觉关键帧拓扑、IBVS及离线飞行录像规划，跨日拒识反例；源码未核实。 |
+| 2026-12-28 | Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions | [论文](https://arxiv.org/abs/2612.40520) | 主动态；回补 v1 2026-12-24；双腕教师与三视角学生、公制伪动作、真机重放及人类演示策略；制品未核实。 |
+| 2026-12-28 | COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback | [论文](https://arxiv.org/abs/2612.41132) | 主动态；回补 v1 2026-12-24；操作者反馈与Agent受限轨迹编辑、独立程序检查及真机单次完整装配；源码未核实。 |
+| 2026-12-28 | AmphionLive | [官方仓库](https://github.com/AmphionTeam/AmphionLive) | AI 作品与实践；回补 2026-12-26 1.1演示消息、12-24推理框架支持；全双工80ms帧、打断与长任务委派、桌面语音工具调用作者最低0.7s；1.0 Apache-2.0，1.1未开放，项目站访问失败未运行。 |
+| 2026-12-28 | High-Speed Navigation Using the Global Dynamic Window Approach (Brock–Khatib) | [作者机构](https://cs.stanford.edu/group/manips/publications.html) · [DOI](https://doi.org/10.1109/ROBOT.1999.770002) | 经典论文回顾；ICRA 1999-05；全局导航与局部动力学可行性结合，现代停止距离与楼梯支撑约束解读；原始代码数据未核实。 |
 
 ## 维护检查表
 
