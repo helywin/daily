@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-28（Asia/Shanghai）
+> 最后更新：2026-12-29（Asia/Shanghai）
+>
+> 2026-12-29 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,758 条。
 >
 > 2026-12-28 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,751 条。
 >
@@ -2175,6 +2177,14 @@
 | 2026-12-28 | COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback | [论文](https://arxiv.org/abs/2612.41132) | 主动态；回补 v1 2026-12-24；操作者反馈与Agent受限轨迹编辑、独立程序检查及真机单次完整装配；源码未核实。 |
 | 2026-12-28 | AmphionLive | [官方仓库](https://github.com/AmphionTeam/AmphionLive) | AI 作品与实践；回补 2026-12-26 1.1演示消息、12-24推理框架支持；全双工80ms帧、打断与长任务委派、桌面语音工具调用作者最低0.7s；1.0 Apache-2.0，1.1未开放，项目站访问失败未运行。 |
 | 2026-12-28 | High-Speed Navigation Using the Global Dynamic Window Approach (Brock–Khatib) | [作者机构](https://cs.stanford.edu/group/manips/publications.html) · [DOI](https://doi.org/10.1109/ROBOT.1999.770002) | 经典论文回顾；ICRA 1999-05；全局导航与局部动力学可行性结合，现代停止距离与楼梯支撑约束解读；原始代码数据未核实。 |
+
+| 2026-12-29 | History-Guided Cross-Sensor Attention for Fault-Tolerant Robot State Estimation | [论文](https://arxiv.org/abs/2612.40398) | 主动态；回补 v1 2026-12-24；跨模态历史一致性调整注意力，UR5单故障离线注入及双冻结反例；源码未核实。 |
+| 2026-12-29 | A Hidden Path: Stabilising MPPI via Warm Starts | [论文](https://arxiv.org/abs/2612.40082) | 主动态；回补 v1 2026-12-23；暖启动增广闭环、LMI与有限采样退出概率，两数值例子；源码未核实。 |
+| 2026-12-29 | Accelerating the Loop-Constrained Articulated Body Algorithm with Local Constraint Embedding (LCE-LCABA) | [论文](https://arxiv.org/abs/2612.40245) | 主动态；回补 v1 2026-12-24；局部机构约束嵌入、闭链ABA、Mini Cheetah及Cassie求解基准；完整实现未核实。 |
+| 2026-12-29 | Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space | [论文](https://arxiv.org/abs/2612.39846) · [项目](https://ganwanshui.github.io/Spatial-Coding-First-Exam/) | 主动态；回补 v1 2026-12-23；120场景公制三维程序、深度对照及下游仿真/真机；展示已核实，完整制品未核实。 |
+| 2026-12-29 | MoRA-World: A World Robots Can Practice In | [论文](https://arxiv.org/abs/2612.40964) · [代码](https://github.com/morphi-ai/MoRA-World) · [模型](https://huggingface.co/morphi-data/MoRA-World) · [展示](https://www.morphi.com/cn/research) | 主动态；回补 v1 2026-12-24；物理引导视频、OMP轨迹合成、五项真机任务；代码与适配器入口已核实，需申请访问，未运行。 |
+| 2026-12-29 | Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft (DAFoam MDO Agent Deck) | [论文](https://arxiv.org/abs/2612.39850) · [官方文档](https://dafoam.github.io/ai-agent-overview.html) | AI 作品与实践；回补 2026-12-23；受限技能配置CFD及独立数值参考，三类任务各50次，复杂任务94%；教程已核实，未运行。 |
+| 2026-12-29 | Constrained model predictive control: Stability and optimality (Mayne et al.) | [DOI](https://doi.org/10.1016/S0005-1098(99)00214-9) · [书目](https://cir.nii.ac.jp/crid/1363951795880364800) | 经典论文回顾；Automatica 2000-06；递归可行性、终端条件与暖启动闭环现代解读；原始代码数据未核实。 |
 
 ## 维护检查表
 
