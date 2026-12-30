@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-29（Asia/Shanghai）
+> 最后更新：2026-12-30（Asia/Shanghai）
+>
+> 2026-12-30 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 Lu–Milios 经典复盘 1 条，累计 1,764 条。
 >
 > 2026-12-29 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,758 条。
 >
@@ -2092,7 +2094,7 @@
 | 2026-12-16 | Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines | [论文](https://arxiv.org/abs/2612.19468) | 主动态；时间回补 v1 2026-12-11；暂停注入识别截止时间、CPU/GPU裕量协调、真实服务器运行仿真；CUDA版本未完成。 |
 | 2026-12-16 | Drift-Aware Cooperative Localization on SE(3) for MAV Swarms | [论文](https://arxiv.org/abs/2612.21203) · [代码](https://github.com/sfarzan/drift-aware-cooperative-localization) · [DOI](https://doi.org/10.1109/LRA.2026.3761574) | 主动态；时间回补 v1 2026-12-13；恒定坐标变换与动态漂移分离、真机及日志注入；MIT仿真，不含硬件日志。 |
 | 2026-12-16 | SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps | [论文](https://arxiv.org/abs/2612.20489) · [代码](https://github.com/SMAT-Lab/SWE-OpenHarmony) · [数据](https://huggingface.co/datasets/mathieu123/SWE-OpenHarmony) | AI 作品与实践；回补 2026-12-13；HomeTrans安卓行为迁移、Hypium设备级验收、560次试验仅8.9%完整通过；Apache-2.0评测仓库，未运行。 |
-| 2026-12-16 | Globally Consistent Range Scan Alignment for Environment Mapping (Lu–Milios, 1997) | [出版者](https://link.springer.com/article/10.1023/A:1008854305733) · [DOI](https://doi.org/10.1023/A:1008854305733) | 经典论文回顾；局部扫描保留、相对空间约束与联合位姿优化；原始源码数据未核实。 |
+| 2026-12-30 | Globally Consistent Range Scan Alignment for Environment Mapping (Lu–Milios, 1997) | [出版者](https://link.springer.com/article/10.1023/A:1008854305733) · [DOI](https://doi.org/10.1023/A:1008854305733) | 经典论文回顾；局部扫描保留、相对空间约束与联合位姿优化；原始源码数据未核实。 首次覆盖2026-12-16；2026-12-30经典复盘：各向异性信息矩阵、走廊弱方向与全局传播，出版者摘要核实。 |
 
 | 2026-12-17 | FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications | [论文](https://arxiv.org/abs/2612.24759) | 主动态；时间回补 v1 2026-12-15 UTC，12-16公开；OG/OGA轮速三轴陀螺仪、真实道路回放、弱先验地图匹配。 |
 | 2026-12-17 | CROSS 2: Multi-Session Mapping with Change-Robust Relocalization | [论文](https://arxiv.org/abs/2612.23926) · [项目](https://jiaming.im/CROSS/) · [代码](https://github.com/jiaming-ai/CROSS) | 主动态；时间回补 v1 2026-12-15；VGGT-X、SE(3)多假设及跨时段验证；MIT主代码与非商业模型许可区分，权重未独立核实。 |
@@ -2185,6 +2187,13 @@
 | 2026-12-29 | MoRA-World: A World Robots Can Practice In | [论文](https://arxiv.org/abs/2612.40964) · [代码](https://github.com/morphi-ai/MoRA-World) · [模型](https://huggingface.co/morphi-data/MoRA-World) · [展示](https://www.morphi.com/cn/research) | 主动态；回补 v1 2026-12-24；物理引导视频、OMP轨迹合成、五项真机任务；代码与适配器入口已核实，需申请访问，未运行。 |
 | 2026-12-29 | Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft (DAFoam MDO Agent Deck) | [论文](https://arxiv.org/abs/2612.39850) · [官方文档](https://dafoam.github.io/ai-agent-overview.html) | AI 作品与实践；回补 2026-12-23；受限技能配置CFD及独立数值参考，三类任务各50次，复杂任务94%；教程已核实，未运行。 |
 | 2026-12-29 | Constrained model predictive control: Stability and optimality (Mayne et al.) | [DOI](https://doi.org/10.1016/S0005-1098(99)00214-9) · [书目](https://cir.nii.ac.jp/crid/1363951795880364800) | 经典论文回顾；Automatica 2000-06；递归可行性、终端条件与暖启动闭环现代解读；原始代码数据未核实。 |
+
+| 2026-12-30 | DIVE-Mapping: Metric-Divergence-Guided Large-Scale Multi-Session LiDAR Mapping | [论文](https://arxiv.org/abs/2612.41852) | 主动态；回补 v1 2026-12-25，12-29公开；方向信息矩阵、局部空间BA与全局PGO，14序列ATE及异构雷达；源码计划公开未核实。 |
+| 2026-12-30 | Khronos-2: Lifelong Spatio-Temporal Metric-Semantic SLAM with Bounded Memory | [论文](https://arxiv.org/abs/2612.41628) · [旧版代码](https://github.com/MIT-SPARK/Khronos) | 主动态；回补 v1 2026-12-25，12-29公开；形变图边缘化与重访融合、顶点减少84.9%及错误融合反例；新版接收后发布。 |
+| 2026-12-30 | CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving | [论文](https://arxiv.org/abs/2612.44390) | 主动态；回补 v1 2026-12-28，12-29公开；转角增益、三路旋转共识及回环可观测性，Sim(3)评价与资源测量；源码未核实。 |
+| 2026-12-30 | Coordinated Articulated Object Loco-Manipulation with Terrain-Aware Reinforcement Learning (LEAKR) | [论文](https://arxiv.org/abs/2612.42070) | 主动态；回补 v1 2026-12-25，12-29公开；臂底盘协调、地形RL及导纳控制，B2Z1真机依赖Vicon；源码权重未核实。 |
+| 2026-12-30 | 3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics | [论文](https://arxiv.org/abs/2612.41623) | 主动态；回补 v1 2026-12-25，12-29公开；LLM生成CPU预测程序及针对性实验、独立留出模拟轨迹、未知负载反例；制品未核实。 |
+| 2026-12-30 | Kalino | [官方仓库](https://github.com/anycua/kalino) · [文档](https://heykalino.com/) | AI 作品与实践；回补 2026-12-23 Rust/Windows，12-25演示，12-28 v0.2.2；截图与本地语音识别流水线、可打断桌面操作、作者Qwen/DeepSeek响应时间，Apache-2.0；未安装或独立核验榜单。 |
 
 ## 维护检查表
 
