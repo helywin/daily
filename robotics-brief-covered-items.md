@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-30（Asia/Shanghai）
+> 最后更新：2026-12-31（Asia/Shanghai）
+>
+> 2026-12-31 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 Fiorini–Shiller 经典复盘 1 条，累计 1,770 条。
 >
 > 2026-12-30 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 Lu–Milios 经典复盘 1 条，累计 1,764 条。
 >
@@ -1159,7 +1161,7 @@
 | 2026-09-28 | AI Coding 实战技巧精选：CodeQL 2.27.1 作为 Agent C/C++ Patch 的静态验收层 | [GitHub 官方 Changelog](https://github.blog/changelog/2026-09-25-codeql-2-27-1-adds-c-and-c-query-and-kotlin-2-4-20-support/) | AI Coding 实战技巧精选；新增 cpp/ambiguous-assignment-of-comparison 与 Boost.Asio/Protobuf 等数据流模型。 |
 | 2026-09-28 | AI Coding 实战技巧精选：高影响动作要求 Proof of Presence | [GitHub 官方 Changelog](https://github.blog/changelog/2026-09-24-require-proof-of-presence-for-high-impact-actions/) | AI Coding 实战技巧精选；关键操作要求交互式重新认证/MFA，将长期 token 与最终授权分离。 |
 | 2026-09-28 | AI Coding 实战技巧精选：Copilot Enterprise Managed Settings Validator | [GitHub 官方 Changelog](https://github.blog/changelog/2026-09-25-enterprise-managed-settings-in-product-validator/) | AI Coding 实战技巧精选；校验 managed-settings/team-mappings 的 JSON、unsupported config 与 team reference。 |
-| 2026-09-28 | Motion Planning in Dynamic Environments Using Velocity Obstacles | [DOI](https://doi.org/10.1177/027836499801700706) | 经典论文回顾；IJRR 1998；Velocity Obstacle 将动态碰撞预测转成速度空间禁区，现代 RVO/ORCA/概率动态规划的重要基础。 |
+| 2026-12-31 | Motion Planning in Dynamic Environments Using Velocity Obstacles | [DOI](https://doi.org/10.1177/027836499801700706) | 经典论文回顾；IJRR 1998；Velocity Obstacle 将动态碰撞预测转成速度空间禁区，现代 RVO/ORCA/概率动态规划的重要基础。；首次覆盖2026-09-28，2026-12-31经典复盘：命令与实际速度滞后、加速度可行集及过渡扫掠轨迹；RVO2后续实现已核实未运行。 |
 
 | 2026-09-29 | Transformer-based Monte Carlo Localization in Construction Meshes | [论文](https://arxiv.org/abs/2609.31357) | 时间回补；v1 2026-09-25；synthetic LiDAR from building mesh + PointNet++ learned observation model + MCL；uncertainty-aware likelihood，18 ms/call。 |
 | 2026-09-29 | SeA-RVINS: Semantic-Aware Tightly Coupled RTK-Visual-Inertial System with Correlation-Preserving Robust Estimation for Urban Navigation | [论文](https://arxiv.org/abs/2609.30814) | 时间回补；v1 2026-09-25；semantic stereo track rejection + correlation-preserving DCS + ambiguity continuation；约 20 km TEX-CUP。 |
@@ -2194,6 +2196,13 @@
 | 2026-12-30 | Coordinated Articulated Object Loco-Manipulation with Terrain-Aware Reinforcement Learning (LEAKR) | [论文](https://arxiv.org/abs/2612.42070) | 主动态；回补 v1 2026-12-25，12-29公开；臂底盘协调、地形RL及导纳控制，B2Z1真机依赖Vicon；源码权重未核实。 |
 | 2026-12-30 | 3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics | [论文](https://arxiv.org/abs/2612.41623) | 主动态；回补 v1 2026-12-25，12-29公开；LLM生成CPU预测程序及针对性实验、独立留出模拟轨迹、未知负载反例；制品未核实。 |
 | 2026-12-30 | Kalino | [官方仓库](https://github.com/anycua/kalino) · [文档](https://heykalino.com/) | AI 作品与实践；回补 2026-12-23 Rust/Windows，12-25演示，12-28 v0.2.2；截图与本地语音识别流水线、可打断桌面操作、作者Qwen/DeepSeek响应时间，Apache-2.0；未安装或独立核验榜单。 |
+
+| 2026-12-31 | Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies (ChunkResume) | [论文](https://arxiv.org/abs/2612.46317) · [项目](https://muqy1818.github.io/chunkresume) | 主动态；回补 v1 2026-12-29，12-30公开；执行器滞后导致动作块进度回退、免训练时间对齐，双任务真机对照；完整源码未核实。 |
+| 2026-12-31 | OSM-VSLAM: A General OpenStreetMap-Aided Framework for On-Road Stereo Visual SLAM | [论文](https://arxiv.org/abs/2612.46086) | 主动态；回补 v1 2026-12-29，12-30公开；方向、弦与走廊弱约束，十条KITTI回放及可替换前端；源码未核实。 |
+| 2026-12-31 | SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing | [论文](https://arxiv.org/abs/2612.45777) · [代码](https://github.com/zhenzhongcao/SurfInst-GS) | 主动态；回补 v1 2026-12-29，12-30公开；12维实例场、异步语义、约30FPS及15.97GB并发显存；MIT仓库已核实未运行。 |
+| 2026-12-31 | Local Conflict-Based Trajectory Repair for Coordinating Fleets of Car-Like Unmanned Ground Vehicles (LCBR) | [论文](https://arxiv.org/abs/2612.47115) | 主动态；回补 v1 2026-12-29，12-30公开；局部时间窗修复与全时域回退，局部查询降76%而完整第三阶段仅降0.46%；仿真，源码未核实。 |
+| 2026-12-31 | Interpretable and Efficient Equivariant State Representations for Locomotion Policies (eRFFKooP) | [论文](https://arxiv.org/abs/2612.46728) · [项目](https://erffkoop.github.io) | 主动态；回补 v1 2026-12-29，12-30公开；等变随机傅里叶特征、Koopman预测与镜像故障迁移，Go2单次遥控对照；源码权重未核实。 |
+| 2026-12-31 | GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction | [论文](https://arxiv.org/abs/2612.45408) | AI 作品与实践；回补 v1 2026-12-28，12-30公开；规划器与流式音视频渲染器、238多轮会话指令切换接缝率17.5%至0.6%，双H200节点服务测量；权重和实现未核实。 |
 
 ## 维护检查表
 
