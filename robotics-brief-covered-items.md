@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2026-12-31（Asia/Shanghai）
+> 最后更新：2027-01-01（Asia/Shanghai）
+>
+> 2027-01-01 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 Williams 等 MPPI 经典复盘 1 条，累计 1,776 条。
 >
 > 2026-12-31 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 Fiorini–Shiller 经典复盘 1 条，累计 1,770 条。
 >
@@ -1716,7 +1718,7 @@
 | 2026-11-12 | Locus MCP: LSP Code Intelligence for Codex | [源码](https://github.com/paladini/locus-mcp) | AI 附属框架/组件 + AI Coding 实战技巧精选（同一工作合并去重）；Node22/MIT，LSP定位、引用、诊断；Codex MCP配置与十个真实问题A/B。 |
 | 2026-11-12 | SAFE: Code-Grounded Agentic Explanations for Static Analysis Findings | [论文](https://arxiv.org/abs/2611.13041) · [源码](https://github.com/fraunhofer-iem/safe) | AI 附属框架/组件；时间回补v1 2026-11-09；SARIF静态检测与LLM解释职责分离；IntelliJ插件，论文新版与仓库版本一致性未完全核实。 |
 | 2026-11-12 | AI Coding 实战技巧精选：git bisect run 自动回归定位 + Codex 根因解释 | [Git官方文档](https://git-scm.com/docs/git-bisect) | AI Coding 实战技巧精选；工程方法回顾；独立Worktree中以稳定回归脚本二分定位首个坏Commit，模型只分析Diff。 |
-| 2026-11-12 | Model Predictive Path Integral Control: From Theory to Parallel Computation (Williams, Aldrich, Theodorou 2017) | [期刊原论文](https://doi.org/10.2514/1.G001921) | 经典论文回顾；2017年1月31日在线发表；重要性采样/GPU轨迹Rollout、指数加权控制更新及动力学限制。 |
+| 2027-01-01 | Model Predictive Path Integral Control: From Theory to Parallel Computation (Williams, Aldrich, Theodorou 2017) | [期刊原论文](https://doi.org/10.2514/1.G001921) | 经典论文回顾；2017年1月31日在线发表；重要性采样/GPU轨迹Rollout、指数加权控制更新及动力学限制。；首次覆盖2026-11-12，2027-01-01经典复盘新增ESS与提议分布熵区别、权重集中算例及AutoRally相关实现；未运行。 |
 
 | 2026-11-13 | From Depth to Safe Depth: Uncertainty-Aware Monocular Perception for Mobile Robot Navigation | [论文](https://arxiv.org/abs/2611.13769) | 主动态；时间回补v1 2026-11-10；0.58M不确定性深度校正头，Nav2仿真碰撞率63%降至3%，代码未独立验证。 |
 | 2026-11-13 | FAME-QP: A GPU-Accelerated Quadratic-Programming Solver for Real-Time Model Predictive Control | [论文](https://arxiv.org/abs/2611.13766) · [源码](https://github.com/santoshrajkumar/fame-qp) | 主动态；时间回补v1 2026-11-10；MIT开源GPU融合ADMM/CUDA Graph/Triton，README提供pip install。 |
@@ -2203,6 +2205,13 @@
 | 2026-12-31 | Local Conflict-Based Trajectory Repair for Coordinating Fleets of Car-Like Unmanned Ground Vehicles (LCBR) | [论文](https://arxiv.org/abs/2612.47115) | 主动态；回补 v1 2026-12-29，12-30公开；局部时间窗修复与全时域回退，局部查询降76%而完整第三阶段仅降0.46%；仿真，源码未核实。 |
 | 2026-12-31 | Interpretable and Efficient Equivariant State Representations for Locomotion Policies (eRFFKooP) | [论文](https://arxiv.org/abs/2612.46728) · [项目](https://erffkoop.github.io) | 主动态；回补 v1 2026-12-29，12-30公开；等变随机傅里叶特征、Koopman预测与镜像故障迁移，Go2单次遥控对照；源码权重未核实。 |
 | 2026-12-31 | GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction | [论文](https://arxiv.org/abs/2612.45408) | AI 作品与实践；回补 v1 2026-12-28，12-30公开；规划器与流式音视频渲染器、238多轮会话指令切换接缝率17.5%至0.6%，双H200节点服务测量；权重和实现未核实。 |
+| 2027-01-01 | Signal-MPC: Entropy-Constrained Sampling MPC via Natural Gradients | [论文](https://arxiv.org/abs/2612.47591) · [项目](https://ai4ce.github.io/signal_mpc/) | 主动态；回补 v1 2026-12-30，12-31公开；自然梯度均值协方差更新、熵反馈、H1仿真及Go2单次真机；代码访问失败。 |
+| 2027-01-01 | Seeing Is Not Believing: Object Permanence for Online Zero-Shot 3D Segmentation in a Changing World (IDEM) | [论文](https://arxiv.org/abs/2612.47963) · [项目仓库](https://github.com/zhangyuanyang21/IDEM-3DIS) | 主动态；回补 v1 2026-12-30，12-31公开；身份与运动三假设、固定滞后身份恢复，静态误搬迁394至1.1；算法代码准备中。 |
+| 2027-01-01 | When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery | [论文](https://arxiv.org/abs/2612.47421) | 主动态；回补 v1 2026-12-29，12-31公开；加载期间即时撤足与接触历史，仿真6/6对1/6及里程计漂移；项目访问失败。 |
+| 2027-01-01 | From Events to Places: Learning to Localize with Events in RGB Maps | [论文](https://arxiv.org/abs/2612.47977) | 主动态；回补 v1 2026-12-30，12-31公开；跨模态共享模板、局部重排，R@1与资源开销；源码未核实。 |
+| 2027-01-01 | Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision | [论文](https://arxiv.org/abs/2612.48653) · [代码](https://github.com/giogio444/heuristic-learning) | 主动态；回补 v1 2026-12-30，12-31公开；Agent从失败记录跨模块优化、逐决策替换，758行CPU相机运动程序与机械臂规划；MIT仓库核实，未运行。 |
+| 2027-01-01 | GameCUA: Evaluating Computer-Use Agents in Live Game Runtimes | [论文](https://arxiv.org/abs/2612.47286) · [仓库](https://github.com/Touchstone-AI-Lab/GameCUA) | AI 作品与实践；回补 v1 2026-12-29，12-31公开；截图键鼠Agent、原生游戏里程碑、156试验及66组实时/暂停对照；仓库可访问，论文数据集链接访问失败，许可证未确认。 |
+
 
 ## 维护检查表
 
