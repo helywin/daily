@@ -1,6 +1,8 @@
 # 机器人技术简报已覆盖条目索引
 
-> 最后更新：2027-01-01（Asia/Shanghai）
+> 最后更新：2027-01-02（Asia/Shanghai）
+>
+> 2027-01-02 新增 5 条主动态、1 条 AI 作品与实践、1 篇经典论文回顾，共 7 条新记录，累计 1,783 条。
 >
 > 2027-01-01 新增 5 条主动态、1 条 AI 作品与实践，共 6 条新记录；另更新 Williams 等 MPPI 经典复盘 1 条，累计 1,776 条。
 >
@@ -2211,6 +2213,13 @@
 | 2027-01-01 | From Events to Places: Learning to Localize with Events in RGB Maps | [论文](https://arxiv.org/abs/2612.47977) | 主动态；回补 v1 2026-12-30，12-31公开；跨模态共享模板、局部重排，R@1与资源开销；源码未核实。 |
 | 2027-01-01 | Applications and Extensions of Heuristic Learning: Joint Optimization and Incremental Module Replacement in Robotics and Computer Vision | [论文](https://arxiv.org/abs/2612.48653) · [代码](https://github.com/giogio444/heuristic-learning) | 主动态；回补 v1 2026-12-30，12-31公开；Agent从失败记录跨模块优化、逐决策替换，758行CPU相机运动程序与机械臂规划；MIT仓库核实，未运行。 |
 | 2027-01-01 | GameCUA: Evaluating Computer-Use Agents in Live Game Runtimes | [论文](https://arxiv.org/abs/2612.47286) · [仓库](https://github.com/Touchstone-AI-Lab/GameCUA) | AI 作品与实践；回补 v1 2026-12-29，12-31公开；截图键鼠Agent、原生游戏里程碑、156试验及66组实时/暂停对照；仓库可访问，论文数据集链接访问失败，许可证未确认。 |
+| 2027-01-02 | Heterogeneous Multi-Robot Air-Ground Collaborative SLAM | [论文](https://arxiv.org/abs/2612.50084) | 主动态；回补 v1 2026-12-31，01-01公开；顶部几何跨视角回环、邻近关键帧验证及空地四机地图；原始摘要核实，全文HTML访问失败。 |
+| 2027-01-02 | Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization | [论文](https://arxiv.org/abs/2612.50360) | 主动态；回补 v1 2026-12-31，01-01公开；稀疏全局索引与区域检索，597万图像描述子存储减少95.8%；源码未核实。 |
+| 2027-01-02 | DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions | [论文](https://arxiv.org/abs/2612.49972) · [项目](https://dots-humanoid.pages.dev/) | 主动态；回补 v1 2026-12-31，01-01公开；23.3秒示范、奖励选择性回放、十障碍91.57%仿真；源码未核实。 |
+| 2027-01-02 | From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies | [论文](https://arxiv.org/abs/2612.49918) | 主动态；回补 v1 2026-12-31，01-01公开；动作后果潜空间与闭环补偿，控制器扰动LIBERO仿真；权重未核实。 |
+| 2027-01-02 | Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents | [论文](https://arxiv.org/abs/2612.49914) · [制品入口](https://anonymous.4open.science/r/auto-adapter-2521) | 主动态；回补 v1 2026-12-31，01-01公开；仿真驱动生成和真机自主抓取失败反例；匿名仓库无可读内容。 |
+| 2027-01-02 | MontageBench: Can Agents Recreate Applications from Screen Recordings Alone? | [论文](https://arxiv.org/abs/2612.49163) · [仓库](https://github.com/Zeo-Xu/MontageBench) | AI 作品与实践；回补 v1 2026-12-30，01-01公开；录像重建软件，57应用独立留出任务最高TaskPass 37.6%；代码MIT，数据仅非商业评价且禁止AI训练，未运行。 |
+| 2027-01-02 | Horn–Schunck: Determining Optical Flow (1981) | [DOI](https://doi.org/10.1016/0004-3702(81)90024-2) · [IPOL实现](https://www.ipol.im/pub/art/2013/20/) | 经典论文首次覆盖；亮度恒常、孔径问题、全局平滑正则及多尺度实现；IPOL后续代码BSD-2-Clause，未运行。 |
 
 
 ## 维护检查表
